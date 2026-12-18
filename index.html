@@ -712,6 +712,89 @@ body.met-balk main { padding-bottom: 120px; }
 @media (max-width: 560px) { body.spel .kop-h1 { font-size: 1.22rem; } }
 .tr.k-kop + .tr.k-kop .rt { padding-top: 0; }
 
+/* ---------- markeren in de leestekst ---------- */
+.tekstblad .w { border-radius: 3px; cursor: pointer; transition: background .12s; }
+@media (hover: hover) { .tekstblad .w:hover { background: var(--cyaan-licht); } }
+.tekstblad .w.mk, .tekstblad .w.mk:hover { background: var(--geel); color: #142a47; box-shadow: 0 0 0 2px var(--geel); }
+.tekst-voet { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 16px; border-bottom: 2px solid var(--rand-licht); background: var(--wit); color: var(--tekst-zacht); font-weight: 700; font-size: .84rem; min-height: 44px; flex: none; }
+.tekst-voet .knop { min-height: 34px; padding: 0 12px; font-size: .86rem; }
+.tekst-voet .knop[hidden] { display: none; }
+.tekstkaart.dicht .tekst-voet { display: none; }
+.presentatie .tekst-voet { display: none; }
+
+/* ---------- toetsmodus ---------- */
+.deel-knoppen { gap: 10px; }
+.laatste-toets { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 14px; border: 2px solid var(--rand-licht); background: var(--vlak); color: var(--tekst); font: 700 .95rem var(--font); cursor: pointer; text-align: left; }
+.laatste-toets u { color: var(--link); font-weight: 900; text-decoration: none; }
+.laatste-toets:hover { border-color: var(--blauw); }
+.toets-regels { margin: 0; padding-left: 1.2em; display: grid; gap: 6px; color: var(--tekst-zacht); font-weight: 700; }
+.toets-nav { display: flex; flex-wrap: wrap; gap: 6px; }
+.toets-nav button { min-width: 40px; height: 40px; padding: 0 6px; border-radius: 11px; border: 2px solid var(--rand-licht); background: var(--wit); color: var(--tekst-zacht); font: 900 .95rem var(--font); cursor: pointer; }
+.toets-nav button.ja { background: var(--cyaan-licht); border-color: var(--accent-rand); color: var(--tekst); }
+.toets-nav button.nu { border-color: var(--blauw); box-shadow: 0 0 0 2px var(--blauw); color: var(--tekst); }
+.toets-nav button:focus-visible { outline: 3px solid var(--cyaan); outline-offset: 2px; }
+.toetsbalk .ab-binnen { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+.toetsbalk .ab-tekst b { font-size: 1.1rem; }
+.optie.gekozen-fout { opacity: 1; }
+.score-kaart .toets-datum { opacity: .85; font-weight: 700; }
+.onderdelen { display: grid; gap: 12px; }
+.onderdeel { display: grid; gap: 6px; }
+.od-kop { display: flex; justify-content: space-between; gap: 10px; font-weight: 800; }
+.od-kop span { color: var(--tekst-zacht); white-space: nowrap; }
+
+/* ---------- mijn voortgang ---------- */
+.balk2 { display: flex; }
+.balk2 > i { border-radius: 0; flex: none; }
+.balk2 > i.b-goed { background: var(--groen); }
+.balk2 > i.b-gemaakt { background: var(--cyaan); }
+.legenda .gemaakt { background: var(--cyaan); border-color: var(--blauw); }
+.legenda .leeg { background: var(--cyaan-licht); border-color: var(--rand-licht); }
+.vg-top { display: grid; gap: 14px; }
+.vg-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.vg-stat { display: grid; gap: 2px; padding: 14px 16px; border-radius: 16px; background: var(--vlak); border: 2px solid var(--rand-licht); }
+.vg-stat b { font-size: 1.8rem; font-weight: 900; line-height: 1.1; color: var(--tekst); }
+.vg-stat small { color: var(--tekst-zacht); font-weight: 800; }
+.vg-stat.groen { background: var(--groen-licht); border-color: var(--groen); }
+.vg-stat.oranje { background: var(--geel-licht); border-color: var(--oranje); }
+.vg-actie { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding-top: 4px; }
+.vg-actie p { flex: 1 1 280px; }
+.vg-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+.vg-deel { display: grid; gap: 12px; }
+.vg-deel .knop { justify-self: start; }
+.vg-deel-kop { display: grid; gap: 2px; }
+.vg-deel-kop h3 { margin: 0; font-size: 1.15rem; font-weight: 900; }
+.vg-deel-kop small { color: var(--tekst-zacht); font-weight: 800; }
+.vg-rijen { display: grid; gap: 8px; }
+.vg-rij { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 3.2em; gap: 10px; align-items: center; font-weight: 700; font-size: .93rem; }
+.vg-rij > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.vg-rij small { color: var(--tekst-zacht); font-weight: 800; text-align: right; }
+.vg-rij .balk { height: 10px; }
+.vg-toetsen { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 10px; }
+.vg-toets { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 16px; border: 2px solid var(--rand-licht); background: var(--wit); color: var(--tekst); font-family: var(--font); text-align: left; cursor: pointer; }
+.vg-toets:hover { border-color: var(--blauw); }
+.vt-score { display: grid; place-items: center; width: 58px; height: 58px; border-radius: 50%; border: 4px solid var(--oranje); line-height: 1; }
+.vt-score b { font-size: 1.25rem; font-weight: 900; }
+.vt-score small { font-size: .7rem; font-weight: 800; color: var(--tekst-zacht); }
+.vt-tekst { display: grid; gap: 2px; }
+.vt-tekst b { font-weight: 900; }
+.vt-tekst small { color: var(--tekst-zacht); font-weight: 700; }
+.vg-start { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr) auto; gap: 18px 24px; align-items: center; }
+.vg-mini { display: grid; gap: 8px; }
+@media (max-width: 900px) {
+  .vg-grid { grid-template-columns: minmax(0, 1fr); }
+  .vg-start { grid-template-columns: minmax(0, 1fr); }
+  .vg-start .knop { justify-self: start; }
+}
+@media (max-width: 560px) {
+  .vg-stats { grid-template-columns: minmax(0, 1fr); }
+  .vg-stat { grid-template-columns: auto 1fr; align-items: baseline; gap: 12px; }
+  .vg-stat b { font-size: 1.4rem; }
+  .toetsbalk .ab-tekst small { display: none; }
+  .toetsbalk .ab-binnen > .rij { margin-left: auto; }
+}
+@media (min-width: 901px) { body.met-balk .tekstkaart { max-height: calc(100dvh - 128px); } }
+@media (max-width: 560px) { .toets-nav { flex-wrap: nowrap; overflow-x: auto; padding: 2px 2px 6px; scrollbar-width: thin; } .toets-nav button { flex: none; } }
+
 </style>
 <script>
 try { const t = localStorage.getItem("doorstroomtraining-thema"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
@@ -1264,7 +1347,7 @@ const STATUS = { eerste: 3, hulp: 2, uitleg: 1 };
 const STATUS_NAAM = { 3: "eerste", 2: "hulp", 1: "uitleg" };
 
 /* ---------- opslag (alleen op dit apparaat) ---------- */
-let S = { stats: {}, runs: {}, keuze: { versie: {}, hussel: true } };
+let S = { stats: {}, runs: {}, toetsen: {}, keuze: { versie: {}, hussel: true } };
 try {
   const ruw = localStorage.getItem(OPSLAG_SLEUTEL);
   if (ruw) { const o = JSON.parse(ruw); S = Object.assign(S, o); S.keuze = Object.assign({ versie: {}, hussel: true }, o.keuze || {}); }
@@ -1410,11 +1493,32 @@ function antwoordKort(q) {
 /* ============================================================
    Leesteksten
    ============================================================ */
+/* Markeren: de leerling tikt op een woord om het geel te maken (alleen in dit oefenrondje) */
+const MARKERINGEN = new Map();
+const WOORD_RE = /[\p{L}\p{N}][\p{L}\p{N}'’\-]*/gu;
+function woordSpans(rt, teller) {
+  const w = document.createTreeWalker(rt, NodeFilter.SHOW_TEXT);
+  const knopen = []; while (w.nextNode()) knopen.push(w.currentNode);
+  knopen.forEach(n => {
+    const tekst = n.nodeValue; WOORD_RE.lastIndex = 0;
+    if (!WOORD_RE.test(tekst)) return;
+    const frag = document.createDocumentFragment(); let vanaf = 0;
+    WOORD_RE.lastIndex = 0;
+    for (const m of tekst.matchAll(WOORD_RE)) {
+      if (m.index > vanaf) frag.append(tekst.slice(vanaf, m.index));
+      frag.append(el("span", { class: "w", "data-w": teller.n++ }, m[0]));
+      vanaf = m.index + m[0].length;
+    }
+    if (vanaf < tekst.length) frag.append(tekst.slice(vanaf));
+    n.replaceWith(frag);
+  });
+}
 function tekstblad(tid, ref) {
   const T = TEKSTEN[tid];
   const blad = el("div", { class: "tekstblad" + (T.rijen.some(r => r.ln) ? "" : " zonder-ln") });
   let alinea = 0, stap = 0;
   const rijen = T.rijen;
+  const teller = { n: 0 };
   rijen.forEach((r, i) => {
     if (r.img) {
       const f = el("figure", { class: "tb-img" + (r.rechts ? " rechts" : ""), style: `width:${Math.round(Math.min(r.rechts ? 0.46 : 0.9, r.frac + 0.04) * 100)}%` },
@@ -1426,10 +1530,12 @@ function tekstblad(tid, ref) {
     if (sm && (r.k === "kop" || /^<b>/.test(r.h))) stap = +sm[1];
     const kader = r.kader ? (" kader" + (!(rijen[i - 1] || {}).kader ? " eerste" : "") + (!(rijen[i + 1] || {}).kader ? " laatste" : "")) : "";
     const hl = ref && ((r.ln && ref.regels.has(r.ln)) || (alinea && ref.alineas.has(alinea) && r.k !== "titel") || (stap && ref.stappen.has(stap)));
+    const rt = el("span", { class: "rt", html: r.h.trim() || "&nbsp;" });
+    woordSpans(rt, teller);
     blad.append(el("div", { class: `tr k-${r.k}${r.ins ? " ins" : ""}${kader}${r.al || r.wit ? " alinea-start" : ""}${hl ? " hl" : ""}`, "data-ln": r.ln || "" },
       el("span", { class: "ln" }, r.ln ? String(r.ln) : ""),
       el("span", { class: "al" }, r.al ? String(r.al) : ""),
-      el("span", { class: "rt", html: r.h.trim() || "&nbsp;" })));
+      rt));
   });
   return blad;
 }
@@ -1498,6 +1604,9 @@ function tekstkaart(q, { pres = false } = {}) {
     titel.innerHTML = "";
     titel.append(el("span", {}, "📖"), el("span", { style: "display:grid;min-width:0" }, el("small", {}, "TEKST " + T.id), el("span", {}, T.titel && !(T.id === "2B") ? T.titel : "Tekst " + T.id)));
     rol.innerHTML = ""; const blad = tekstblad(ids[i], null); rol.append(blad);
+    const set = MARKERINGEN.get(ids[i]);
+    if (set) blad.querySelectorAll(".w").forEach(w => { if (set.has(+w.dataset.w)) w.classList.add("mk"); });
+    werkVoetBij();
     requestAnimationFrame(() => pasTekstAan(rol, blad));
     tabs && [...tabs.children].forEach((b, k) => b.setAttribute("aria-selected", String(k === i)));
     rol.scrollTop = 0;
@@ -1511,7 +1620,21 @@ function tekstkaart(q, { pres = false } = {}) {
   kop.append(zoomKnoppen());
   const toon = el("button", { class: "knop licht klein toon-tekst-knop", type: "button", onclick: () => { kaart.classList.toggle("dicht"); toon.textContent = kaart.classList.contains("dicht") ? "Toon tekst" : "Verberg tekst"; } }, "Verberg tekst");
   kop.append(toon);
-  kaart.append(kop, rol);
+  const wisGeel = el("button", { class: "knop licht klein", type: "button", hidden: true, onclick: () => {
+    MARKERINGEN.delete(ids[actief]); rol.querySelectorAll(".w.mk").forEach(w => w.classList.remove("mk")); werkVoetBij(); } }, "Wis geel");
+  const voet = el("div", { class: "tekst-voet" }, el("span", {}, "Tik op een woord om het geel te maken. Nog een keer tikken haalt het weg."), wisGeel);
+  function werkVoetBij() { const set = MARKERINGEN.get(ids[actief]); wisGeel.hidden = !(set && set.size); }
+  rol.addEventListener("click", e => {
+    const w = e.target.closest(".w"); if (!w || !rol.contains(w)) return;
+    if (String(window.getSelection ? getSelection() : "").trim()) return;
+    const tid = ids[actief];
+    if (!MARKERINGEN.has(tid)) MARKERINGEN.set(tid, new Set());
+    const set = MARKERINGEN.get(tid), n = +w.dataset.w;
+    if (set.has(n)) set.delete(n); else set.add(n);
+    w.classList.toggle("mk", set.has(n));
+    werkVoetBij();
+  });
+  kaart.append(kop, voet, rol);
   zet(0);
   return kaart;
 }
@@ -1853,9 +1976,11 @@ function verderLijst(filter) {
   const lijst = el("div", { class: "verder-lijst" });
   open.forEach(r => {
     const totaal = r.fase === "herhaal" ? r.herhaal.length : r.ids.length;
-    const tekst = r.fase === "herhaal" ? `Herhaling ${Math.min(r.pos + 1, totaal)} van ${totaal}` : `Opgave ${Math.min(r.pos + 1, totaal)} van ${totaal}`;
+    const toets = r.soort === "toets";
+    const ingevuld = toets ? r.ids.filter(x => heeftAntwoord(OPGAVEN[x], (r.antw || {})[x])).length : 0;
+    const tekst = toets ? `${ingevuld} van ${totaal} ingevuld` : r.fase === "herhaal" ? `Herhaling ${Math.min(r.pos + 1, totaal)} van ${totaal}` : `Opgave ${Math.min(r.pos + 1, totaal)} van ${totaal}`;
     lijst.append(el("div", { class: "verder-item" },
-      el("div", { style: "display:grid;gap:6px;min-width:0" }, el("b", {}, (filter ? "" : VAKKEN[r.vak].naam + " · ") + r.titel), el("small", {}, tekst), balk(r.fase === "herhaal" ? 100 : (r.pos / totaal) * 100)),
+      el("div", { style: "display:grid;gap:6px;min-width:0" }, el("b", {}, (toets ? "Toets · " : "") + (filter || toets ? "" : VAKKEN[r.vak].naam + " · ") + r.titel), el("small", {}, tekst), balk(toets ? (ingevuld / totaal) * 100 : r.fase === "herhaal" ? 100 : (r.pos / totaal) * 100)),
       el("button", { class: "knop klein", type: "button", onclick: () => hervat(r.key) }, "Ga verder")));
   });
   return el("section", { class: "kaartje", style: "display:grid;gap:14px" }, el("h3", { class: "sectiekop" }, "🔁 Verder waar je was"), lijst);
@@ -1880,6 +2005,12 @@ function toonStart() {
   });
   sc.append(grid);
   const v = verderLijst(); if (v) sc.append(v);
+  const mini = el("div", { class: "vg-mini" });
+  VAK_VOLGORDE.forEach(x => { const p = voortgang(idsVak(x)); mini.append(el("div", { class: "vg-rij num" }, el("span", {}, VAKKEN[x].naam), balk2(p.eerste, p.gedaan, p.totaal), el("small", {}, `${p.gedaan}/${p.totaal}`))); });
+  sc.append(el("section", { class: "kaartje vg-start" },
+    el("div", { style: "display:grid;gap:4px" }, el("h3", { class: "sectiekop" }, "📊 Mijn voortgang"), el("p", { class: "uitleg-klein", style: "margin:0" }, "Bekijk per onderdeel hoe het gaat, je toetsscores en je lastige opgaven.")),
+    mini,
+    el("button", { class: "knop hoofd", type: "button", onclick: () => toonVoortgang("rekenen") }, "Bekijk mijn voortgang")));
   app.append(sc);
 }
 
@@ -1913,7 +2044,8 @@ function toonVak(vak) {
   const p = voortgang(ids);
   sc.append(el("div", { class: "kaartje", style: "display:grid;gap:10px" },
     el("div", { class: "rij", style: "justify-content:space-between" }, el("b", { class: "sectiekop", style: "font-size:1.1rem" }, "📊 Jouw voortgang bij " + V.naam.toLowerCase()), el("span", { class: "uitleg-klein num", style: "margin:0;font-weight:800" }, `${p.gedaan} van ${p.totaal} gemaakt · ⭐ ${p.eerste} in één keer goed`)),
-    balk((p.gedaan / p.totaal) * 100)));
+    balk2(p.eerste, p.gedaan, p.totaal),
+    el("div", {}, el("button", { class: "knop klein", type: "button", onclick: () => toonVoortgang(vak) }, "Bekijk mijn voortgang"))));
   const v = verderLijst(vak); if (v) sc.append(v);
   app.append(sc);
 }
@@ -1925,7 +2057,7 @@ function toonBoekje(vak) {
   const sc = el("div", { class: "scherm" });
   sc.append(el("div", { class: "rij", style: "justify-content:space-between" },
     el("div", { class: "welkom" }, kruimel({ tekst: "Start", actie: toonStart }, { tekst: V.naam, actie: () => toonVak(vak) }, { tekst: "Oefenboekje" }),
-      el("h2", {}, "📘 Oefenboekje " + V.naam.toLowerCase()), el("p", { class: "uitleg-klein" }, "Kies je versie en daarna het deel dat je wilt maken.")),
+      el("h2", {}, "📘 Oefenboekje " + V.naam.toLowerCase()), el("p", { class: "uitleg-klein" }, "Kies je versie en daarna het deel dat je wilt maken. Oefen met tips en uitleg, of maak het deel als toets.")),
     el("button", { class: "knop licht klein", type: "button", onclick: () => toonVak(vak) }, "Terug")));
   const v = versieVan(vak);
   const totaal = V.per[1] + V.per[2];
@@ -1943,11 +2075,15 @@ function toonBoekje(vak) {
   const delen = el("div", { class: "delen" });
   [1, 2].forEach(d => {
     const ids = idsBoekje(vak, v, d), p = voortgang(ids), key = `${vak}-boek-${v}-${d}`, r = S.runs[key];
+    const tkey = `${vak}-toets-${v}-${d}`, tr = S.runs[tkey], T = (S.toetsen || {})[tkey];
     delen.append(el("div", { class: "deelkaart" },
       el("div", { class: "deel-top" }, el("span", { class: "deel-nr" }, String(d)), el("div", {}, el("h3", {}, "Deel " + d), el("small", {}, `Versie ${v} · ${ids.length} opgaven`))),
       balk((p.gedaan / p.totaal) * 100),
       el("div", { class: "deel-stats num" }, el("span", {}, `${p.gedaan} van ${ids.length} gemaakt`), el("span", {}, `⭐ ${p.eerste} in één keer goed`)),
-      el("button", { class: "knop hoofd", type: "button", onclick: () => startBoekje(vak, v, d) }, r ? `Ga verder bij opgave ${Math.min(r.pos + 1, r.ids.length)}` : `Start Deel ${d}`)));
+      el("div", { class: "rij deel-knoppen" },
+        el("button", { class: "knop hoofd", type: "button", onclick: () => startBoekje(vak, v, d) }, r ? `Ga verder bij opgave ${Math.min(r.pos + 1, r.ids.length)}` : `Oefen Deel ${d}`),
+        el("button", { class: "knop", type: "button", onclick: () => startToets(vak, v, d) }, tr ? "Ga verder met de toets" : "Maak als toets")),
+      T ? el("button", { class: "laatste-toets num", type: "button", onclick: () => toonToetsUitslag(tkey) }, el("span", {}, "🏁 Laatste toets: ", el("b", {}, `${T.goed} van ${T.totaal} goed`)), el("u", {}, "Bekijk")) : null));
   });
   sc.append(el("section", { class: "kaartje stap" }, el("div", { class: "stap-kop" }, el("span", { class: "stapnr" }, "2"), "Kies het deel"), delen));
   if (vak === "lezen") sc.append(el("div", { class: "vb-strook" }, el("p", {}, el("b", {}, "📖 Zo werkt het. "), "De tekst staat links, de vraag rechts. Lees eerst de hele tekst. Met − en + maak je de tekst kleiner of groter.")));
@@ -2032,9 +2168,12 @@ function startRun(def, nieuw) {
   const bestaand = S.runs[def.key];
   if (bestaand && !nieuw) {
     const totaal = bestaand.fase === "herhaal" ? bestaand.herhaal.length : bestaand.ids.length;
+    const toets = bestaand.soort === "toets";
     return venster({
       titel: "🔁 Hier was je al mee bezig",
-      tekst: `${bestaand.titel}: je was bij ${bestaand.fase === "herhaal" ? "herhaling" : "opgave"} ${Math.min(bestaand.pos + 1, totaal)} van ${totaal}. Wil je verdergaan of opnieuw beginnen?`,
+      tekst: toets
+        ? `Toets ${bestaand.titel}: je hebt ${bestaand.ids.filter(x => heeftAntwoord(OPGAVEN[x], (bestaand.antw || {})[x])).length} van ${totaal} opgaven ingevuld. Wil je verdergaan of opnieuw beginnen?`
+        : `${bestaand.titel}: je was bij ${bestaand.fase === "herhaal" ? "herhaling" : "opgave"} ${Math.min(bestaand.pos + 1, totaal)} van ${totaal}. Wil je verdergaan of opnieuw beginnen?`,
       knoppen: [
         { tekst: "Opnieuw beginnen", klasse: "knop licht", actie: () => startRun(def, true) },
         { tekst: "Ga verder", klasse: "knop hoofd", actie: () => hervat(def.key) },
@@ -2044,9 +2183,11 @@ function startRun(def, nieuw) {
   const run = Object.assign({ pos: 0, fase: "hoofd", herhaal: [], res: {}, cur: null, tijd: Date.now() }, def);
   S.runs[def.key] = run; bewaar();
   huidig = run;
-  toonOpgave();
+  MARKERINGEN.clear();
+  toonRun();
 }
-function hervat(key) { huidig = S.runs[key]; if (!huidig) return toonStart(); toonOpgave(); }
+function hervat(key) { huidig = S.runs[key]; if (!huidig) return toonStart(); MARKERINGEN.clear(); toonRun(); }
+function toonRun() { if (huidig.soort === "toets") toonToets(); else toonOpgave(); }
 
 function huidigeId(run) { return run.fase === "herhaal" ? (run.herhaalIds || run.herhaal)[run.pos] : run.ids[run.pos]; }
 /* Herhaling: een parallelle opgave (zelfde deel en nummer) uit een andere versie, als die er is. */
@@ -2222,6 +2363,356 @@ function bekijkUitwerking(q) {
 }
 
 /* ============================================================
+   Toetsmodus: een heel deel zonder feedback, nakijken aan het eind
+   ============================================================ */
+function heeftAntwoord(q, a) {
+  if (a == null) return false;
+  if (isKeuze(q)) return q.twee ? a.length === 2 : a.length >= 1;
+  if (q.woord) return !!String(a).trim();
+  return Array.isArray(a) && a.length > 0 && a.every(x => String(x || "").trim());
+}
+function toetsGoed(q, a) {
+  if (!heeftAntwoord(q, a)) return false;
+  if (isKeuze(q)) return a.split("").sort().join("") === q.goed.split("").sort().join("");
+  if (q.woord) return nakijken(q, [{ value: a }]).soort === "goed";
+  return nakijken(q, a.map(v => ({ value: v || "" }))).soort === "goed";
+}
+function uitwerkingBlok(q) {
+  return el("div", { class: "uitwerking" },
+    el("h4", {}, q.vak === "rekenen" ? "📄 Zo reken je het uit" : "📄 Uitleg"),
+    q.vak === "rekenen" ? el("ol", {}, q.uitleg.map(s => el("li", { html: rijk(s) })))
+      : el("div", { style: "display:grid;gap:6px" }, q.uitleg.map((s, i) => el("p", { style: "margin:0" + (i === 0 && q.uitleg.length > 1 ? ";font-weight:900" : ""), html: esc(s) }))),
+    el("div", { class: "antwoordregel", html: "Het goede antwoord: " + antwoordHTML(q) }));
+}
+
+/* Antwoordpaneel voor de toets: kiezen of invullen, zonder nakijken. Met nakijk = true: alleen tonen. */
+function toetsPaneel(q, ad, antw, bijwerken, nakijk, volgende) {
+  ad.append(el("div", { class: "rij", style: "justify-content:space-between" }, el("span", { class: "paneelkop" }, "Jouw antwoord")));
+  const goed = nakijk ? toetsGoed(q, antw) : null;
+  let eerste = null;
+  if (isKeuze(q)) {
+    const tekst = opties(q);
+    const letters = q.mcL || tekst.map((_, i) => LETTERS[i]);
+    const lang = q.oh && tekst.some(t => plat(t).length > 46 || /class="zr"/.test(t));
+    const keus = new Set(String(antw || "").split("").filter(Boolean));
+    if (q.twee && !nakijk) ad.append(el("p", { class: "kies-twee" }, "Kies twee antwoorden."));
+    const opt = el("div", { class: "opties" + (q.mcL ? " letters" : "") + (q.vak === "taal" ? " taalkeuze" : "") });
+    const knoppen = letters.map((l, i) => {
+      const b = el("button", { class: "optie" + (lang ? " lang" : ""), type: "button", "data-l": l, "aria-label": `Antwoord ${l}` },
+        el("span", { class: "letter" }, l), q.mcL ? null : el("span", { class: "opt-tekst", html: tekst[i] }));
+      opt.append(b);
+      return b;
+    });
+    const ververs = () => knoppen.forEach(b => { const aan = keus.has(b.dataset.l); b.classList.toggle("gekozen", aan); b.setAttribute("aria-pressed", String(aan)); });
+    if (nakijk) {
+      knoppen.forEach(b => {
+        const l = b.dataset.l, gekozen = keus.has(l), juist = q.goed.includes(l);
+        b.disabled = true;
+        if (juist) b.classList.add("goed");
+        else if (gekozen) b.classList.add("fout", "gekozen-fout");
+      });
+    } else {
+      knoppen.forEach(b => b.addEventListener("click", () => {
+        const l = b.dataset.l;
+        if (q.twee) {
+          if (keus.has(l)) keus.delete(l);
+          else { if (keus.size >= 2) keus.delete([...keus][0]); keus.add(l); }
+        } else { const was = keus.has(l); keus.clear(); if (!was) keus.add(l); }
+        ververs();
+        bijwerken([...keus].sort().join(""));
+      }));
+      ververs();
+      eerste = knoppen.find(b => keus.has(b.dataset.l)) || knoppen[0];
+    }
+    ad.append(opt);
+  } else {
+    let vakken;
+    if (q.woord) {
+      const v = el("input", { class: "vak woordvak", type: "text", autocomplete: "off", autocapitalize: "off", spellcheck: "false", "aria-label": "Het woord" });
+      v.value = antw || "";
+      vakken = [v];
+      if (q.woord === "ww") ad.append(el("div", { class: "zin-vak woord-invul" }, q.zin[0] + " ", v, " " + q.zin[1]));
+      else ad.append(el("div", { class: "invul woord-invul" }, el("span", {}, "Het goede woord:"), v));
+    } else {
+      const groot = !!q.som || /\[frac\]|\[mixed\]/.test(q.antw || "");
+      const r = bouwInvul(q, q.som || q.antw, groot);
+      vakken = r.vakken;
+      vakken.forEach((v, i) => { v.value = (antw || [])[i] || ""; });
+      ad.append(r.wrap);
+    }
+    if (nakijk) vakken.forEach(v => { v.readOnly = true; v.classList.add(goed ? "goed" : "fout"); });
+    else {
+      vakken.forEach(v => {
+        v.addEventListener("input", () => bijwerken(q.woord ? vakken[0].value : vakken.map(x => x.value)));
+        v.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); e.stopPropagation(); volgende && volgende(); } });
+      });
+      eerste = vakken.find(v => !v.value) || vakken[0];
+    }
+  }
+  if (nakijk) {
+    const leeg = !heeftAntwoord(q, antw);
+    ad.append(el("div", { class: "melding " + (goed ? "goed" : "fout") }, el("span", { class: "m-ico" }, goed ? "✅" : "💥"),
+      el("div", {}, goed ? "Goed! Dit antwoord klopt." : leeg ? "Deze opgave had je niet ingevuld." : "Dit antwoord klopt niet.")));
+    ad.append(uitwerkingBlok(q));
+  }
+  return { focus: () => eerste && eerste.focus({ preventScroll: true }) };
+}
+
+function startToets(vak, v, d) {
+  const def = { key: `${vak}-toets-${v}-${d}`, vak, soort: "toets", titel: `${VAKKEN[vak].naam} · Versie ${v} · Deel ${d}`, ids: idsBoekje(vak, v, d), antw: {}, versie: v, deel: d };
+  if (S.runs[def.key]) return startRun(def);
+  venster({
+    titel: "🏁 Oefenen als een echte toets",
+    inhoud: el("div", { style: "display:grid;gap:10px" },
+      el("p", { style: "margin:0" }, `Je maakt alle ${def.ids.length} opgaven van Deel ${d}, net als bij de doorstroomtoets.`),
+      el("ul", { class: "toets-regels" },
+        el("li", {}, "Je krijgt geen tips en je hoort nog niet of je antwoord goed is."),
+        el("li", {}, "Je kunt terug naar een opgave en je antwoord veranderen."),
+        el("li", {}, "Klaar? Klik op Inleveren. Dan zie je je score en kijk je je fouten na."))),
+    knoppen: [{ tekst: "Annuleer", klasse: "knop licht", actie: () => {} }, { tekst: "Start de toets", klasse: "knop hoofd", actie: () => startRun(def, true) }],
+  });
+}
+
+function toonToets() {
+  const run = huidig;
+  run.antw = run.antw || {};
+  const ids = run.ids;
+  run.pos = Math.max(0, Math.min(run.pos, ids.length - 1));
+  const id = ids[run.pos], q = OPGAVEN[id];
+  wissel(true);
+  const telIngevuld = () => ids.filter(x => heeftAntwoord(OPGAVEN[x], run.antw[x])).length;
+  const tel = el("span", {});
+  const bk = el("div", { class: "balk", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": ids.length, "aria-label": "Ingevuld" }, el("i"));
+  const nav = el("nav", { class: "toets-nav", "aria-label": "Naar opgave" });
+  const navKnoppen = ids.map((x, i) => {
+    const b = el("button", { type: "button", class: "num" + (i === run.pos ? " nu" : ""), "aria-label": `Opgave ${OPGAVEN[x].nr}`, "aria-current": i === run.pos ? "step" : null, onclick: () => ga(i) }, String(OPGAVEN[x].nr));
+    nav.append(b); return b;
+  });
+  const ververs = () => {
+    const n = telIngevuld();
+    tel.textContent = `Opgave ${run.pos + 1} van ${ids.length} · ${n} ingevuld`;
+    bk.firstChild.style.width = (n / ids.length) * 100 + "%"; bk.setAttribute("aria-valuenow", n);
+    navKnoppen.forEach((b, i) => b.classList.toggle("ja", heeftAntwoord(OPGAVEN[ids[i]], run.antw[ids[i]])));
+    status.textContent = heeftAntwoord(q, run.antw[id]) ? "✅ Antwoord ingevuld" : "✏️ Nog niet ingevuld";
+  };
+  const ga = i => { run.pos = i; bewaarRun(); toonToets(); };
+  const volgende = () => run.pos + 1 < ids.length ? ga(run.pos + 1) : inleveren();
+  const inleveren = () => {
+    const open = ids.filter(x => !heeftAntwoord(OPGAVEN[x], run.antw[x]));
+    const nrs = open.map(x => OPGAVEN[x].nr);
+    venster({
+      titel: "🏁 Inleveren?",
+      tekst: open.length
+        ? `Je hebt ${open.length === 1 ? "opgave " + nrs[0] : open.length + " opgaven"} nog niet ingevuld${open.length > 1 ? ": " + (nrs.length > 8 ? nrs.slice(0, 8).join(", ") + " en nog meer" : nrs.slice(0, -1).join(", ") + " en " + nrs[nrs.length - 1]) : ""}. Lever je toch in?`
+        : "Je hebt alles ingevuld. Wil je je antwoorden nog een keer bekijken of lever je in?",
+      knoppen: [
+        { tekst: open.length ? "Verder met de toets" : "Nog even bekijken", klasse: "knop licht", actie: () => { if (open.length) ga(ids.indexOf(open[0])); } },
+        { tekst: "Inleveren", klasse: "knop hoofd", actie: () => leverToetsIn(run) },
+      ],
+    });
+  };
+
+  const sc = el("div", { class: "scherm" });
+  sc.append(el("div", { class: "spelbalk" },
+    el("button", { class: "knop licht klein", type: "button", onclick: () => { bewaarRun(); huidig = null; toonBoekje(run.vak); } }, "Stoppen"),
+    el("div", { class: "titel" }, el("div", { class: "teller num" }, el("b", {}, "Toets · " + run.titel), tel), bk),
+    el("button", { class: "knop klein", type: "button", onclick: inleveren }, "Inleveren")));
+  sc.append(nav);
+  const vorige = run.pos > 0 ? OPGAVEN[ids[run.pos - 1]] : null;
+  const nieuweTekst = q.vak === "lezen" && (!vorige || (vorige.t || []).join() !== (q.t || []).join());
+  const { kaart, ad } = bouwVraag(q, { nieuweTekst });
+  sc.append(kaart);
+  app.append(sc);
+  const status = el("b", {});
+  const paneel = toetsPaneel(q, ad, run.antw[id], a => { run.antw[id] = a; bewaarRun(); ververs(); }, false, volgende);
+  const laatste = run.pos + 1 >= ids.length;
+  const kVorige = el("button", { class: "knop licht", type: "button", disabled: run.pos === 0, onclick: () => ga(run.pos - 1) }, "‹ Vorige");
+  const kVolgende = el("button", { class: "knop hoofd", type: "button", onclick: volgende }, laatste ? "Inleveren" : "Volgende ›");
+  app.append(el("div", { class: "actiebalk uitleg toetsbalk" },
+    el("div", { class: "ab-binnen" },
+      el("div", { class: "ab-tekst" }, status, el("small", {}, "Je antwoord wordt meteen bewaard.")),
+      el("div", { class: "rij" }, kVorige, kVolgende))));
+  document.body.classList.add("met-balk");
+  toetsActie = volgende;
+  ververs();
+  const nu = nav.querySelector(".nu"); if (nu && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = nu.offsetLeft - nav.clientWidth / 2;
+  bewaarRun();
+  paneel.focus();
+}
+
+function leverToetsIn(run) {
+  const uitslag = {};
+  run.ids.forEach(id => {
+    const goed = toetsGoed(OPGAVEN[id], run.antw[id]);
+    uitslag[id] = goed;
+    if (heeftAntwoord(OPGAVEN[id], run.antw[id])) noteer(id, goed ? "eerste" : "uitleg");
+  });
+  const goed = Object.values(uitslag).filter(Boolean).length;
+  S.toetsen = S.toetsen || {};
+  S.toetsen[run.key] = { key: run.key, vak: run.vak, versie: run.versie, deel: run.deel, titel: run.titel, ids: run.ids, antw: run.antw, uitslag, goed, totaal: run.ids.length, datum: Date.now() };
+  delete S.runs[run.key];
+  huidig = null;
+  bewaar();
+  toonToetsUitslag(run.key, true);
+}
+
+function toetsOnderdelen(T) {
+  const groepen = new Map();
+  T.ids.forEach(id => {
+    const q = OPGAVEN[id];
+    let k, naam;
+    if (q.vak === "lezen") { const b = LEESBLOKKEN.find(x => x.id === q.blok); k = q.blok; naam = (TEKSTSOORTEN.find(s => s.id === b.soort) || {}).icoon + " " + b.titel; }
+    else { k = q.dom; const d = DOMEINEN[q.vak].find(x => x.id === q.dom); naam = d ? d.icoon + " " + d.naam : q.label; }
+    if (!groepen.has(k)) groepen.set(k, { naam, goed: 0, totaal: 0 });
+    const g = groepen.get(k); g.totaal++; if (T.uitslag[id]) g.goed++;
+  });
+  if (T.vak !== "lezen") {
+    const volg = DOMEINEN[T.vak].map(d => d.id);
+    return [...groepen.entries()].sort((a, b) => volg.indexOf(a[0]) - volg.indexOf(b[0])).map(e => e[1]);
+  }
+  return [...groepen.values()];
+}
+
+function toonToetsUitslag(key, vers) {
+  const T = (S.toetsen || {})[key];
+  if (!T) return toonStart();
+  huidig = null; wissel(false);
+  const pct = T.totaal ? T.goed / T.totaal : 0;
+  const kop = pct >= 0.9 ? "Fantastisch gedaan!" : pct >= 0.7 ? "Goed gedaan!" : pct >= 0.5 ? "Mooi gewerkt!" : "Knap dat je de hele toets hebt gemaakt!";
+  const R = 72, C = 2 * Math.PI * R;
+  const ring = el("div", { class: "score-ring", html:
+    `<svg viewBox="0 0 170 170"><circle cx="85" cy="85" r="${R}" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="14"/>` +
+    `<circle cx="85" cy="85" r="${R}" fill="none" stroke="#ffc93c" stroke-width="14" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${vers ? C : C * (1 - pct)}" id="ringboog"/></svg>` +
+    `<div class="waarde"><b class="num">${T.goed}</b><small>van ${T.totaal}</small></div>` });
+  const datum = new Date(T.datum).toLocaleDateString("nl-NL", { day: "numeric", month: "long" });
+  const scoreKaart = el("section", { class: "score-kaart" }, el("h2", {}, "🏁 " + kop), el("p", {}, "Toets · " + T.titel), ring, el("p", {}, "goed"), el("small", { class: "toets-datum" }, "Ingeleverd op " + datum));
+
+  const onderdelen = el("div", { class: "onderdelen" });
+  toetsOnderdelen(T).forEach(g => onderdelen.append(el("div", { class: "onderdeel num" },
+    el("div", { class: "od-kop" }, el("b", {}, g.naam), el("span", {}, `${g.goed} van ${g.totaal} goed`)),
+    balk2(g.goed, g.goed, g.totaal))));
+
+  const fouten = T.ids.filter(id => !T.uitslag[id]);
+  const tegels = el("div", { class: "tegels" });
+  T.ids.forEach((id, i) => tegels.append(el("button", { class: "tegel num " + (T.uitslag[id] ? "eerste" : "uitleg"), type: "button", title: T.uitslag[id] ? "goed · bekijk" : "fout · kijk na", onclick: () => toonNakijk(key, T.ids, i) }, String(OPGAVEN[id].nr))));
+  const knoppen = el("div", { class: "rij" });
+  if (fouten.length) {
+    knoppen.append(el("button", { class: "knop hoofd", type: "button", onclick: () => toonNakijk(key, fouten, 0) }, `Kijk je ${fouten.length === 1 ? "fout" : fouten.length + " fouten"} na`));
+    knoppen.append(el("button", { class: "knop", type: "button", onclick: () => startRun({ key: `${T.vak}-lastig`, vak: T.vak, soort: "lastig", titel: "Fouten uit de toets", ids: fouten }, true) }, "Oefen je fouten met hulp"));
+  }
+  knoppen.append(el("button", { class: "knop licht", type: "button", onclick: () => toonBoekje(T.vak) }, "Terug naar het oefenboekje"));
+  const detail = el("section", { class: "kaartje", style: "display:grid;gap:16px" },
+    el("h3", { class: "sectiekop" }, "📊 Per onderdeel"), onderdelen,
+    el("h3", { class: "sectiekop" }, "🎯 Jouw opgaven"),
+    el("p", { class: "uitleg-klein", style: "margin:0" }, "Klik op een opgave om je antwoord en de uitleg te bekijken."),
+    tegels,
+    el("div", { class: "legenda num" }, el("span", {}, el("i", { class: "eerste" }), `Goed (${T.goed})`), el("span", {}, el("i", { class: "uitleg" }), `Fout of niet ingevuld (${fouten.length})`)),
+    knoppen);
+  app.append(el("div", { class: "scherm" }, el("div", { class: "resultaat" }, scoreKaart, detail)));
+  if (vers) {
+    requestAnimationFrame(() => setTimeout(() => { const b = $("#ringboog"); if (b) { b.style.transition = "stroke-dashoffset 1.2s ease"; b.style.strokeDashoffset = String(C * (1 - pct)); } }, 60));
+    if (pct >= 0.7) confetti();
+  }
+}
+
+function toonNakijk(key, lijst, i) {
+  const T = S.toetsen[key];
+  const id = lijst[i], q = OPGAVEN[id];
+  wissel(true);
+  const sc = el("div", { class: "scherm" });
+  const alleenFouten = lijst.length !== T.ids.length;
+  sc.append(el("div", { class: "spelbalk" },
+    el("button", { class: "knop licht klein", type: "button", onclick: () => toonToetsUitslag(key) }, "Naar je score"),
+    el("div", { class: "titel" }, el("div", { class: "teller num" }, el("b", {}, "Nakijken · " + T.titel), el("span", {}, `${alleenFouten ? "Fout" : "Opgave"} ${i + 1} van ${lijst.length}`)), balk(((i + 1) / lijst.length) * 100)),
+    el("span", {})));
+  const vorige = i > 0 ? OPGAVEN[lijst[i - 1]] : null;
+  const nieuweTekst = q.vak === "lezen" && (!vorige || (vorige.t || []).join() !== (q.t || []).join());
+  const { kaart, ad } = bouwVraag(q, { nieuweTekst });
+  sc.append(kaart);
+  app.append(sc);
+  toetsPaneel(q, ad, T.antw[id], null, true);
+  const laatste = i + 1 >= lijst.length;
+  const kVolgende = el("button", { class: "knop hoofd", type: "button", onclick: () => laatste ? toonToetsUitslag(key) : toonNakijk(key, lijst, i + 1) }, laatste ? "Naar je score" : "Volgende ›");
+  app.append(el("div", { class: "actiebalk uitleg toetsbalk" },
+    el("div", { class: "ab-binnen" },
+      el("div", { class: "ab-tekst" }, el("b", {}, T.uitslag[id] ? "✅ Goed" : "📄 Lees de uitleg goed door"), el("small", {}, `Opgave ${q.nr}`)),
+      el("div", { class: "rij" }, el("button", { class: "knop licht", type: "button", disabled: i === 0, onclick: () => toonNakijk(key, lijst, i - 1) }, "‹ Vorige"), kVolgende))));
+  document.body.classList.add("met-balk");
+  toetsActie = () => kVolgende.click();
+}
+
+/* ============================================================
+   Mijn voortgang (voor de leerling)
+   ============================================================ */
+function balk2(eerste, gemaakt, totaal) {
+  const p = x => totaal ? (x / totaal) * 100 : 0;
+  return el("div", { class: "balk balk2", role: "img", "aria-label": `${gemaakt} van ${totaal} gemaakt, ${eerste} in één keer goed` },
+    el("i", { class: "b-goed", style: `width:${p(eerste)}%` }), el("i", { class: "b-gemaakt", style: `width:${p(gemaakt - eerste)}%` }));
+}
+const lastigeIds = (vak, filter) => VOLGORDE.filter(id => { const q = OPGAVEN[id], s = S.stats[id]; return q.vak === vak && s && s.n && s.b < 3 && (!filter || filter(q)); });
+function oefenLastig(vak, ids, titel) { startRun({ key: `${vak}-lastig`, vak, soort: "lastig", titel: titel || "Mijn lastige opgaven", ids }, true); }
+
+function toonVoortgang(vak) {
+  vak = VAKKEN[vak] ? vak : "rekenen";
+  huidig = null; wissel(false);
+  const V = VAKKEN[vak];
+  const sc = el("div", { class: "scherm" });
+  sc.append(el("div", { class: "rij", style: "justify-content:space-between" },
+    el("div", { class: "welkom" }, kruimel({ tekst: "Start", actie: toonStart }, { tekst: "Mijn voortgang" }),
+      el("h2", {}, "📊 Mijn voortgang"), el("p", { class: "uitleg-klein" }, "Zo gaat het oefenen op dit apparaat.")),
+    el("button", { class: "knop licht klein", type: "button", onclick: toonStart }, "Terug")));
+  const tabs = el("div", { class: "tabs", role: "tablist" });
+  VAK_VOLGORDE.forEach(x => tabs.append(el("button", { type: "button", role: "tab", "aria-selected": String(x === vak), onclick: () => toonVoortgang(x) }, VAKKEN[x].naam)));
+  sc.append(tabs);
+
+  const ids = idsVak(vak), p = voortgang(ids), lastig = lastigeIds(vak);
+  const stat = (getal, tekst, klasse) => el("div", { class: "vg-stat " + (klasse || "") }, el("b", { class: "num" }, getal), el("small", {}, tekst));
+  const top = el("section", { class: "kaartje vg-top" },
+    el("h3", { class: "sectiekop" }, V.icoon + " " + V.naam),
+    el("div", { class: "vg-stats" },
+      stat(`${p.gedaan}/${p.totaal}`, "opgaven gemaakt"),
+      stat(String(p.eerste), "in één keer goed", "groen"),
+      stat(String(lastig.length), lastig.length === 1 ? "lastige opgave" : "lastige opgaven", "oranje")),
+    balk2(p.eerste, p.gedaan, p.totaal),
+    el("div", { class: "legenda num" }, el("span", {}, el("i", { class: "eerste" }), "In één keer goed"), el("span", {}, el("i", { class: "gemaakt" }), "Gemaakt met hulp of uitleg"), el("span", {}, el("i", { class: "leeg" }), "Nog niet gemaakt")),
+    lastig.length
+      ? el("div", { class: "vg-actie" }, el("p", { class: "uitleg-klein", style: "margin:0" }, "Lastige opgaven zijn opgaven die je nog niet in één keer goed had. Oefen ze nog eens, met tips en uitleg."),
+        el("button", { class: "knop hoofd", type: "button", onclick: () => oefenLastig(vak, lastig) }, `Oefen mijn ${lastig.length === 1 ? "lastige opgave" : lastig.length + " lastige opgaven"}`))
+      : el("p", { class: "uitleg-klein", style: "margin:0" }, p.gedaan ? "Je hebt geen lastige opgaven: alles wat je maakte, was in één keer goed. Knap!" : "Je hebt hier nog niet geoefend. Kies een oefenboekje om te beginnen."));
+  sc.append(top);
+
+  const toetsen = Object.values(S.toetsen || {}).filter(t => t.vak === vak).sort((a, b) => a.versie.localeCompare(b.versie) || a.deel - b.deel);
+  if (toetsen.length) {
+    const lijst = el("div", { class: "vg-toetsen" });
+    toetsen.forEach(t => lijst.append(el("button", { class: "vg-toets", type: "button", onclick: () => toonToetsUitslag(t.key) },
+      el("span", { class: "vt-score num" }, el("b", {}, String(t.goed)), el("small", {}, "van " + t.totaal)),
+      el("span", { class: "vt-tekst" }, el("b", {}, `Versie ${t.versie} · Deel ${t.deel}`), el("small", {}, "Ingeleverd op " + new Date(t.datum).toLocaleDateString("nl-NL", { day: "numeric", month: "long" }))),
+      el("span", { class: "knop licht klein" }, "Bekijk"))));
+    sc.append(el("section", { class: "kaartje", style: "display:grid;gap:12px" }, el("h3", { class: "sectiekop" }, "🏁 Mijn toetsen"), lijst));
+  }
+
+  const grid = el("div", { class: "vg-grid" });
+  const kaart = (titel, sub, idsDeel, filter, rijen) => {
+    const pp = voortgang(idsDeel), ll = lastigeIds(vak, filter);
+    return el("section", { class: "kaartje vg-deel" },
+      el("div", { class: "vg-deel-kop" }, el("h3", {}, titel), el("small", { class: "num" }, sub || `${pp.gedaan} van ${pp.totaal} gemaakt · ${pp.eerste} in één keer goed`)),
+      balk2(pp.eerste, pp.gedaan, pp.totaal),
+      rijen && rijen.length ? el("div", { class: "vg-rijen" }, rijen) : null,
+      ll.length ? el("button", { class: "knop klein", type: "button", onclick: () => oefenLastig(vak, ll, "Lastig: " + titel.replace(/^\S+\s/, "")) }, `Oefen ${ll.length === 1 ? "1 lastige opgave" : ll.length + " lastige opgaven"}`) : null);
+  };
+  const rij = (naam, idsRij) => { const r = voortgang(idsRij); return el("div", { class: "vg-rij num" }, el("span", {}, naam), balk2(r.eerste, r.gedaan, r.totaal), el("small", {}, `${r.gedaan}/${r.totaal}`)); };
+  if (V.modus === "domeinen") {
+    DOMEINEN[vak].forEach(d => grid.append(kaart(d.icoon + " " + d.naam, null, idsDomein(vak, d.id), q => q.dom === d.id,
+      d.subs.filter(s => idsSub(vak, s.id).length).map(s => rij(s.naam, idsSub(vak, s.id))))));
+  } else {
+    TEKSTSOORTEN.forEach(s => grid.append(kaart(s.icoon + " " + s.naam, null, idsSoort(s.id), q => q.soort === s.id,
+      LEESBLOKKEN.filter(b => b.soort === s.id).map(b => rij(`${b.titel} (${b.versie})`, b.ids)))));
+  }
+  sc.append(grid);
+  app.append(sc);
+}
+
+/* ============================================================
    Leerkrachtmodus
    ============================================================ */
 let leerkrachtOpen = false;
@@ -2295,10 +2786,10 @@ function toonLeerkracht() {
   else TEKSTSOORTEN.forEach(s => { const p = voortgang(idsSoort(s.id)); overzicht.append(el("div", { class: "lk-stat num" }, el("b", {}, s.icoon + " " + s.naam), balk((p.gedaan / p.totaal) * 100), el("small", {}, `${p.gedaan} van ${p.totaal} gemaakt · ${p.eerste} in één keer goed`))); });
   const wis = el("div", { class: "gevaar" },
     el("b", {}, "🗑️ Voortgang op deze laptop wissen"),
-    el("p", { class: "uitleg-klein", style: "margin:0" }, "Alle scores en opgaven waar een leerling mee bezig was, worden gewist, bij alle drie de onderdelen. Dit kan niet ongedaan worden gemaakt."),
+    el("p", { class: "uitleg-klein", style: "margin:0" }, "Alle scores, toetsen en opgaven waar een leerling mee bezig was, worden gewist, bij alle drie de onderdelen. Dit kan niet ongedaan worden gemaakt."),
     el("div", {}, el("button", { class: "knop licht klein", type: "button", onclick: () => venster({
       titel: "🗑️ Alles wissen?", tekst: "Weet je zeker dat je alle voortgang op deze laptop wilt wissen?",
-      knoppen: [{ tekst: "Annuleer", klasse: "knop licht", actie: () => {} }, { tekst: "Ja, wis alles", klasse: "knop", actie: () => { S.stats = {}; S.runs = {}; bewaar(); toonLeerkracht(); } }],
+      knoppen: [{ tekst: "Annuleer", klasse: "knop licht", actie: () => {} }, { tekst: "Ja, wis alles", klasse: "knop", actie: () => { S.stats = {}; S.runs = {}; S.toetsen = {}; bewaar(); toonLeerkracht(); } }],
     }) }, "Wis alle voortgang")));
   sc.append(el("section", { class: "kaartje", style: "display:grid;gap:14px" }, el("h3", { class: "sectiekop" }, `📊 Voortgang ${V.naam.toLowerCase()} op deze laptop`), overzicht, wis));
   app.append(sc);
@@ -2580,7 +3071,7 @@ document.addEventListener("keydown", e => {
 })();
 
 /* test-haakje voor automatische controle */
-window.__dt = { OPGAVEN, VOLGORDE, TEKSTEN, LEESBLOKKEN, nakijken, leesGetal, antwoordKort, startRun, toonPresentatie, toonLeerkracht, toonOpgave, get huidig() { return huidig; }, get S() { return S; } };
+window.__dt = { toetsGoed, heeftAntwoord, toonVoortgang, startToets, toonToetsUitslag, MARKERINGEN, OPGAVEN, VOLGORDE, TEKSTEN, LEESBLOKKEN, nakijken, leesGetal, antwoordKort, startRun, toonPresentatie, toonLeerkracht, toonOpgave, get huidig() { return huidig; }, get S() { return S; } };
 
 toonStart();
 
