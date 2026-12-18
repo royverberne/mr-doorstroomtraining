@@ -866,6 +866,35 @@ const DOWNLOADS = {
 "paginas": 3,
 "kb": 51
 }
+],
+"B": [
+{
+"soort": "oefenboekje",
+"naam": "Oefenboekje",
+"uitleg": "Omslag, Deel 1 en 2 en uitrekenpapier",
+"bestand": "pdf/doorstroomtraining-rekenen-versie-b-oefenboekje.pdf",
+"downloadnaam": "Doorstroomtraining Rekenen - Versie B - oefenboekje.pdf",
+"paginas": 24,
+"kb": 2831
+},
+{
+"soort": "antwoordformulier",
+"naam": "Antwoordformulier",
+"uitleg": "Antwoordformulier om in te vullen",
+"bestand": "pdf/doorstroomtraining-rekenen-versie-b-antwoordformulier.pdf",
+"downloadnaam": "Doorstroomtraining Rekenen - Versie B - antwoordformulier.pdf",
+"paginas": 6,
+"kb": 218
+},
+{
+"soort": "nakijkblad",
+"naam": "Nakijkblad",
+"uitleg": "Antwoorden met berekening per opgave",
+"bestand": "pdf/doorstroomtraining-rekenen-versie-b-nakijkblad.pdf",
+"downloadnaam": "Doorstroomtraining Rekenen - Versie B - nakijkblad.pdf",
+"paginas": 4,
+"kb": 114
+}
 ]
 },
 "taal": {
@@ -1257,6 +1286,1046 @@ A: {
 },
 };
 
+/* Doorstroomtraining Rekenen – Versie B (gegenereerd uit rb/content.py) */
+REKENEN_RAW.B = {
+ "1": [
+  {
+   "label": "SCHATTEN",
+   "tekst": "Ilse houdt bij hoeveel stappen zij in een week zet.\nHoeveel stappen heeft zij ongeveer per dag gezet?",
+   "mc": [
+    "100",
+    "1000",
+    "10 000",
+    "100 000"
+   ],
+   "goed": "C",
+   "tip": "Een week heeft 7 dagen. Rond 69 860 af naar een getal dat je makkelijk door 7 kunt delen.",
+   "uitleg": [
+    "Een week heeft 7 dagen.",
+    "69 860 is ongeveer 70 000.",
+    "70 000 : 7 = 10 000 stappen per dag."
+   ],
+   "img": "rb-d1q1"
+  },
+  {
+   "label": "WINDRICHTINGEN",
+   "tekst": "In welke windrichting ligt de vuurtoren, gezien vanaf het strandhuisje van Mila?",
+   "mc": [
+    "in het noordoosten",
+    "in het noordwesten",
+    "in het zuidoosten",
+    "in het zuidwesten"
+   ],
+   "goed": "D",
+   "tip": "Let op de pijl met de N: die wijst naar het noorden, en dat is hier niet boven. Draai de kaart in gedachten zo dat de N boven staat.",
+   "uitleg": [
+    "De noordpijl wijst naar beneden. Dan is boven het zuiden, rechts het westen en links het oosten.",
+    "De vuurtoren ligt rechtsboven het strandhuisje: dat is zuid en west.",
+    "De vuurtoren ligt dus in het zuidwesten."
+   ],
+   "img": "rb-d1q2"
+  },
+  {
+   "label": "VERHOUDINGEN",
+   "tekst": "Welke zak appels is naar verhouding het goedkoopst?",
+   "mcL": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "goed": "B",
+   "tip": "Reken voor elke zak uit wat 1 appel kost.",
+   "uitleg": [
+    "A: € 1,80 : 4 = € 0,45 per appel",
+    "B: € 2,58 : 6 = € 0,43 per appel",
+    "C: € 3,96 : 9 = € 0,44 per appel",
+    "D: € 5,52 : 12 = € 0,46 per appel",
+    "Bij zak B betaal je het minst per appel."
+   ],
+   "img": "rb-d1q3"
+  },
+  {
+   "label": "BREUKEN",
+   "tekst": "Lotte vult haar fles van 2 liter voor {{3/4}} deel met water.\nHoeveel liter water zit er in de fles?",
+   "mc": [
+    "0,75 liter",
+    "1,25 liter",
+    "1,5 liter",
+    "1,75 liter"
+   ],
+   "goed": "C",
+   "tip": "Reken eerst uit hoeveel liter {{1/4}} deel van 2 liter is.",
+   "uitleg": [
+    "{{1/4}} van 2 liter = 2 : 4 = 0,5 liter",
+    "{{3/4}} van 2 liter = 3 × 0,5 = 1,5 liter"
+   ],
+   "img": "rb-d1q4"
+  },
+  {
+   "label": "GRAFIEKEN",
+   "tekst": "Welke dag hoort in de titel van het cirkeldiagram te staan?",
+   "mc": [
+    "maandag",
+    "dinsdag",
+    "woensdag",
+    "donderdag"
+   ],
+   "goed": "B",
+   "tip": "Lees in het cirkeldiagram af welk deel brood, wrap en salade is. Zoek daarna de staaf met precies dezelfde verdeling.",
+   "uitleg": [
+    "In het cirkeldiagram: brood {{1/2}} (50%), wrap {{1/4}} (25%) en salade {{1/4}} (25%).",
+    "Dinsdag: brood 50%, wrap 25% en salade 25%.",
+    "Let op: woensdag heeft ook 50% brood, maar daar is de wrap 40%.",
+    "Het cirkeldiagram hoort bij dinsdag."
+   ],
+   "img": "rb-d1q5"
+  },
+  {
+   "label": "SCHATTEN",
+   "tekst": "Hoeveel is 398 × 0,26 ongeveer?",
+   "mc": [
+    "100",
+    "400",
+    "1000",
+    "4000"
+   ],
+   "goed": "A",
+   "tip": "0,26 is bijna 0,25. Keer 0,25 is hetzelfde als een kwart nemen.",
+   "uitleg": [
+    "0,26 is ongeveer 0,25: dat is een kwart.",
+    "398 is ongeveer 400.",
+    "Een kwart van 400 is 100."
+   ]
+  },
+  {
+   "label": "METEN",
+   "som": "6,2 km = [_] hm",
+   "goed": [
+    62
+   ],
+   "bijna": {
+    "620": "Let op: 1 km = 10 hm, niet 100.",
+    "0.62": "Andersom! Een hectometer is kleiner dan een kilometer. Je krijgt dus een groter getal."
+   },
+   "tip": "Hoeveel hectometer is 1 kilometer?",
+   "uitleg": [
+    "1 km = 10 hm",
+    "6,2 km = 6,2 × 10 = 62 hm"
+   ]
+  },
+  {
+   "label": "PROCENTEN",
+   "tekst": "In de bibliotheek staan boeken voor volwassenen en voor kinderen.\n60% van de boeken is voor volwassenen, de rest is voor kinderen.\nEen kwart van de kinderboeken is een stripboek.\nHoeveel procent van alle boeken is een stripboek?",
+   "antw": "[_] %",
+   "goed": [
+    10
+   ],
+   "bijna": {
+    "40": "Dat zijn alle kinderboeken. Maar maar een kwart daarvan is een stripboek.",
+    "25": "Een kwart is 25% van de kinderboeken, niet van alle boeken.",
+    "15": "Let op: de stripboeken horen bij de kinderboeken, niet bij de boeken voor volwassenen."
+   },
+   "tip": "Reken eerst uit hoeveel procent van de boeken voor kinderen is.",
+   "uitleg": [
+    "Volwassenen: 60%. Kinderen: 100% − 60% = 40%.",
+    "Een kwart van 40% = 40 : 4 = 10%."
+   ]
+  },
+  {
+   "label": "GELD EN TIJD",
+   "tekst": "Mees huurt een waterfiets van 10.15 tot 12.45 uur.\nHoeveel euro moet hij betalen?",
+   "antw": "€ [_]",
+   "goed": [
+    18
+   ],
+   "geld": true,
+   "bijna": {
+    "20": "Kijk nog eens naar de prijzen: een heel uur kost € 7. Dat is goedkoper dan twee halve uren.",
+    "21": "Van 10.15 tot 12.45 uur is geen 3 uur. Reken het nog eens na.",
+    "17.5": "Een half uur kost € 4, niet € 3,50. Kijk nog eens naar het bord."
+   },
+   "tip": "Hoe lang huurt Mees de waterfiets? Reken met hele uren en een half uur.",
+   "uitleg": [
+    "Van 10.15 tot 12.45 uur is 2 uur en een half uur.",
+    "2 uur × € 7 = € 14",
+    "Een half uur = € 4",
+    "€ 14 + € 4 = € 18"
+   ],
+   "img": "rb-d1q9"
+  },
+  {
+   "label": "BEWERKINGEN",
+   "som": "2600 − 35 × 40 = [_]",
+   "goed": [
+    1200
+   ],
+   "bijna": {
+    "102600": "Let op de volgorde: eerst keer, daarna pas min."
+   },
+   "tip": "Eerst keer, dan min.",
+   "uitleg": [
+    "Eerst keer: 35 × 40 = 1400",
+    "Dan min: 2600 − 1400 = 1200"
+   ]
+  },
+  {
+   "label": "INHOUD",
+   "tekst": "Voor het schoolfeest staan er 3 kratten met flessen limonade klaar.\nIn elk krat zitten 8 flessen van 1,5 liter.\nHoeveel glazen van 20 centiliter kan meester Joost daarmee vullen?",
+   "antw": "[_] glazen",
+   "goed": [
+    180
+   ],
+   "bijna": {
+    "36": "Dat is het aantal liters. Hoeveel glazen kun je daarmee vullen?",
+    "120": "Let op: de flessen zijn 1,5 liter, niet 1 liter.",
+    "24": "Dat is het aantal flessen. Hoeveel liter is dat? En hoeveel glazen?"
+   },
+   "tip": "Reken eerst uit hoeveel liter limonade er is. Hoeveel glazen van 20 cl passen er in 1 liter?",
+   "uitleg": [
+    "3 kratten × 8 flessen = 24 flessen",
+    "24 × 1,5 liter = 36 liter",
+    "1 liter = 100 cl. Daar passen 5 glazen van 20 cl in.",
+    "36 × 5 = 180 glazen"
+   ],
+   "img": "rb-d1q11"
+  },
+  {
+   "label": "GEMIDDELDE",
+   "tekst": "Wat is het gemiddelde van deze getallen?",
+   "antw": "[_]",
+   "goed": [
+    7.5
+   ],
+   "bijna": {
+    "37.5": "Dat is het totaal. Deel het nog door het aantal getallen.",
+    "9.375": "Tel goed hoeveel getallen er zijn: het zijn er 5."
+   },
+   "tip": "Tel alle getallen op. Deel het totaal daarna door het aantal getallen.",
+   "uitleg": [
+    "7,4 + 6,8 + 8,1 + 7,7 + 7,5 = 37,5",
+    "37,5 : 5 = 7,5"
+   ],
+   "img": "rb-d1q12"
+  },
+  {
+   "label": "BREUKEN",
+   "tekst": "Op de muziekschool spelen 18 van de 45 leerlingen gitaar.\nWelk deel van de leerlingen speelt gitaar?\nVereenvoudig de breuk zo ver mogelijk.",
+   "antw": "[frac] deel",
+   "goed": [
+    2,
+    5
+   ],
+   "tip": "Schrijf het eerst als breuk: {{18/45}}. Deel daarna de teller en de noemer door hetzelfde getal.",
+   "uitleg": [
+    "18 van de 45 = {{18/45}}",
+    "Deel de teller en de noemer door 9: {{18/45}} = {{2/5}}"
+   ]
+  },
+  {
+   "label": "BEWERKINGEN",
+   "som": "8736 : 6 = [_]",
+   "goed": [
+    1456
+   ],
+   "tip": "Splits 8736 in handige stukken, bijvoorbeeld 8400 en 336.",
+   "uitleg": [
+    "8400 : 6 = 1400",
+    "336 : 6 = 56",
+    "1400 + 56 = 1456"
+   ]
+  },
+  {
+   "label": "METEN",
+   "tekst": "Bij de gymzaal liggen 18 matten op een stapel.\nElke mat is 8 centimeter dik.\nHoeveel meter hoog is de stapel?",
+   "antw": "[_] meter",
+   "goed": [
+    1.44
+   ],
+   "bijna": {
+    "144": "Dat is in centimeters. Hoeveel meter is dat?",
+    "14.4": "Let op: 100 centimeter is 1 meter, niet 10."
+   },
+   "tip": "Reken eerst uit hoe hoog de stapel is in centimeters. Hoeveel centimeter is 1 meter?",
+   "uitleg": [
+    "18 × 8 cm = 144 cm",
+    "100 cm = 1 meter, dus 144 cm = 1,44 meter"
+   ],
+   "img": "rb-d1q15"
+  },
+  {
+   "label": "BREUKEN",
+   "som": "{{2/3}} + {{1/6}} = [frac]",
+   "goed": [
+    5,
+    6
+   ],
+   "tip": "Maak eerst de noemers gelijk. Hoeveel zesde is {{2/3}}?",
+   "uitleg": [
+    "{{2/3}} = {{4/6}}",
+    "{{4/6}} + {{1/6}} = {{5/6}}"
+   ]
+  },
+  {
+   "label": "TIJD",
+   "tekst": "Jesse wil van het Park naar het Zwembad.\nHij wil om tien voor half 5 bij het Zwembad zijn.\nHoe laat vertrekt de laatste tram die Jesse kan nemen om op tijd te zijn?",
+   "antw": "[_] . [_] uur",
+   "goed": [
+    16,
+    0
+   ],
+   "tijd": true,
+   "bijna": {
+    "9": "Dat is de tijd bij het Zwembad. Hoe laat vertrekt die tram bij het Park?",
+    "12": "Die tram is pas om 16.21 uur bij het Zwembad. Dan is Jesse te laat."
+   },
+   "tip": "Tien voor half 5 is 16.20 uur. Zoek in de rij van het Zwembad de laatste tram die er vóór 16.20 uur is. Kijk dan in dezelfde kolom bij het Park.",
+   "uitleg": [
+    "Tien voor half 5 = 16.20 uur.",
+    "De tram die om 16.09 uur bij het Zwembad is, vertrekt om 16.00 uur bij het Park.",
+    "De volgende tram komt pas om 16.21 uur aan. Dan is Jesse te laat."
+   ],
+   "img": "rb-d1q17"
+  },
+  {
+   "label": "PROCENTEN",
+   "som": "14 van de 35 = [_] %",
+   "goed": [
+    40
+   ],
+   "bijna": {
+    "14": "Dat is het aantal. Hoeveel procent is 14 van de 35?"
+   },
+   "tip": "Maak er een breuk van en vereenvoudig: {{14/35}}.",
+   "uitleg": [
+    "14 van de 35 = {{14/35}} = {{2/5}}",
+    "{{2/5}} = {{40/100}} = 40%"
+   ]
+  },
+  {
+   "label": "METEN",
+   "tekst": "In de gieter van Bas zit 2350 milliliter water.\nHoeveel liter is dat?",
+   "antw": "[_] liter",
+   "goed": [
+    2.35
+   ],
+   "bijna": {
+    "23.5": "Bijna! 1000 heeft drie nullen. Schuif de komma 3 plaatsen.",
+    "235": "Bijna! 1000 heeft drie nullen. Schuif de komma 3 plaatsen."
+   },
+   "tip": "1000 milliliter = 1 liter.",
+   "uitleg": [
+    "1000 ml = 1 liter",
+    "2350 : 1000 = 2,35 liter"
+   ]
+  },
+  {
+   "label": "GETALLENLIJN",
+   "tekst": "Welk getal moet bij de pijl staan?",
+   "antw": "[_]",
+   "goed": [
+    140000
+   ],
+   "bijna": {
+    "130000": "Kijk goed: het kleine streepje staat precies halverwege twee grote streepjes."
+   },
+   "tip": "Hoe groot is één grote stap? Bij welke grote streepjes staat de pijl tussenin?",
+   "uitleg": [
+    "Grote streepjes: 0 – 40 000 – 80 000 – 120 000 – 160 000.",
+    "De pijl staat precies halverwege 120 000 en 160 000.",
+    "Dat is 140 000."
+   ],
+   "img": "rb-d1q20"
+  },
+  {
+   "label": "PROCENTEN",
+   "tekst": "Tim koopt een skateboard en een helm.\nHij krijgt 25% korting.\nHoeveel moet Tim betalen?",
+   "antw": "€ [_]",
+   "goed": [
+    120
+   ],
+   "geld": true,
+   "bijna": {
+    "40": "Dat is de korting. Hoeveel moet Tim nog betalen?",
+    "160": "Dat is de prijs zonder korting. Haal de korting er nog af."
+   },
+   "tip": "Reken eerst uit hoeveel het skateboard en de helm samen kosten. 25% is een kwart.",
+   "uitleg": [
+    "€ 115 + € 45 = € 160",
+    "25% = {{1/4}}. Een kwart van € 160 = € 40",
+    "€ 160 − € 40 = € 120"
+   ],
+   "img": "rb-d1q21"
+  },
+  {
+   "label": "OMTREK",
+   "tekst": "Hoeveel centimeter is de omtrek van de rechthoek?",
+   "antw": "[_] cm",
+   "goed": [
+    19
+   ],
+   "bijna": {
+    "19.5": "Dat is de oppervlakte. De omtrek is de lengte van de hele rand.",
+    "9.5": "Dat zijn maar 2 zijden. Een rechthoek heeft er 4."
+   },
+   "tip": "De omtrek is de lengte van alle zijden samen. Een rechthoek heeft 2 lange en 2 korte zijden.",
+   "uitleg": [
+    "2 lange zijden: 2 × 6,5 cm = 13 cm",
+    "2 korte zijden: 2 × 3 cm = 6 cm",
+    "13 + 6 = 19 cm"
+   ],
+   "img": "rb-d1q22"
+  },
+  {
+   "label": "BREUKEN",
+   "tekst": "Lina heeft een zak meel van 1200 gram.\nZe gebruikt 450 gram voor pannenkoeken.\nWelk deel van het meel is dat?\nVereenvoudig de breuk zo ver mogelijk.",
+   "antw": "[frac] deel",
+   "goed": [
+    3,
+    8
+   ],
+   "tip": "Schrijf het eerst als breuk: {{450/1200}}. Deel daarna de teller en de noemer door hetzelfde getal.",
+   "uitleg": [
+    "450 van de 1200 = {{450/1200}}",
+    "Deel door 10: {{45/120}}",
+    "Deel door 15: {{3/8}}"
+   ]
+  },
+  {
+   "label": "PROCENTEN",
+   "som": "0,4 = [_] %",
+   "goed": [
+    40
+   ],
+   "bijna": {
+    "4": "Let op: 0,4 is 4 tiende, niet 4 honderdste.",
+    "0.4": "Procent betekent: van de honderd. Hoeveel honderdste is 0,4?"
+   },
+   "tip": "0,4 is 4 tiende. Hoeveel honderdste is dat? Procent betekent: van de honderd.",
+   "uitleg": [
+    "0,4 = {{4/10}} = {{40/100}}",
+    "{{40/100}} = 40%"
+   ]
+  },
+  {
+   "label": "GRAFIEKEN",
+   "tekst": "In de grafiek staat hoeveel uur zeven kinderen per week lezen.\nHoeveel uur verschil is er tussen het kind dat het meest en het kind dat het minst leest?",
+   "antw": "[_] uur",
+   "goed": [
+    3.75
+   ],
+   "tip": "Zoek de langste en de kortste staaf. Let op: tussen twee getallen zitten 4 hokjes. Eén hokje is dus een kwartier.",
+   "uitleg": [
+    "Het meest: Bo, {{5 1/2}} uur.",
+    "Het minst: Lieke, {{1 3/4}} uur.",
+    "{{5 1/2}} − {{1 3/4}} = {{3 3/4}} uur = 3,75 uur"
+   ],
+   "img": "rb-d1q25"
+  },
+  {
+   "label": "VERHOUDINGEN",
+   "tekst": "Welke breuk hoort bij de verhouding?\nVereenvoudig de breuk zo ver mogelijk.",
+   "som": "240 van de 360 = [frac]",
+   "goed": [
+    2,
+    3
+   ],
+   "tip": "Schrijf het als breuk: {{240/360}}. Deel eerst door 10. Kun je daarna nog verder delen?",
+   "uitleg": [
+    "240 van de 360 = {{240/360}}",
+    "Deel door 10: {{24/36}}",
+    "Deel door 12: {{2/3}}"
+   ]
+  },
+  {
+   "label": "GELD",
+   "tekst": "De school koopt voor het schoolplein een basketbalpaal, een pingpongtafel en een bank.\nHoeveel moet de school in totaal betalen?",
+   "antw": "€ [_]",
+   "goed": [
+    2200
+   ],
+   "geld": true,
+   "tip": "Tel de drie bedragen op. Begin met het grootste bedrag.",
+   "uitleg": [
+    "€ 1249 + € 685 = € 1934",
+    "€ 1934 + € 266 = € 2200"
+   ],
+   "img": "rb-d1q27"
+  },
+  {
+   "label": "OPPERVLAKTE",
+   "som": "3,2 m² = [_] dm²",
+   "goed": [
+    320
+   ],
+   "bijna": {
+    "32": "Let op: in 1 m² passen 100 dm², niet 10.",
+    "0.032": "Andersom! Een dm² is kleiner dan een m². Je krijgt dus een groter getal."
+   },
+   "tip": "Hoeveel dm² past er in 1 m²? Een vierkante meter is 10 dm lang en 10 dm breed.",
+   "uitleg": [
+    "1 m² = 10 dm × 10 dm = 100 dm²",
+    "3,2 × 100 = 320 dm²"
+   ]
+  },
+  {
+   "label": "GRAFIEKEN",
+   "tekst": "Sanne meet elke twee weken hoe hoog haar zonnebloem is.\nHoeveel centimeter is de zonnebloem gegroeid tussen week 4 en week 10?",
+   "antw": "[_] cm",
+   "goed": [
+    90
+   ],
+   "tip": "Lees de hoogte af bij week 4 en bij week 10. Wat is het verschil?",
+   "uitleg": [
+    "Bij week 4: 30 cm.",
+    "Bij week 10: 120 cm.",
+    "120 − 30 = 90 cm"
+   ],
+   "img": "rb-d1q29"
+  },
+  {
+   "label": "BREUKEN",
+   "tekst": "Welke breuk hoort bij het kommagetal?\nVereenvoudig de breuk zo ver mogelijk.",
+   "som": "0,75 = [frac]",
+   "goed": [
+    3,
+    4
+   ],
+   "tip": "0,75 is 75 honderdste. Kun je {{75/100}} nog eenvoudiger schrijven?",
+   "uitleg": [
+    "0,75 = {{75/100}}",
+    "Deel door 25: {{75/100}} = {{3/4}}"
+   ]
+  }
+ ],
+ "2": [
+  {
+   "label": "VERHOUDINGEN",
+   "tekst": "In welke groep hebben naar verhouding de meeste kinderen een huisdier?",
+   "mc": [
+    "groep 5",
+    "groep 6",
+    "groep 7"
+   ],
+   "goed": "B",
+   "tip": "Reken voor elke groep uit welk deel een huisdier heeft. Maak er procenten van, dan kun je ze makkelijk vergelijken.",
+   "uitleg": [
+    "Groep 5: {{15/25}} = {{3/5}} = 60%",
+    "Groep 6: {{18/24}} = {{3/4}} = 75%",
+    "Groep 7: {{21/30}} = {{7/10}} = 70%",
+    "In groep 6 hebben naar verhouding de meeste kinderen een huisdier."
+   ],
+   "img": "rb-d2q1"
+  },
+  {
+   "label": "SYMMETRIE",
+   "tekst": "Welke 2 figuren zijn symmetrisch?\nKies 2 antwoorden.",
+   "mcL": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "goed": "AC",
+   "twee": true,
+   "tip": "Een figuur is symmetrisch als je hem kunt dubbelvouwen, zodat de twee helften precies op elkaar vallen.",
+   "uitleg": [
+    "De vlinder (A) en de dennenboom (C) hebben een symmetrieas van boven naar beneden.",
+    "Bij de laars (B) en de wapperende vlag (D) vallen de helften niet op elkaar."
+   ],
+   "img": "rb-d2q2"
+  },
+  {
+   "label": "PROCENTEN",
+   "tekst": "Op schoolreisje dragen 7 op de 20 kinderen een pet.\nHoeveel procent van de kinderen is dat?",
+   "mc": [
+    "14%",
+    "35%",
+    "40%",
+    "70%"
+   ],
+   "goed": "B",
+   "tip": "Maak van 7 op de 20 een breuk. Hoeveel honderdste is dat?",
+   "uitleg": [
+    "7 op de 20 = {{7/20}}",
+    "Teller en noemer keer 5: {{7/20}} = {{35/100}} = 35%"
+   ]
+  },
+  {
+   "label": "GETALLEN",
+   "tekst": "Welk getal ligt het dichtst bij 6 498 999?",
+   "mc": [
+    "4 miljoen",
+    "5 miljoen",
+    "6 miljoen",
+    "7 miljoen"
+   ],
+   "goed": "C",
+   "tip": "6 498 999 ligt tussen 6 miljoen en 7 miljoen. Ligt het vóór of na de helft daartussen?",
+   "uitleg": [
+    "Precies halverwege 6 miljoen en 7 miljoen ligt 6 500 000.",
+    "6 498 999 ligt net vóór de helft.",
+    "Het ligt dus het dichtst bij 6 miljoen."
+   ]
+  },
+  {
+   "label": "TIJD",
+   "som": "3,4 uur = [_] minuten",
+   "goed": [
+    204
+   ],
+   "bijna": {
+    "340": "Let op: een uur heeft 60 minuten, niet 100.",
+    "220": "0,4 uur is geen 40 minuten. Hoeveel minuten is {{4/10}} van een uur?"
+   },
+   "tip": "Splits 3,4 uur in 3 uur en 0,4 uur. Hoeveel minuten is 0,1 uur?",
+   "uitleg": [
+    "3 uur = 180 minuten",
+    "0,1 uur = 6 minuten, dus 0,4 uur = 24 minuten",
+    "180 + 24 = 204 minuten"
+   ]
+  },
+  {
+   "label": "PROCENTEN",
+   "tekst": "Op de spaarrekening van Lieke staat 400 euro.\nZe krijgt daar 0,5% rente over.\nHoeveel euro rente krijgt Lieke?",
+   "antw": "€ [_]",
+   "goed": [
+    2
+   ],
+   "geld": true,
+   "bijna": {
+    "20": "Bijna! Dat is 5% rente. Lieke krijgt 0,5%.",
+    "0.2": "Dat is te weinig. Reken eerst 1% van € 400 uit."
+   },
+   "tip": "Reken eerst 1% van € 400 uit. 0,5% is daar de helft van.",
+   "uitleg": [
+    "1% van € 400 = € 4",
+    "0,5% is de helft van 1%: € 4 : 2 = € 2"
+   ]
+  },
+  {
+   "label": "GRAFIEKEN",
+   "tekst": "De kinderen van groep 8 kiezen hun lievelingsuitje.\nHoeveel procent van de kinderen kiest de bioscoop?",
+   "antw": "[_] %",
+   "goed": [
+    35
+   ],
+   "bijna": {
+    "7": "Dat is het aantal stukken. Hoeveel procent is één stuk?",
+    "70": "Tel de stukken goed: de cirkel is in 20 stukken verdeeld, niet in 10."
+   },
+   "tip": "De streepjes langs de cirkel verdelen hem in gelijke stukken. In hoeveel stukken? Hoeveel stukken zijn van de bioscoop?",
+   "uitleg": [
+    "De streepjes verdelen de cirkel in 20 gelijke stukken. Elk stuk is 100% : 20 = 5%.",
+    "De bioscoop is 7 stukken: 7 × 5% = 35%."
+   ],
+   "img": "rb-d2q7"
+  },
+  {
+   "label": "BREUKEN",
+   "tekst": "Haal de helen uit de breuk en vereenvoudig de breuk zo ver mogelijk.",
+   "som": "{{46/6}} = [mixed]",
+   "goed": [
+    7,
+    2,
+    3
+   ],
+   "tip": "Hoe vaak past 6 in 46? Wat blijft er over?",
+   "uitleg": [
+    "7 × 6 = 42, dus er passen 7 helen in.",
+    "46 − 42 = 4 blijft over: {{7 4/6}}",
+    "{{4/6}} = {{2/3}}, dus het antwoord is {{7 2/3}}"
+   ]
+  },
+  {
+   "label": "INHOUD",
+   "tekst": "Fien vult een kist met 3 lagen blokken.\nOp de tekening zie je de bovenste laag.\nHoeveel liter is de inhoud van de kist?",
+   "antw": "[_] liter",
+   "goed": [
+    72
+   ],
+   "bijna": {
+    "24": "Dat is één laag. Fien vult de kist met 3 lagen.",
+    "4": "Dat is de inhoud van één blok."
+   },
+   "tip": "Reken eerst de inhoud van één blok uit in dm³. Weet je nog: 1 dm³ = 1 liter.",
+   "uitleg": [
+    "Eén blok: 2 × 2 × 1 = 4 dm³ = 4 liter",
+    "Per laag 6 blokken. 3 lagen = 18 blokken.",
+    "18 × 4 = 72 liter"
+   ],
+   "img": "rb-d2q9"
+  },
+  {
+   "label": "PROCENTEN",
+   "som": "125% van 64 = [_]",
+   "goed": [
+    80
+   ],
+   "bijna": {
+    "16": "Dat is 25% van 64. Je zoekt 125%."
+   },
+   "tip": "125% is 100% en nog 25% erbij.",
+   "uitleg": [
+    "100% van 64 = 64",
+    "25% van 64 = 16",
+    "64 + 16 = 80"
+   ]
+  },
+  {
+   "label": "GRAFIEKEN",
+   "tekst": "Hoeveel procent van de leerlingen in groep 6 kiest voor het zwembad?",
+   "antw": "[_] %",
+   "goed": [
+    48
+   ],
+   "bijna": {
+    "12": "Dat is het aantal leerlingen. Hoeveel procent is dat?"
+   },
+   "tip": "Tel eerst hoeveel leerlingen er in groep 6 zijn. Hoeveel daarvan kiezen het zwembad?",
+   "uitleg": [
+    "Groep 6: 9 + 12 + 4 = 25 leerlingen",
+    "Zwembad: 12 leerlingen",
+    "12 van de 25 = {{12/25}} = {{48/100}} = 48%"
+   ],
+   "img": "rb-d2q11"
+  },
+  {
+   "label": "TABELLEN",
+   "tekst": "Sportclub De Valk en sportclub De Uil gaan op 1 januari 2025 samen verder als één club.\nOp 1 januari 2026 heeft de nieuwe club meer leden.\nHoeveel meer?",
+   "antw": "[_] leden",
+   "goed": [
+    29
+   ],
+   "bijna": {
+    "474": "Dat is het aantal leden van de twee clubs samen. Hoeveel meer heeft de nieuwe club?"
+   },
+   "tip": "Tel eerst op hoeveel leden de twee clubs samen hadden.",
+   "uitleg": [
+    "316 + 158 = 474 leden",
+    "503 − 474 = 29 leden meer"
+   ],
+   "img": "rb-d2q12"
+  },
+  {
+   "label": "PROCENTEN",
+   "tekst": "Welk kommagetal hoort bij het percentage?",
+   "som": "208% = [_]",
+   "goed": [
+    2.08
+   ],
+   "bijna": {
+    "20.8": "Let op: 100% is 1 hele. Deel door 100.",
+    "0.208": "Te klein! 100% is 1 hele, dus 208% is meer dan 2.",
+    "2.8": "Let op: 208% is 2 helen en 8 honderdste."
+   },
+   "tip": "100% is 1 hele. Hoeveel helen is dan 208%?",
+   "uitleg": [
+    "100% = 1",
+    "208% = 208 : 100 = 2,08"
+   ]
+  },
+  {
+   "label": "OPPERVLAKTE",
+   "tekst": "De moestuin van opa is 5 meter breed.\nWat is de lengte van de moestuin?",
+   "antw": "[_] meter",
+   "goed": [
+    8.4
+   ],
+   "bijna": {
+    "37": "Je hebt 42 − 5 gedaan. Oppervlakte is lengte × breedte, dus je moet delen.",
+    "210": "De oppervlakte is al 42 m². Welk getal keer 5 is 42?"
+   },
+   "tip": "Oppervlakte = lengte × breedte. Welk getal keer 5 is 42?",
+   "uitleg": [
+    "Oppervlakte = lengte × breedte",
+    "lengte × 5 = 42",
+    "42 : 5 = 8,4 meter"
+   ],
+   "img": "rb-d2q14"
+  },
+  {
+   "label": "BREUKEN",
+   "tekst": "Papa maakt 3 liter soep.\nHij schept de soep in kommen van {{1/5}} liter.\nHoeveel kommen kan papa vullen?",
+   "antw": "[_] kommen",
+   "goed": [
+    15
+   ],
+   "bijna": {
+    "8": "Je hebt 3 + 5 gedaan. Hoeveel kommen passen er in 1 liter?",
+    "0.6": "Je hebt {{1/5}} van 3 liter uitgerekend. Hoeveel kommen van {{1/5}} liter passen erin?"
+   },
+   "tip": "Hoeveel kommen van {{1/5}} liter passen er in 1 liter?",
+   "uitleg": [
+    "In 1 liter passen 5 kommen van {{1/5}} liter.",
+    "3 × 5 = 15 kommen"
+   ]
+  },
+  {
+   "label": "BEWERKINGEN",
+   "som": "36 × 48 = [_]",
+   "goed": [
+    1728
+   ],
+   "tip": "Splits 36 in 30 en 6. Reken 30 × 48 en 6 × 48 apart uit.",
+   "uitleg": [
+    "30 × 48 = 1440",
+    "6 × 48 = 288",
+    "1440 + 288 = 1728"
+   ]
+  },
+  {
+   "label": "GRAFIEKEN",
+   "tekst": "In welk jaar was de toename van het aantal laadpalen het grootst?",
+   "antw": "in [_]",
+   "goed": [
+    2023
+   ],
+   "bijna": {
+    "2025": "In 2025 zijn er de meeste laadpalen. Maar je zoekt het jaar waarin er de meeste bij kwamen."
+   },
+   "tip": "Reken per jaar uit hoeveel laadpalen er bij kwamen. Vergelijk steeds met het jaar ervoor.",
+   "uitleg": [
+    "Toename: 2021 +30, 2022 +10, 2023 +50, 2024 +20, 2025 +20.",
+    "De toename was het grootst in 2023."
+   ],
+   "img": "rb-d2q17"
+  },
+  {
+   "label": "GELD",
+   "tekst": "Bo koopt stickers voor haar klas.\nHoeveel kost 1 sticker?",
+   "antw": "€ [_]",
+   "goed": [
+    0.08
+   ],
+   "geld": true,
+   "bijna": {
+    "8": "Dat zijn centen. Schrijf het als euro: € 0,…",
+    "0.8": "Let op: 8 cent is € 0,08, niet € 0,80."
+   },
+   "tip": "Deel de prijs door het aantal stickers. Reken eventueel in centen: € 4,80 = 480 cent.",
+   "uitleg": [
+    "€ 4,80 = 480 cent",
+    "480 : 60 = 8 cent",
+    "Dat is € 0,08"
+   ],
+   "img": "rb-d2q18"
+  },
+  {
+   "label": "METEN",
+   "som": "3,6 m = [_] mm",
+   "goed": [
+    3600
+   ],
+   "bijna": {
+    "360": "Dat is in centimeters. Hoeveel millimeter is dat?",
+    "36": "Dat is in decimeters. Hoeveel millimeter is dat?"
+   },
+   "tip": "1 m = 100 cm en 1 cm = 10 mm. Hoeveel mm is dan 1 m?",
+   "uitleg": [
+    "1 m = 1000 mm",
+    "3,6 × 1000 = 3600 mm"
+   ]
+  },
+  {
+   "label": "SCHAAL",
+   "tekst": "Iris heeft een modelschip van 0,4 meter lang.\nHoeveel meter lang is het schip in het echt?",
+   "antw": "[_] meter",
+   "goed": [
+    80
+   ],
+   "bijna": {
+    "8000": "Dat is in centimeters. Hoeveel meter is dat?",
+    "0.002": "Andersom! Het echte schip is groter dan het model.",
+    "8": "Let op: 200 × 0,4 is geen 8. Reken het nog eens na."
+   },
+   "tip": "Schaal 1 : 200 betekent: het echte schip is 200 keer zo groot als het model.",
+   "uitleg": [
+    "Het echte schip is 200 keer zo lang.",
+    "200 × 0,4 m = 80 meter"
+   ],
+   "img": "rb-d2q20"
+  },
+  {
+   "label": "GETALLENLIJN",
+   "tekst": "Welk getal moet bij de pijl staan?",
+   "antw": "[_]",
+   "goed": [
+    8250
+   ],
+   "bijna": {
+    "8200": "Hoe groot is één grote stap? Reken die eerst uit."
+   },
+   "tip": "Van 7500 tot 8700 is 1200. In hoeveel grote stappen is dat verdeeld? Hoe groot is één stap?",
+   "uitleg": [
+    "Van 7500 tot 8700 zijn 4 grote stappen van 300: 7800, 8100 en 8400.",
+    "De pijl staat halverwege 8100 en 8400.",
+    "Dat is 8250."
+   ],
+   "img": "rb-d2q21"
+  },
+  {
+   "label": "GELD",
+   "tekst": "Sam moet € 8,85 betalen.\nHij betaalt met een briefje van 10 euro en 2 munten van 20 cent.\nHoeveel krijgt Sam terug?",
+   "antw": "€ [_]",
+   "goed": [
+    1.55
+   ],
+   "geld": true,
+   "bijna": {
+    "1.15": "Je bent de 2 munten van 20 cent vergeten. Sam geeft € 10,40.",
+    "1.35": "Sam geeft 2 munten van 20 cent. Dat is 40 cent, niet 20."
+   },
+   "tip": "Hoeveel geld geeft Sam in totaal?",
+   "uitleg": [
+    "Sam geeft € 10 + € 0,40 = € 10,40",
+    "€ 10,40 − € 8,85 = € 1,55"
+   ]
+  },
+  {
+   "label": "TIJD",
+   "tekst": "Sophie bekijkt haar rooster van donderdag.\nHoe laat begint haar laatste les?",
+   "antw": "[_] . [_] uur",
+   "goed": [
+    12,
+    15
+   ],
+   "tijd": true,
+   "bijna": {
+    "13": "Kijk goed in het rooster: heeft Sophie op donderdag een 6e lesuur? En begint de les om die tijd?"
+   },
+   "tip": "Welk lesuur is haar laatste les op donderdag? Zoek dat lesuur op in de lestijden.",
+   "uitleg": [
+    "Op donderdag is het 5e lesuur (tekenen) de laatste les. Het 6e en 7e lesuur zijn leeg.",
+    "Het 5e lesuur duurt van 12.15 tot 13.00 uur.",
+    "De laatste les begint om 12.15 uur."
+   ],
+   "img": "rb-d2q23"
+  },
+  {
+   "label": "AFRONDEN",
+   "tekst": "Rond 14,349 af op één cijfer achter de komma.",
+   "antw": "[_]",
+   "goed": [
+    14.3
+   ],
+   "bijna": {
+    "14.4": "Kijk naar het tweede cijfer achter de komma: dat is een 4. Rond je dan naar boven of naar beneden af?",
+    "14": "Je moet afronden op één cijfer achter de komma, niet op een heel getal.",
+    "14.35": "Je moet afronden op één cijfer achter de komma. Dan staat er maar één cijfer na de komma."
+   },
+   "tip": "Ligt 14,349 dichter bij 14,3 of bij 14,4? Kijk naar het tweede cijfer achter de komma.",
+   "uitleg": [
+    "14,349 ligt tussen 14,3 en 14,4.",
+    "Het tweede cijfer achter de komma is een 4: dat is minder dan 5.",
+    "Afgerond op één cijfer achter de komma: 14,3."
+   ]
+  },
+  {
+   "label": "GELD",
+   "tekst": "Daan koopt een e-bike met korting.\nHoeveel moet hij betalen?",
+   "antw": "€ [_]",
+   "goed": [
+    1759
+   ],
+   "geld": true,
+   "bijna": {
+    "2539": "Je hebt de korting erbij opgeteld. Korting haal je eraf."
+   },
+   "tip": "Haal de korting van de oude prijs af. Handig: haal eerst € 400 eraf.",
+   "uitleg": [
+    "€ 2149 − € 400 = € 1749",
+    "Je haalde € 10 te veel af: € 1749 + € 10 = € 1759"
+   ],
+   "img": "rb-d2q25"
+  },
+  {
+   "label": "INHOUD",
+   "tekst": "Hoeveel cm³ is de inhoud van het aquarium?",
+   "antw": "[_] cm³",
+   "goed": [
+    15000
+   ],
+   "bijna": {
+    "1000": "Dat is 40 × 25. Vergeet de breedte van 15 cm niet.",
+    "80": "Dat is 40 + 15 + 25. Inhoud is lengte × breedte × hoogte."
+   },
+   "tip": "Inhoud = lengte × breedte × hoogte.",
+   "uitleg": [
+    "40 × 15 = 600",
+    "600 × 25 = 15 000 cm³"
+   ],
+   "img": "rb-d2q26"
+  },
+  {
+   "label": "BREUKEN",
+   "tekst": "{{2/3}} deel van de kinderen van groep 8 heeft een huisdier.\n{{3/4}} deel daarvan heeft een hond.\nWelk deel van de kinderen heeft een hond?\nVereenvoudig zo ver mogelijk.",
+   "antw": "[frac] deel",
+   "goed": [
+    1,
+    2
+   ],
+   "tip": "Je zoekt {{3/4}} deel van {{2/3}}. Vermenigvuldig de tellers en de noemers.",
+   "uitleg": [
+    "{{3/4}} van {{2/3}} = {{3/4}} × {{2/3}} = {{6/12}}",
+    "{{6/12}} = {{1/2}} (deel door 6)"
+   ]
+  },
+  {
+   "label": "PROCENTEN",
+   "tekst": "Lisa wil een slaapzak kopen.\nZe krijgt 35% korting op de prijs.\nHoeveel moet Lisa betalen?",
+   "antw": "€ [_]",
+   "goed": [
+    52
+   ],
+   "geld": true,
+   "bijna": {
+    "28": "Dat is de korting. Hoeveel moet Lisa nog betalen?",
+    "45": "Je hebt € 35 eraf gehaald. Maar de korting is 35 procent."
+   },
+   "tip": "Reken eerst 10% van € 80 uit. Hoeveel is dan 30%? En 5%?",
+   "uitleg": [
+    "10% van € 80 = € 8, dus 30% = € 24",
+    "5% = € 4, dus 35% = € 28",
+    "€ 80 − € 28 = € 52"
+   ],
+   "img": "rb-d2q28"
+  },
+  {
+   "label": "BEWERKINGEN",
+   "som": "538,85 + 276,45 = [_]",
+   "goed": [
+    815.3
+   ],
+   "tip": "Zet de getallen onder elkaar, met de komma's precies onder elkaar.",
+   "uitleg": [
+    "538,85 + 276,45 = 815,30",
+    "815,3 is ook goed."
+   ]
+  },
+  {
+   "label": "GRAFIEKEN",
+   "tekst": "Hoeveel boeken zijn er in maart uitgeleend?",
+   "antw": "[_] boeken",
+   "goed": [
+    1500
+   ],
+   "bijna": {
+    "1200": "Er staan 3 hele boeken en nog een deel van een boek. Tel dat stuk ook mee.",
+    "4": "Eén boek in de tekening is 400 echte boeken."
+   },
+   "tip": "Eén boek in de tekening is 400 echte boeken. Tel de hele boeken. Welk deel van het laatste boek staat er nog?",
+   "uitleg": [
+    "In maart staan 3 hele boeken en {{3/4}} boek.",
+    "3 × 400 = 1200",
+    "{{3/4}} van 400 = 300",
+    "1200 + 300 = 1500 boeken"
+   ],
+   "img": "rb-d2q30"
+  }
+ ]
+};
+
 /* gegenereerd door build_data.py */
 const TAAL_RAW = {"A": {"1": [{"label": "LEENWOORDEN", "tip": "Dit woord komt uit een andere taal. Je schrijft het anders dan je het hoort. Denk aan woorden die erop lijken.", "uitleg": ["symbool", "Leenwoord uit het Grieks: je hoort een i, maar je schrijft een y (zoals in typisch en systeem)."], "vh": "In welke zin is het dikgedrukte woord <b>goed</b> gespeld?", "oh": ["Het hartje is een <b>simbool</b> voor liefde.", "Het hartje is een <b>symbool</b> voor liefde.", "Het hartje is een <b>sijmbool</b> voor liefde."], "goed": "B", "kort": "symbool"}, {"label": "LEENWOORDEN", "tip": "Dit woord komt uit een andere taal. Je schrijft het anders dan je het hoort. Denk aan woorden die erop lijken.", "uitleg": ["macaroni", "Leenwoord uit het Italiaans: met c en met een i aan het eind (zoals spaghetti)."], "vh": "In welke zin is het dikgedrukte woord <b>goed</b> gespeld?", "oh": ["Bij het avondeten krijgen we <b>macaroni</b> met kaas.", "Bij het avondeten krijgen we <b>makaroni</b> met kaas.", "Bij het avondeten krijgen we <b>macaronie</b> met kaas.", "Bij het avondeten krijgen we <b>makaronie</b> met kaas."], "goed": "A", "kort": "macaroni"}, {"label": "LEENWOORDEN", "tip": "Dit woord komt uit een andere taal. Je schrijft het anders dan je het hoort. Denk aan woorden die erop lijken.", "uitleg": ["croissant", "Leenwoord uit het Frans: met c, oi en dubbele s."], "vh": "In welke zin is het dikgedrukte woord <b>goed</b> gespeld?", "oh": ["Bij de bakker koop ik een <b>kroissant</b>.", "Bij de bakker koop ik een <b>croissant</b>.", "Bij de bakker koop ik een <b>croisant</b>."], "goed": "B", "kort": "croissant"}, {"label": "TREMA", "tip": "Een trema (¨) laat zien dat er een nieuwe klankgroep begint, zoals in ru-ï-ne. Zeg het woord in klankgroepen.", "uitleg": ["ruïne", "Ru-ï-ne: de trema laat zien dat bij de i een nieuwe klankgroep begint."], "vh": "In welke zin is het dikgedrukte woord <b>goed</b> gespeld?", "oh": ["De <b>ruine</b> van het oude kasteel staat op een heuvel.", "De <b>ruïene</b> van het oude kasteel staat op een heuvel.", "De <b>ruïne</b> van het oude kasteel staat op een heuvel."], "goed": "C", "kort": "ruïne"}, {"label": "LEENWOORDEN", "tip": "Dit woord komt uit een andere taal. Je schrijft het anders dan je het hoort. Denk aan woorden die erop lijken.", "uitleg": ["broccoli", "Leenwoord uit het Italiaans: dubbele c, enkele l."], "vh": "In welke zin is het dikgedrukte woord <b>goed</b> gespeld?", "oh": ["Mijn broertje lust geen <b>brocoli</b>.", "Mijn broertje lust geen <b>broccoli</b>.", "Mijn broertje lust geen <b>broccolli</b>.", "Mijn broertje lust geen <b>brokkoli</b>."], "goed": "B", "kort": "broccoli"}, {"label": "TREMA EN KOPPELTEKEN", "tip": "Zeg het eerste woord in klankgroepen: waar begint een nieuwe klank? En tussen twee kleuren, zoals blauw-wit, komt een koppelteken.", "uitleg": ["knieën · zwart-witte", "Knie-en: trema op de e (nieuwe klankgroep). Tussen twee kleuren komt een koppelteken: zwart-witte."], "vh": "In welke zin zijn de dikgedrukte woorden <b>allebei goed</b> gespeld?", "oh": ["Op onze <b>knieën</b> zochten we naar de <b>zwartwitte</b> knikkers.", "Op onze <b>knieen</b> zochten we naar de <b>zwart-witte</b> knikkers.", "Op onze <b>knieën</b> zochten we naar de <b>zwart-witte</b> knikkers.", "Op onze <b>knieen</b> zochten we naar de <b>zwartwitte</b> knikkers."], "goed": "C", "kort": "knieën · zwart-witte"}, {"label": "LEENWOORD EN BIJV. NW.", "tip": "Bekijk elk dikgedrukt woord apart. Een woord dat zegt waarvan iets gemaakt is, eindigt op -en, zoals gouden en wollen.", "uitleg": ["extra · houten", "Extra schrijf je met x. Een bijvoeglijk naamwoord dat zegt waarvan iets gemaakt is, eindigt op -en: houten, gouden."], "vh": "In welke zin zijn de dikgedrukte woorden <b>allebei goed</b> gespeld?", "oh": ["Opa maakte <b>extra</b> veel <b>houten</b> speelgoed.", "Opa maakte <b>extra</b> veel <b>houte</b> speelgoed.", "Opa maakte <b>ekstra</b> veel <b>houten</b> speelgoed.", "Opa maakte <b>ekstra</b> veel <b>houte</b> speelgoed."], "goed": "A", "kort": "extra · houten"}, {"label": "TEGENWOORDIGE TIJD", "tip": "Zoek de stam: de ik-vorm. Bij hij, zij, het en jij komt er een t achter: stam + t.", "uitleg": ["Stam: leef (v wordt f). Hij/zij/het: stam + t."], "goed": "leeft", "woord": "ww", "tag": "tt (nu) – leven", "zin": ["Deze schildpad", "al vijftig jaar in de dierentuin."], "vh": "Vul de juiste vorm van het werkwoord in."}, {"label": "VERLEDEN TIJD", "tip": "Zoek de stam. Zit de laatste letter van de stam in ’t kofschip (t, k, f, s, ch, p)? Dan -te(n), anders -de(n). Kijk bij een v of z naar het hele werkwoord: leven → leef, reizen → reis.", "uitleg": ["Stam brand. De d zit niet in ‘t kofschip, dus stam + de: brand + de."], "goed": "brandde", "woord": "ww", "tag": "vt (toen) – branden", "zin": ["Het kampvuur", "de hele avond."], "vh": "Vul de juiste vorm van het werkwoord in."}, {"label": "VOLTOOID DEELWOORD", "tip": "Zoek de stam. Zit de laatste letter in ’t kofschip (t, k, f, s, ch, p)? Dan eindigt het op -t, anders op -d. Kijk bij een v of z naar het hele werkwoord.", "uitleg": ["Stam verhuis. Kijk naar de z in verhuizen: die zit niet in ‘t kofschip, dus eindigt het op -d."], "goed": "verhuisd", "woord": "ww", "tag": "verhuizen", "zin": ["Onze buren zijn vorige week", "."], "vh": "Vul de juiste vorm van het werkwoord in."}, {"label": "VERLEDEN TIJD", "tip": "Zoek de stam. Zit de laatste letter van de stam in ’t kofschip (t, k, f, s, ch, p)? Dan -te(n), anders -de(n). Kijk bij een v of z naar het hele werkwoord: leven → leef, reizen → reis.", "uitleg": ["Stam reis. Kijk naar de z in reizen: niet in ‘t kofschip, dus -de. Meervoud: reisden."], "goed": "reisden", "woord": "ww", "tag": "vt (toen) – reizen", "zin": ["Vorig jaar", "wij met de trein naar Italië."], "vh": "Vul de juiste vorm van het werkwoord in."}, {"label": "VERLEDEN TIJD", "tip": "Zoek de stam. Zit de laatste letter van de stam in ’t kofschip (t, k, f, s, ch, p)? Dan -te(n), anders -de(n). Kijk bij een v of z naar het hele werkwoord: leven → leef, reizen → reis.", "uitleg": ["Stam antwoord. De d zit niet in ‘t kofschip: antwoord + den = antwoordden (dubbele d)."], "goed": "antwoordden", "woord": "ww", "tag": "vt (toen) – antwoorden", "zin": ["De kinderen", "in koor."], "vh": "Vul de juiste vorm van het werkwoord in."}, {"label": "BIJV. GEBRUIKT VOLT. DEELWOORD", "tip": "Maak eerst het voltooid deelwoord (denk aan ’t kofschip). Staat het vóór een zelfstandig naamwoord? Dan komt er een -e achter.", "uitleg": ["Voltooid deelwoord geverfd (v in verven: niet in ‘t kofschip). Voor een zelfstandig naamwoord komt er een e bij: geverfde."], "goed": "geverfde", "woord": "ww", "tag": "verven", "zin": ["Wij zitten op het pas", "bankje."], "vh": "Vul de juiste vorm van het werkwoord in."}, {"label": "VERLEDEN TIJD", "tip": "Zoek de stam. Zit de laatste letter van de stam in ’t kofschip (t, k, f, s, ch, p)? Dan -te(n), anders -de(n). Kijk bij een v of z naar het hele werkwoord: leven → leef, reizen → reis.", "uitleg": ["Stam zet. De t zit in ‘t kofschip, dus zet + te = zette."], "goed": "zette", "woord": "ww", "tag": "vt (toen) – zetten", "zin": ["Papa", "thee voor de visite."], "vh": "Vul de juiste vorm van het werkwoord in."}, {"label": "WERKWOORDSPELLING", "tip": "Bekijk elk dikgedrukt werkwoord apart. Is het nu of toen? Wie doet het? Hoort er een t achter?", "uitleg": ["Verbrandt · wachten", "Het brood verbrandt: hij/zij/het + t, ook in een vraag. Wachten is hier tegenwoordige tijd (nu)."], "vh": "In welke zin zijn de dikgedrukte woorden <b>allebei goed</b> gespeld?", "oh": ["<b>Verbrandt</b> het brood als we te lang <b>wachtten</b>?", "<b>Verbrandt</b> het brood als we te lang <b>wachten</b>?", "<b>Verbrand</b> het brood als we te lang <b>wachten</b>?", "<b>Verbrand</b> het brood als we te lang <b>wachtten</b>?"], "goed": "B", "kort": "Verbrandt · wachten"}, {"label": "DIRECTE REDE", "tip": "Wat zegt iemand letterlijk? Dat staat tussen aanhalingstekens. Komt de aanhaalzin ervóór, dan staat er een dubbele punt. Komt hij erachter, dan een komma.", "uitleg": ["… en zei meteen: ‘Ik heb de bus gemist!’", "Wat iemand letterlijk zegt, staat tussen aanhalingstekens. Daarvoor komt een dubbele punt, en het begint met een hoofdletter."], "vh": "In welke zin staan de leestekens op de juiste plek?", "oh": ["Sem kwam hijgend de klas binnen: ‘En zei meteen ik heb de bus gemist!’", "Sem kwam hijgend de klas binnen en zei meteen: ‘Ik heb de bus gemist!’", "Sem kwam hijgend de klas binnen en zei: ‘Meteen ik heb de bus gemist!’", "Sem kwam hijgend de klas binnen en zei meteen ik heb: ‘De bus gemist!’"], "goed": "B", "kort": "… en zei meteen: ‘Ik heb de bus gemist!’"}, {"label": "KOMMA", "tip": "Een komma staat tussen de delen van een opsomming (niet vóór ‘en’), en tussen twee zinnen die elk een eigen persoonsvorm hebben.", "uitleg": ["Hij pakt zijn tas, trekt zijn jas aan en loopt naar buiten.", "Bij een opsomming komt een komma tussen de delen, behalve vóór ‘en’."], "vh": "In welke zin hoort een komma?", "oh": ["Mijn broer zit op voetbal en op judo.", "Na schooltijd gaan we samen naar de speeltuin.", "Hij pakt zijn tas trekt zijn jas aan en loopt naar buiten.", "De meester legt de nieuwe som rustig uit."], "goed": "C", "kort": "Hij pakt zijn tas, trekt zijn jas aan en loopt naar buiten."}, {"label": "DIRECTE REDE", "tip": "Wat zegt iemand letterlijk? Dat staat tussen aanhalingstekens. Komt de aanhaalzin ervóór, dan staat er een dubbele punt. Komt hij erachter, dan een komma.", "uitleg": ["‘We gaan zaterdag naar het strand,’ vertelt opa …", "Staat de aanhaalzin achter de directe rede, dan komt er een komma binnen de aanhalingstekens en gaat de zin verder met een kleine letter."], "vh": "In welke zin staan de leestekens op de juiste plek?", "oh": ["We gaan zaterdag naar het strand vertelt opa, ‘Aan de kleinkinderen.’", "We gaan zaterdag naar het strand, ‘Vertelt opa aan de kleinkinderen.’", "We gaan zaterdag naar het strand ‘Vertelt opa,’ aan de kleinkinderen.", "‘We gaan zaterdag naar het strand,’ vertelt opa aan de kleinkinderen."], "goed": "D", "kort": "‘We gaan zaterdag naar het strand,’ vertelt opa …"}, {"label": "KOMMA", "tip": "Een komma staat tussen de delen van een opsomming (niet vóór ‘en’), en tussen twee zinnen die elk een eigen persoonsvorm hebben.", "uitleg": ["Ik wilde buiten spelen, maar het regende hard.", "Tussen twee zinnen met elk een eigen persoonsvorm (wilde, regende) komt een komma, hier vóór ‘maar’."], "vh": "In welke zin hoort een komma?", "oh": ["Alle kinderen mogen vandaag hun knuffel meenemen.", "Ik wilde buiten spelen maar het regende hard.", "Mijn moeder bakt elke zondag een appeltaart.", "De juf leest na de pauze voor uit een spannend boek."], "goed": "B", "kort": "Ik wilde buiten spelen, maar het regende hard."}, {"label": "HOOFDLETTERS EN PUNTEN", "tip": "Elke zin heeft een persoonsvorm en is een afgerond geheel. Lees elke zin apart: klopt hij op zichzelf?", "uitleg": ["… de hele nacht door. Vroeg in de ochtend … Lachend gooiden …", "Elke zin heeft één persoonsvorm en is een afgerond geheel. ‘Renden we …’ en ‘Gooiden we …’ zonder vraagteken zijn geen goede zinnen."], "vh": "Waar staan de hoofdletters en punten goed?", "oh": ["Het sneeuwde de hele nacht. Door vroeg in de ochtend renden we naar buiten. Lachend gooiden we sneeuwballen naar elkaar.", "Het sneeuwde de hele nacht door. Vroeg in de ochtend renden we naar buiten. Lachend gooiden we sneeuwballen naar elkaar.", "Het sneeuwde de hele nacht door vroeg in de ochtend. Renden we naar buiten lachend. Gooiden we sneeuwballen naar elkaar.", "Het sneeuwde de hele nacht door. Vroeg in de ochtend renden we naar buiten lachend. Gooiden we sneeuwballen naar elkaar."], "goed": "B", "kort": "… de hele nacht door. Vroeg in de ochtend … Lachend gooiden …"}], "2": [{"label": "EI / IJ", "tip": "Ei en ij klinken hetzelfde. Schrijf het woord op beide manieren en kijk welk woordbeeld je kent.", "uitleg": ["Plein schrijf je met ei."], "goed": "plein", "woord": "fout", "vh": "In deze zin staat één woord fout gespeld. Schrijf dat woord goed op.", "zin": "Op het plijn staat een grote kerstboom.", "fout": "plijn"}, {"label": "AU / OU", "tip": "Au en ou klinken hetzelfde. Denk aan woorden uit dezelfde familie, zoals kou en koud.", "uitleg": ["Kou, koud, kouder: met ou."], "goed": "kouder", "woord": "fout", "vh": "In deze zin staat één woord fout gespeld. Schrijf dat woord goed op.", "zin": "In de herfst wordt het buiten steeds kauder.", "fout": "kauder"}, {"label": "-IG / -LIJK", "tip": "Aan het eind hoor je ‘-ug’ of ‘-luk’. Je schrijft dat als -ig of -lijk.", "uitleg": ["Je hoort -ug, maar je schrijft -ig."], "goed": "gezellig", "woord": "fout", "vh": "In deze zin staat één woord fout gespeld. Schrijf dat woord goed op.", "zin": "Het was een gezellich feest bij oma thuis.", "fout": "gezellich"}, {"label": "VERKLEINWOORD", "tip": "Hoe maak je het verkleinwoord van een woord dat eindigt op -ing? Denk aan koning → koninkje.", "uitleg": ["Na -ing wordt het verkleinwoord -inkje: tekening → tekeninkje (zoals koning → koninkje)."], "goed": "tekeninkje", "woord": "fout", "vh": "In deze zin staat één woord fout gespeld. Schrijf dat woord goed op.", "zin": "Ik kreeg een mooi tekeningetje van mijn broertje.", "fout": "tekeningetje"}, {"label": "MEERVOUD", "tip": "Krijgt het meervoud -s? Een apostrof (’) gebruik je alleen als de klank anders zou worden, zoals bij auto’s.", "uitleg": ["Meervoud met -s, zonder apostrof. Een apostrof gebruik je alleen als de klank anders zou worden (zoals in auto’s)."], "goed": "computers", "woord": "fout", "vh": "In deze zin staat één woord fout gespeld. Schrijf dat woord goed op.", "zin": "In ons lokaal staan zes nieuwe computer’s.", "fout": "computer’s"}, {"label": "C / K", "tip": "Dit is een leenwoord. Denk aan een woord dat erop lijkt en dat je goed kent.", "uitleg": ["Leenwoord: disco met c, discotheek."], "goed": "discotheek", "woord": "fout", "vh": "In deze zin staat één woord fout gespeld. Schrijf dat woord goed op.", "zin": "Mijn grote zus gaat zaterdag naar de diskotheek.", "fout": "diskotheek"}, {"label": "-ISCH", "tip": "Woorden die eindigen op de klank ‘ies’, zoals typisch en logisch, schrijf je met -isch. Ook als er een e achter komt.", "uitleg": ["Fantastisch eindigt op -isch, ook als er een e achter komt: fantastische."], "goed": "fantastische", "woord": "fout", "vh": "In deze zin staat één woord fout gespeld. Schrijf dat woord goed op.", "zin": "We hadden een fantastise dag in het pretpark.", "fout": "fantastise"}, {"label": "D / T AAN HET EIND", "tip": "Verleng het woord: maak het meervoud. Hoor je dan een d of een t?", "uitleg": ["Je hoort een t, maar je schrijft een d: paarden."], "goed": "paard", "woord": "fout", "vh": "In deze zin staat één woord fout gespeld. Schrijf dat woord goed op.", "zin": "In de wei staat een bruin paart met een veulen.", "fout": "paart"}, {"label": "TEGENWOORDIGE TIJD", "tip": "Zoek de stam: de ik-vorm. Bij hij, zij, het en jij komt er een t achter: stam + t.", "uitleg": ["Stam word. Jij + stam + t: wordt."], "goed": "wordt", "woord": "ww", "tag": "tt (nu) – worden", "zin": ["Jij", "morgen twaalf jaar."], "vh": "Vul de juiste vorm van het werkwoord in."}, {"label": "VOLTOOID DEELWOORD", "tip": "Zoek de stam. Zit de laatste letter in ’t kofschip (t, k, f, s, ch, p)? Dan eindigt het op -t, anders op -d. Kijk bij een v of z naar het hele werkwoord.", "uitleg": ["Stam versier. De r zit niet in ‘t kofschip, dus -d: versierd."], "goed": "versierd", "woord": "ww", "tag": "versieren", "zin": ["De klas is voor het feest prachtig", "."], "vh": "Vul de juiste vorm van het werkwoord in."}, {"label": "TEGENWOORDIGE TIJD", "tip": "Zoek de stam: de ik-vorm. Bij hij, zij, het en jij komt er een t achter: stam + t.", "uitleg": ["Stam fladder. Hij/zij/het: stam + t."], "goed": "fladdert", "woord": "ww", "tag": "tt (nu) – fladderen", "zin": ["De vlinder", "van bloem naar bloem."], "vh": "Vul de juiste vorm van het werkwoord in."}, {"label": "VERLEDEN TIJD", "tip": "Zoek de stam. Zit de laatste letter van de stam in ’t kofschip (t, k, f, s, ch, p)? Dan -te(n), anders -de(n). Kijk bij een v of z naar het hele werkwoord: leven → leef, reizen → reis.", "uitleg": ["Stam durf. Kijk naar de v in durven: niet in ‘t kofschip, dus -de: durfde."], "goed": "durfde", "woord": "ww", "tag": "vt (toen) – durven", "zin": ["Mijn zusje", "niet van de hoge duikplank te springen."], "vh": "Vul de juiste vorm van het werkwoord in."}, {"label": "VOLTOOID DEELWOORD", "tip": "Zoek de stam. Zit de laatste letter in ’t kofschip (t, k, f, s, ch, p)? Dan eindigt het op -t, anders op -d. Kijk bij een v of z naar het hele werkwoord.", "uitleg": ["gestofzuigd · gepoetst", "Stofzuig: g niet in ‘t kofschip → -d. Poets: s wel in ‘t kofschip → - t."], "vh": "In welke zin zijn de dikgedrukte woorden <b>allebei goed</b> gespeld?", "oh": ["Heeft oma de kamer al <b>gestofzuigd</b> en de ramen <b>gepoetst</b>?", "Heeft oma de kamer al <b>gestofzuigt</b> en de ramen <b>gepoetsd</b>?", "Heeft oma de kamer al <b>gestofzuigd</b> en de ramen <b>gepoetsd</b>?", "Heeft oma de kamer al <b>gestofzuigt</b> en de ramen <b>gepoetst</b>?"], "goed": "A", "kort": "gestofzuigd · gepoetst"}, {"label": "VT EN VOLT. DEELWOORD", "tip": "Gebruik ’t kofschip voor elk werkwoord apart. Kijk bij een v of z naar het hele werkwoord, zoals bij suizen en durven.", "uitleg": ["schaatste · getraind", "Schaats: s in ‘t kofschip → schaatste. Train: n niet in ‘t kofschip → getraind."], "vh": "In welke zin zijn de dikgedrukte woorden <b>allebei goed</b> gespeld?", "oh": ["Lisa <b>schaatsde</b> heel snel omdat ze goed had <b>getraind</b>.", "Lisa <b>schaatste</b> heel snel omdat ze goed had <b>getraint</b>.", "Lisa <b>schaatste</b> heel snel omdat ze goed had <b>getraind</b>.", "Lisa <b>schaatsde</b> heel snel omdat ze goed had <b>getraint</b>."], "goed": "C", "kort": "schaatste · getraind"}, {"label": "VT EN VOLT. DEELWOORD", "tip": "Gebruik ’t kofschip voor elk werkwoord apart. Kijk bij een v of z naar het hele werkwoord, zoals bij suizen en durven.", "uitleg": ["suisde · dichtgewaaid", "Suizen: stam suis, maar kijk naar de z (niet in ‘t kofschip) → suisde. Waai → dichtgewaaid."], "vh": "In welke zin zijn de dikgedrukte woorden <b>allebei goed</b> gespeld?", "oh": ["Toen de wind om het huis <b>suisde</b>, zijn de luiken <b>dichtgewaait</b>.", "Toen de wind om het huis <b>suizde</b>, zijn de luiken <b>dichtgewaaid</b>.", "Toen de wind om het huis <b>suizde</b>, zijn de luiken <b>dichtgewaait</b>.", "Toen de wind om het huis <b>suisde</b>, zijn de luiken <b>dichtgewaaid</b>."], "goed": "D", "kort": "suisde · dichtgewaaid"}, {"label": "KOMMA", "tip": "Een komma staat tussen de delen van een opsomming (niet vóór ‘en’), en tussen twee zinnen die elk een eigen persoonsvorm hebben.", "uitleg": ["… appels, peren en bananen.", "Bij een opsomming komt een komma tussen de delen, behalve vóór ‘en’."], "vh": "In welke zin hoort een komma?", "oh": ["Op zaterdag gaan we met de hele familie naar het strand.", "Op de markt koopt papa appels peren en bananen.", "De kinderen bouwen een groot zandkasteel met een gracht.", "Na het zwemmen eten we samen een ijsje."], "goed": "B", "kort": "… appels, peren en bananen."}, {"label": "HOOFDLETTERS EN PUNTEN", "tip": "Elke zin heeft een persoonsvorm en is een afgerond geheel. Lees elke zin apart: klopt hij op zichzelf?", "uitleg": ["… naar de bibliotheek. Samen zoeken ze … Na een uur …", "Elke zin heeft één persoonsvorm en is een afgerond geheel. ‘Zoeken ze …’ en ‘Gaan ze …’ zonder vraagteken zijn geen goede zinnen."], "vh": "Waar staan de hoofdletters en punten goed?", "oh": ["Op woensdag gaat Daan met zijn vader naar de bibliotheek samen. Zoeken ze boeken over dieren. Na een uur gaan ze weer naar huis.", "Op woensdag gaat Daan met zijn vader naar de bibliotheek. Samen zoeken ze boeken over dieren na een uur. Gaan ze weer naar huis.", "Op woensdag gaat Daan met zijn vader naar de bibliotheek. Samen zoeken ze boeken over dieren. Na een uur gaan ze weer naar huis.", "Op woensdag gaat Daan met zijn vader naar de bibliotheek samen. Zoeken ze boeken over dieren na een uur. Gaan ze weer naar huis."], "goed": "C", "kort": "… naar de bibliotheek. Samen zoeken ze … Na een uur …"}, {"label": "DUBBELE PUNT", "tip": "Een dubbele punt staat vlak vóór een opsomming of vóór wat iemand letterlijk zegt.", "uitleg": ["… voor het schoolreisje: een lunchpakket, …", "Een dubbele punt staat vóór een opsomming."], "vh": "In welke zin staat de dubbele punt op de juiste plek?", "oh": ["Neem mee voor het schoolreisje een lunchpakket, een regenjas: en een flesje water.", "Neem mee voor het schoolreisje: een lunchpakket, een regenjas en een flesje water.", "Neem mee voor het schoolreisje een lunchpakket: een regenjas en een flesje water.", "Neem mee voor: het schoolreisje een lunchpakket, een regenjas en een flesje water."], "goed": "B", "kort": "… voor het schoolreisje: een lunchpakket, …"}, {"label": "DIRECTE REDE", "tip": "Wat zegt iemand letterlijk? Dat staat tussen aanhalingstekens. Komt de aanhaalzin ervóór, dan staat er een dubbele punt. Komt hij erachter, dan een komma.", "uitleg": ["‘Als jullie opschieten,’ riep juf Anouk …, ‘zijn we …’", "Wordt de directe rede onderbroken door de aanhaalzin, dan staan beide delen tussen aanhalingstekens. Het tweede deel begint met een kleine letter."], "vh": "In welke zin staan de leestekens op de juiste plek?", "oh": ["‘Als jullie opschieten,’ riep juf Anouk naar de kinderen, zijn we op tijd bij het zwembad.", "Als jullie opschieten, ‘riep juf Anouk naar de kinderen,’ zijn we op tijd bij het zwembad.", "‘Als jullie opschieten,’ riep juf Anouk naar de kinderen, ‘zijn we op tijd bij het zwembad.’", "Als jullie opschieten, riep juf Anouk naar de kinderen, ‘zijn we op tijd bij het zwembad.’"], "goed": "C", "kort": "‘Als jullie opschieten,’ riep juf Anouk …, ‘zijn we …’"}, {"label": "UITROEPTEKEN", "tip": "Een uitroepteken staat achter een uitroep, een bevel of een waarschuwing. Een vraag krijgt een vraagteken.", "uitleg": ["Papa riep: ‘Kijk uit, een auto!’", "Een uitroep of waarschuwing krijgt een uitroepteken. Bij oma’s vraag hoort een vraagteken."], "vh": "Achter welke zin moet een uitroepteken?", "oh": ["Mijn broertje schrok toen hij de hond hoorde blaffen", "Papa riep: ‘Kijk uit, een auto’", "Oma vroeg: ‘Wat roept papa’", "Het meisje liep rustig naar huis"], "goed": "B", "kort": "Papa riep: ‘Kijk uit, een auto!’"}]}};
 const LEZEN_RAW = {"A": {"1": [{"label": "VERBAND TUSSEN TEKSTDELEN", "vh": "In Stap 1 staat een tip.<br>In welke stap wordt duidelijk dat dit een handige tip is?", "oh": ["Stap 2", "Stap 3", "Stap 4", "Stap 5"], "goed": "C", "tip": "Lees de tip in stap 1 nog eens. Zoek daarna in de andere stappen de plek waar je iets doet met wat de tip noemt.", "uitleg": ["Stap 4", "In stap 4 lees je: ‘Pak dan een van je extra bladeren en oefen …’. Daar gebruik je de extra bladeren uit de tip."], "kort": "Stap 4", "t": ["A-1-1"]}, {"label": "HOOFD- EN BIJZAKEN", "vh": "Welke stap is <b>niet</b> noodzakelijk volgens de schrijver?", "oh": ["Stap 3", "Stap 4", "Stap 5", "Stap 6"], "goed": "D", "tip": "Zoek in de stappen naar woorden als ‘als je wilt’, ‘het mag’ of ‘het hoeft niet’.", "uitleg": ["Stap 6", "Bij stap 6 staat: ‘Dit mag, maar het hoeft niet.’"], "kort": "Stap 6", "t": ["A-1-1"]}, {"label": "OORDEEL OVER DE TEKST", "vh": "Drie kinderen praten over de tekst.<br>Wie van hen heeft gelijk?", "oh": ["Daan: “De schrijver beschrijft alle stappen heel precies.”", "Esra: “De schrijver legt de stappen niet duidelijk uit.”", "Floor: “De schrijver noemt alleen in grote lijnen de belangrijkste stappen.”"], "goed": "A", "tip": "Lees de stappen nog eens. Staat er precies wat je moet doen, met details zoals hoeveel en hoe lang? Of staat het er alleen in grote lijnen?", "uitleg": ["Daan", "Bij elke stap staat precies wat je moet doen, met details: hoeveel verf, welke kant van het blad, hoe lang drogen."], "kort": "Daan", "t": ["A-1-1"]}, {"label": "TEKSTDOEL", "vh": "Wat is het doel van deze tekst?<br>de lezer …", "oh": ["informatie geven", "instructie geven", "overtuigen", "vermaken"], "goed": "B", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal.", "uitleg": ["instructie geven", "De tekst legt stap voor stap uit hoe je iets maakt: een instructie."], "kort": "instructie geven", "t": ["A-1-1"]}, {"label": "ZOEKEND LEZEN", "vh": "Deze tekst over bladafdrukken staat op een website.<br>Op welke link moet je klikken om de tekst te vinden?", "oh": ["Onderzoek met bladeren", "Proefjes met bladeren", "Knutselen met bladeren", "Kleurplaten van bladeren"], "goed": "C", "tip": "Waar gaat de tekst over: iets onderzoeken, een proefje, iets maken of iets kleuren? Lees bij elke link ook het stukje tekst eronder.", "uitleg": ["Knutselen met bladeren", "Een bladafdruk is een kunstwerk dat je zelf maakt: dat hoort bij knutselen."], "kort": "Knutselen met bladeren", "figs": [{"img": "la-d1q5", "w": 1099, "h": 753, "frac": 0.84}], "t": ["A-1-1"]}, {"label": "VERBAND TUSSEN ALINEA’S", "vh": "Wat is het verband tussen alinea 1 en 2?<br>Alinea 1 noemt een …", "oh": ["middel, alinea 2 een doel.", "oorzaak, alinea 2 een gevolg.", "probleem, alinea 2 een oplossing."], "goed": "C", "tip": "Lees alinea 1 en 2 nog eens. Waar gaat alinea 1 over? Hoe sluit alinea 2 daarop aan?", "uitleg": ["probleem, alinea 2 een oplossing", "Alinea 1: mensen moeten op tijd weten dat een vulkaan gaat uitbarsten (probleem). Alinea 2: vulkaanwachters voorspellen het en waarschuwen (oplossing)."], "kort": "probleem, alinea 2 een oplossing", "t": ["A-1-2A"]}, {"label": "SAMENVATTEN", "vh": "Lees alinea 3 en 4.<br>Welke zin vat deze alinea’s het best samen?", "oh": ["Een vulkaan … komen. (r. 16)", "Een uitbarsting … wordt. (r. 18-20)", "Magma is … eromheen. (r. 21)", "Boven de … lava. (r. 24)"], "goed": "B", "tip": "Lees alinea 3 en 4. Kies de zin die over allebei de alinea’s gaat, niet over één klein stukje.", "uitleg": ["Een uitbarsting … wordt.", "Alinea 3 en 4 gaan over hoe een uitbarsting ontstaat: magma verzamelt zich en de druk wordt te groot."], "kort": "Een uitbarsting … wordt.", "t": ["A-1-2A"]}, {"label": "HOOFDGEDACHTE", "vh": "Lees alinea 5 en 6.<br>Waar gaan deze alinea’s vooral over?", "oh": ["hoe vulkanen aan hun naam komen", "hoe gevaarlijk vulkanen voor Nederland zijn", "op welke manier uitbarstingen worden ontdekt", "op welke plaatsen vulkanen liggen en hoe vaak ze uitbarsten"], "goed": "D", "tip": "Lees de eerste zin van alinea 5 en van alinea 6. Die zinnen vertellen vaak waar de alinea over gaat.", "uitleg": ["plaats en hoe vaak", "Alinea 5: waar vulkanen liggen (randen van aardplaten). Alinea 6: hoe vaak ze uitbarsten (altijd actief of slapend)."], "kort": "plaats en hoe vaak", "t": ["A-1-2A"]}, {"label": "ZOEKEND LEZEN", "vh": "Lars wil weten welke vulkaan het laatst is uitgebarsten.<br>Op welk zoekresultaat kan hij het best klikken?", "oh": ["<div class=\"zr\"><div class=\"zr-site\">Wereldwijzer</div><div class=\"zr-url\">https://www.wereldwijzer.nl/aardrijkskunde/vulkanen</div><div class=\"zr-titel\"><span class=\"k-link\">Wanneer barst een vulkaan uit? – Wereldwijzer</span></div><div class=\"zr-tekst\">Diep onder de grond verzamelt zich magma. Als de druk te groot wordt, volgt er een <b>uitbarsting</b>. Lees hoe dat werkt …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Geschiedenisplein</div><div class=\"zr-url\">https://www.geschiedenisplein.nl/romeinen/pompeji</div><div class=\"zr-titel\"><span class=\"k-link\">De laatste dag van Pompeji – Geschiedenisplein</span></div><div class=\"zr-tekst\">In het jaar 79 barstte de Vesuvius uit. Lees hoe de stad Pompeji in één dag onder de as verdween …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Aardbeving &amp; Vulkaan</div><div class=\"zr-url\">https://www.aardbevingenvulkaan.nl/live</div><div class=\"zr-titel\"><span class=\"k-link\">Vulkanen live: welke vulkanen zijn nu actief?</span></div><div class=\"zr-tekst\">Bijgewerkt op vandaag, 07.45 uur. Op IJsland stroomt sinds gisteren lava uit een spleet. Bekijk de kaart met alle <b>vulkanen</b> …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">KidsWeetjes</div><div class=\"zr-url\">https://www.kidsweetjes.nl/vragen/vraag12</div><div class=\"zr-titel\"><span class=\"k-link\">Wat is de grootste vulkaan ter wereld? – KidsWeetjes</span></div><div class=\"zr-tekst\">De grootste <b>vulkaan</b> staat niet op aarde, maar op Mars. Op aarde is de Mauna Loa op Hawaï …</div></div>"], "goed": "C", "tip": "Lees de vraag nog eens: wat wil iemand precies weten? Lees bij elk resultaat de titel én het stukje tekst eronder. Welk resultaat geeft daar écht antwoord op?", "uitleg": ["Vulkanen live", "Lars wil weten wat er nú het laatst is gebeurd. Alleen ‘Vulkanen live’ is van vandaag bijgewerkt. ‘De laatste dag van Pompeji’ gaat over een uitbarsting van bijna 2000 jaar geleden."], "kort": "Vulkanen live", "t": ["A-1-2A"]}, {"label": "TITEL", "vh": "Welke titel past het best bij tekst 2B?", "oh": ["De uitbarsting van de Vesuvius", "Wijngaarden op de berg", "Een stad wordt opgegraven", "Trillingen in de grond"], "goed": "A", "tip": "Een goede titel past bij de hele tekst, niet bij één klein stukje. Waar gaat tekst 2B vooral over?", "uitleg": ["De uitbarsting van de Vesuvius", "De hele tekst gaat over de uitbarsting in het jaar 79. De andere titels gaan over een klein stukje van de tekst."], "kort": "De uitbarsting van de Vesuvius", "t": ["A-1-2B"]}, {"label": "VERBAND TUSSEN TEKSTEN", "vh": "Welke zin beschrijft het verband tussen tekst 2A en 2B het best?", "oh": ["De inwoners van Pompeji waren niet voorbereid, omdat de uitbarsting midden in de nacht begon en iedereen sliep.", "De inwoners van Pompeji waren niet voorbereid, omdat de lava zo snel kwam dat niemand meer kon vluchten.", "De inwoners van Pompeji waren niet voorbereid, omdat niemand toen een uitbarsting kon voorspellen of mensen kon waarschuwen."], "goed": "C", "tip": "Wat leer je in tekst 2A? Gebruik dat om te begrijpen waarom het in tekst 2B misging. Kijk bij beide teksten.", "uitleg": ["niet voorbereid: geen manieren om te voorspellen en te waarschuwen", "Tekst 2A legt uit hoe vulkaanwachters nu waarschuwen. Tekst 2B vertelt dat dat in het jaar 79 nog niet kon."], "kort": "niet voorbereid: geen manieren om te voorspellen en te waarschuwen", "t": ["A-1-2A", "A-1-2B"]}, {"label": "TEKSTDOEL", "vh": "Wat is het doel van tekst 2A en 2B?", "oh": ["Het doel van beide teksten is informeren.", "Het doel van beide teksten is waarschuwen.", "Het doel van tekst 2A is informeren en van tekst 2B waarschuwen.", "Het doel van tekst 2A is waarschuwen en van tekst 2B informeren."], "goed": "A", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal. Bekijk de twee teksten apart.", "uitleg": ["beide informeren", "Beide teksten geven uitleg en feiten over vulkanen. Ze vertellen de lezer niet wat hij moet doen."], "kort": "beide informeren", "t": ["A-1-2A", "A-1-2B"]}, {"label": "WAT DOET DE SCHRIJVER?", "vh": "Lees regel 2 tot en met 10.<br>Wat doet de schrijver vooral in deze alinea?", "oh": ["Hij laat zien dat Sara het kamphuis al goed kent.", "Hij legt uit waarom het kamp van Sara misgaat.", "Hij omschrijft wat Sara denkt voor haar eerste nacht op kamp.", "Hij vertelt hoe Sara haar tas inpakt voor het kamp."], "goed": "C", "tip": "Lees de regels nog eens. Waar gaat het vooral over: wat er gebeurt, of wat er in de hoofdpersoon omgaat?", "uitleg": ["wat Sara denkt", "De alinea gaat over Sara’s gedachten: stoer doen, zenuwachtig zijn, zichzelf streng toespreken."], "kort": "wat Sara denkt", "t": ["A-1-3"]}, {"label": "AANWIJZINGEN IN DE TEKST", "vh": "De schrijver geeft veel aanwijzingen dat er iets misgaat tijdens het kamp van Sara.<br>In welke zin staat <b>geen</b> aanwijzing hiervoor?", "oh": ["Achteraf was … geweest. (r. 2 en 3)", "Maar ondertussen … zenuwachtig. (r. 7)", "Dat viel … tegen. (r. 10)", "Een grap … gelijk. (r. 13)"], "goed": "B", "tip": "Bij drie zinnen voel je al dat het straks misgaat. Zoek de zin die alleen iets vertelt, zonder dat je merkt dat er iets fout gaat.", "uitleg": ["Maar ondertussen … zenuwachtig.", "Zenuwachtig zijn voor je eerste kamp is gewoon. De andere zinnen laten al merken dat het misgaat."], "kort": "Maar ondertussen … zenuwachtig.", "t": ["A-1-3"]}, {"label": "OORZAAK EN GEVOLG", "vh": "Lees: Ik kreeg … maag. (r. 32)<br>Waardoor kreeg Sara kramp in haar maag?", "oh": ["Het boek dat ze aan het lezen was, werd erg spannend.", "Ze was bang dat er iets ergs zou gebeuren in de slaapzaal.", "Ze werd erg zenuwachtig, omdat er een leidster binnenkwam."], "goed": "B", "tip": "Lees de zinnen vlak vóór deze regel. Wat ziet of hoort de hoofdpersoon net daarvoor?", "uitleg": ["bang dat er iets ergs zou gebeuren", "Ze hoort de meisjes fluisteren over een ‘megagevecht’ en denkt dat het boek werkelijkheid wordt."], "kort": "bang dat er iets ergs zou gebeuren", "t": ["A-1-3"]}, {"label": "VERGELIJKEN", "vh": "Welke van de vergelijkingen tussen Lotte en Sara zijn juist?<br>Zet een kruisje bij de <b>twee</b> vergelijkingen die kloppen.", "oh": ["Lotte en Sara logeren allebei voor het eerst zonder hun ouders.", "Lotte en Sara horen allebei mensen plannen maken voor een overval.", "Lotte en Sara hebben allebei te maken met een nep-portier.", "Lotte en Sara kunnen allebei ’s nachts niet slapen."], "goed": "AD", "tip": "Vergelijk het verhaal in het kader met wat de hoofdpersoon zelf meemaakt. Een vergelijking klopt alleen als hij voor allebei waar is. Kies er twee.", "uitleg": ["1 en 4", "Lotte logeert voor het eerst zonder ouders en kan niet slapen. Sara gaat voor het eerst zonder ouders op kamp en kan niet slapen (ze leest). Sara hoort een kussengevecht, geen overval."], "kort": "1 en 4", "twee": true, "t": ["A-1-3"]}, {"label": "VERLOOP VAN HET VERHAAL", "vh": "Hoe komt het dat Sara die nacht niet bij haar eigen klas ligt?", "oh": ["De leidster heeft haar naar een andere slaapzaal gestuurd.", "Haar klas is een dag eerder naar huis gegaan.", "Ze is in de slaapzaal van een andere school gaan liggen.", "Ze is met de verkeerde school mee op kamp gegaan."], "goed": "C", "tip": "Lees het einde van het verhaal nog eens. Wat ontdekt de hoofdpersoon daar? Kijk ook wat er aan het begin over staat.", "uitleg": ["slaapzaal van een andere school", "Er sliepen twee scholen in het kamphuis. Al lezend liep Sara de eerste de beste deur in: de slaapzaal van De Kameleon."], "kort": "slaapzaal van een andere school", "t": ["A-1-3"]}, {"label": "OPBOUW VAN DE TEKST", "vh": "Lees regel 2 tot en met 19.<br>Wat doet de schrijver in deze alinea’s?<br>Hij legt eerst uit …", "oh": ["waarom er regels zijn en daarna geeft hij achtergrondinformatie.", "wanneer het broedseizoen is en daarna waarom dat bestaat.", "wat een kinderkamer is en daarna op welke plekken welke regel geldt.", "wie de regels heeft bedacht en daarna hoe ze worden gecontroleerd."], "goed": "A", "tip": "Lees de regels nog eens. Wat vertelt de schrijver eerst, en wat komt daarna?", "uitleg": ["waarom er regels zijn, daarna achtergrondinformatie", "Eerst: dieren zijn kwetsbaar, daarom deze regels. Daarna: achtergrond over de drukte op het strand."], "kort": "waarom er regels zijn, daarna achtergrondinformatie", "t": ["A-1-4"]}, {"label": "VOORBEELD", "vh": "Lees: Een ander … dwergstern. (r. 30)<br>Waarvan is de dwergstern een voorbeeld?<br>van dieren die …", "oh": ["alleen op de Waddeneilanden leven", "door vrijwilligers worden gevoerd", "last hebben van mensen op het strand", "hun jongen alleen laten op het strand"], "goed": "C", "tip": "Lees de alinea’s ervóór. Welk probleem hebben de dieren in deze tekst? Dit dier is nog een voorbeeld daarvan.", "uitleg": ["last hebben van mensen op het strand", "Net als de zeehonden heeft de dwergstern last van mensen: wandelaars trappen op de eieren en honden jagen de ouders weg."], "kort": "last hebben van mensen op het strand", "t": ["A-1-4"]}, {"label": "TITEL", "vh": "Lees de titel.<br>Waarom zal de schrijver deze titel gekozen hebben?", "oh": ["omdat hij duidelijk wil maken dat het leuk is om in de zomer de jonge zeehonden te aaien", "omdat hij hoopt dat er zoveel mogelijk mensen naar de jonge dieren op het strand komen kijken", "omdat hij mensen wil uitnodigen naar het strand te gaan, maar wel voorzichtig te zijn met jonge dieren"], "goed": "C", "tip": "Wat betekent de titel letterlijk? En wat wil de schrijver dat de lezers doen of laten?", "uitleg": ["uitnodigen, maar voorzichtig zijn", "‘Kraambezoek’ betekent dat je welkom bent, maar dat er jonge dieren zijn waar je rekening mee moet houden."], "kort": "uitnodigen, maar voorzichtig zijn", "t": ["A-1-4"]}, {"label": "TEKSTDOEL", "vh": "Wat is het belangrijkste doel van deze tekst?<br>de lezer uitleggen …", "oh": ["hoe het komt dat er minder zeehonden zijn", "waarom je je aan de regels moet houden op het strand", "wanneer de zeehonden hun jongen krijgen", "wat vrijwilligers doen om dieren te beschermen"], "goed": "B", "tip": "Lees het begin en het einde van de tekst nog eens. Wat wil de schrijver vooral dat je onthoudt?", "uitleg": ["waarom je je aan de regels moet houden", "De tekst begint en eindigt met de regels: ‘Houd je dus aan de regels en gun de dieren een rustige zomer.’"], "kort": "waarom je je aan de regels moet houden", "t": ["A-1-4"]}, {"label": "TABEL LEZEN", "vh": "Het is 3 juli. Kees ziet deze poster bij het strand waar hij wandelt. Hij wil weten welke jonge dieren hij vandaag op het strand kan zien.<br>Welke jonge dieren kan hij zeker zien?", "oh": ["zeehonden en bontbekplevieren", "zeehonden en dwergsterns", "dwergsterns en bontbekplevieren", "zeehonden, dwergsterns en bontbekplevieren"], "goed": "B", "tip": "Zoek eerst de kolom van de maand. Is het de eerste of de tweede helft van de maand? Kijk dan welke rijen in dat vakje gekleurd zijn.", "uitleg": ["zeehonden en dwergsterns", "3 juli is de eerste helft van juli. Dan zijn de rijen ‘pup’ (zeehond) en ‘kuiken’ (dwergstern) gekleurd. De kuikens van de bontbekplevier zijn eind juni al groot."], "kort": "zeehonden en dwergsterns", "figs": [{"img": "la-d1q22", "w": 958, "h": 485, "frac": 0.73}], "t": ["A-1-4"]}], "2": [{"label": "BEDOELING VAN DE SCHRIJVER", "vh": "Lees regel 12 en 13.<br>Wat wil Noor hiermee zeggen?", "oh": ["Ze kan zich niet voorstellen dat ze zonder Lieke danst.", "Ze vindt Lieke en zichzelf de beste dansers van de dansschool.", "Ze weet zeker dat Lieke heel ver gaat komen met dansen."], "goed": "A", "tip": "Lees de regels nog eens. Wat vertelt de hoofdpersoon hier over de ander? Zeg het in je eigen woorden.", "uitleg": ["niet zonder Lieke", "‘Ik kon me niet herinneren dat zij er ooit niet bij was.’ Lieke is er altijd bij."], "kort": "niet zonder Lieke", "t": ["A-2-1"]}, {"label": "UITSPRAAK BEGRIJPEN", "vh": "Lees: Als de … jaren. (r. 25 en 26)<br>Wat blijkt uit deze uitspraak van Noor?", "oh": ["dat ze erachter is gekomen dat de auditie niet eerlijk verloopt", "dat ze bang is dat ze niet goed genoeg wordt gevonden", "dat ze zeker weet dat Lieke beter danst dan zijzelf"], "goed": "B", "tip": "Lees de zinnen vóór de uitspraak. Wat is er net gebeurd? Waar maakt de hoofdpersoon zich zorgen over?", "uitleg": ["bang dat ze niet goed genoeg is", "Lieke mag door. Noor is bang dat er dan voor haar geen plek is: ‘Had ik ook zo’n brief gekregen?’"], "kort": "bang dat ze niet goed genoeg is", "t": ["A-2-1"]}, {"label": "SCHRIJFSTIJL", "vh": "Lees regel 40 en 41.<br>Waarom maakt de schrijver deze zin niet af?<br>om aan te geven dat …", "oh": ["het een te lang verhaal is om uit te leggen", "Lieke niet meer precies weet hoe het is gegaan", "Noor niet meer luistert omdat ze is afgeleid"], "goed": "C", "tip": "Lees wat er vlak vóór en na deze regels gebeurt. Waarom stopt de zin halverwege?", "uitleg": ["Noor luistert niet meer", "Noor scheurt de envelop open en leest. Lieke praat ‘op de achtergrond’: Noor hoort het niet meer."], "kort": "Noor luistert niet meer", "t": ["A-2-1"]}, {"label": "ONDERWERP", "vh": "Waar gaat deze tekst vooral over?", "oh": ["over hoe de vakantie van twee vriendinnen in Drenthe begint", "over hoe de vriendschap van twee vriendinnen is begonnen", "over hoe twee vriendinnen erachter komen dat ze naar de Dansacademie mogen", "over hoe twee vriendinnen heel verschillend reageren op goed nieuws"], "goed": "C", "tip": "Waar draait het hele verhaal om, van begin tot eind? Kies niet iets wat maar in een klein stukje staat.", "uitleg": ["erachter komen dat ze naar de Dansacademie mogen", "Het hele verhaal draait om de brieven van de Dansacademie."], "kort": "erachter komen dat ze naar de Dansacademie mogen", "t": ["A-2-1"]}, {"label": "TEKSTSOORT", "vh": "Waar zal deze tekst in staan?", "oh": ["in een leesboek", "in een dansblad", "op een website van een krant", "op een website van een dansschool"], "goed": "A", "tip": "Wat voor tekst is dit: een verhaal met een ik-verteller en gevoelens, of een tekst met feiten en nieuws?", "uitleg": ["in een leesboek", "Het is een verhaal met een ik-verteller, gevoelens en spanning: een fragment uit een leesboek."], "kort": "in een leesboek", "t": ["A-2-1"]}, {"label": "VOLGORDE VAN STAPPEN", "vh": "Welke stappen kun je niet goed uitvoeren als je stap 1 overslaat?", "oh": ["stap 2 en 5", "stap 2 en 8", "stap 5 en 8"], "goed": "C", "tip": "Wat maak of doe je in stap 1? Zoek in de andere stappen waar je dat weer nodig hebt.", "uitleg": ["stap 5 en 8", "In stap 5 en 8 gebruik je de kaas uit het eerste en het tweede schaaltje. Die schaaltjes maak je in stap 1."], "kort": "stap 5 en 8", "t": ["A-2-2"]}, {"label": "DOEL VAN EEN STAP", "vh": "Waarvoor is de bloem op het aanrecht (stap 4) bedoeld?", "oh": ["om het deeg steviger te maken", "om ervoor te zorgen dat het deeg niet aan het aanrecht plakt", "om de pizza extra smaak te geven"], "goed": "B", "tip": "Lees de stap nog eens. Wat zou er misgaan als je dit niet doet?", "uitleg": ["deeg plakt niet", "Je rolt het deeg uit op het aanrecht. Met een beetje bloem blijft het niet plakken."], "kort": "deeg plakt niet", "t": ["A-2-2"]}, {"label": "TEKSTDOEL", "vh": "Waarom heeft de schrijver deze tekst geschreven?<br>om de lezer …", "oh": ["informatie te geven", "instructie te geven", "te overtuigen", "te vermaken"], "goed": "B", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal.", "uitleg": ["instructie te geven", "Een recept vertelt stap voor stap wat je moet doen."], "kort": "instructie te geven", "t": ["A-2-2"]}, {"label": "ZOEKEND LEZEN", "vh": "Sanne wil weten waarom pizzadeeg moet rijzen. Ze gaat het antwoord op internet opzoeken.<br>Op welk zoekresultaat kan ze het best klikken?", "oh": ["<div class=\"zr\"><div class=\"zr-site\">Bakhoek</div><div class=\"zr-url\">https://www.bakhoek.nl/recepten/pizzadeeg</div><div class=\"zr-titel\"><span class=\"k-link\">Pizzadeeg maken in 5 stappen – Bakhoek</span></div><div class=\"zr-tekst\">Meng bloem, gist en zout. Kneed het <b>deeg</b> en laat het een uur <b>rijzen</b> op een warme plek …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Snelkoken</div><div class=\"zr-url\">https://www.snelkoken.nl/vragen/hoe-lang-rijzen</div><div class=\"zr-titel\"><span class=\"k-link\">Hoe lang moet deeg rijzen? – Snelkoken</span></div><div class=\"zr-tekst\">Een uur is meestal genoeg. Heb je meer tijd? Laat het <b>deeg</b> dan een nacht in de koelkast rijzen …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Keukenwijs</div><div class=\"zr-url\">https://www.keukenwijs.nl/gist</div><div class=\"zr-titel\"><span class=\"k-link\">Het geheim van een luchtige pizzabodem – Keukenwijs</span></div><div class=\"zr-tekst\">Tijdens het <b>rijzen</b> maakt gist kleine luchtbelletjes in het <b>deeg</b>. Daardoor wordt je bodem luchtig in plaats van hard en plat …</div></div>"], "goed": "C", "tip": "Lees de vraag nog eens: wat wil iemand precies weten? Lees bij elk resultaat de titel én het stukje tekst eronder. Welk resultaat geeft daar écht antwoord op?", "uitleg": ["Keukenwijs", "Alle drie gaan over rijzen, maar alleen Keukenwijs legt uit wáárom: door de luchtbelletjes wordt de bodem luchtig. De andere vertellen hoe en hoe lang."], "kort": "Keukenwijs", "t": ["A-2-2"]}, {"label": "WOORDBETEKENIS", "vh": "Lees: Iemand die … hik. (r. 17 en 18)<br>Wat is hardnekkige hik?", "oh": ["hik die lang aanhoudt", "hik door te snel eten", "hik door zenuwen", "hik bij baby’s"], "goed": "A", "tip": "Lees de zinnen rond het woord. Vaak legt de tekst zelf uit wat het woord betekent.", "uitleg": ["hik die lang aanhoudt", "‘Iemand die dagenlang blijft hikken, heeft last van hardnekkige hik.’"], "kort": "hik die lang aanhoudt", "t": ["A-2-3"]}, {"label": "KOPJE BIJ ALINEA", "vh": "Bij welke alinea past het kopje ‘Hikken in de buik’ het best?", "oh": ["alinea 1", "alinea 2", "alinea 3", "alinea 4"], "goed": "C", "tip": "Een kopje zegt in een paar woorden waar een alinea over gaat. Lees van elke alinea de eerste zin. Welke alinea gaat hierover?", "uitleg": ["alinea 3", "Alinea 3 gaat over baby’s die al hikken voordat ze geboren zijn."], "kort": "alinea 3", "t": ["A-2-3"]}, {"label": "TEKSTDOEL", "vh": "Waarom heeft de schrijver deze tekst vooral geschreven?<br>om de lezer …", "oh": ["informatie te geven over het verschijnsel hik", "te adviseren over trucjes tegen de hik", "te waarschuwen voor de oorzaken van de hik", "uitleg te geven over onderzoek naar de hik"], "goed": "A", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal. Waar gaat het grootste deel van de tekst over?", "uitleg": ["informatie over het verschijnsel hik", "De tekst legt uit wat de hik is, hoe hij ontstaat en wie hem krijgt. De trucjes zijn maar een klein stukje."], "kort": "informatie over het verschijnsel hik", "t": ["A-2-3"]}, {"label": "ZOEKEND LEZEN", "vh": "Mats heeft al tien minuten de hik. Hij zoekt op internet wat hij eraan kan doen.<br>Op welk zoekresultaat kan hij het best klikken?", "oh": ["<div class=\"zr\"><div class=\"zr-site\">Weetjesbank</div><div class=\"zr-url\">https://www.weetjesbank.nl/lichaam/hik</div><div class=\"zr-titel\"><span class=\"k-link\">Waarom krijg je de hik? – Weetjesbank</span></div><div class=\"zr-tekst\">Je <b>middenrif</b> trekt ineens samen en je stembanden klappen dicht. Zo ontstaat dat bekende ‘hik’-geluid …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">GezondJong</div><div class=\"zr-url\">https://www.gezondjong.nl/klachten/hik</div><div class=\"zr-titel\"><span class=\"k-link\">Alles over de hik – GezondJong</span></div><div class=\"zr-tekst\">Meestal gaat de <b>hik</b> vanzelf over. Duurt het lang? Houd dan even je adem in of drink in kleine slokjes een glas water …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Recordboek</div><div class=\"zr-url\">https://www.recordboek.nl/lichaam/langste-hik</div><div class=\"zr-titel\"><span class=\"k-link\">De langste hik ooit: 68 jaar – Recordboek</span></div><div class=\"zr-tekst\">Een Amerikaanse man kreeg de <b>hik</b> en raakte hem 68 jaar niet meer kwijt. Hoe kon dat …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Babyplein</div><div class=\"zr-url\">https://www.babyplein.nl/baby/hikken</div><div class=\"zr-titel\"><span class=\"k-link\">Baby heeft de hik: wat kun je doen? – Babyplein</span></div><div class=\"zr-tekst\">Baby’s hikken vaak na het drinken. Leg je <b>baby</b> even rechtop tegen je schouder …</div></div>"], "goed": "B", "tip": "Lees de vraag nog eens: wat wil iemand precies weten? Lees bij elk resultaat de titel én het stukje tekst eronder. Welk resultaat geeft daar écht antwoord op?", "uitleg": ["GezondJong", "Mats wil weten wat hij zelf kan dóen. Alleen GezondJong geeft tips voor kinderen en volwassenen. Babyplein noemt ook ‘wat kun je doen’, maar dat gaat over baby’s."], "kort": "GezondJong", "t": ["A-2-3"]}, {"label": "GEVOELENS VAN PERSONAGES", "vh": "Lees: “Sorry”, stamelde … kleur. (r. 8)<br>Waarom stamelt Ilias?", "oh": ["omdat hij is geschrokken van de plas", "omdat hij pijn heeft door de val", "omdat hij vindt dat Noa beter had moeten opletten", "omdat hij zich verlegen voelt tegenover Noa"], "goed": "D", "tip": "Lees de zin nog eens. Wat gebeurt er met zijn gezicht? Wat zegt dat over hoe hij zich voelt?", "uitleg": ["verlegen tegenover Noa", "Hij krijgt een kleur en vindt het ‘stom dat hij juist háár natspatte’. Later lees je dat hij verliefd op haar is."], "kort": "verlegen tegenover Noa", "t": ["A-2-4"]}, {"label": "VERBANDEN IN HET VERHAAL", "vh": "Lees regel 9.<br>In welk deel van de tekst staat waarom Ilias dit vindt?", "oh": ["Hij zag … nat. (r. 14 en 15)", "Ineens merkte … arm. (r. 21 en 22)", "Sinds de … Noa. (r. 26 en 27)", "Ze schudde … uitlachen. (r. 34)"], "goed": "C", "tip": "Wat vindt de hoofdpersoon in deze regel? Zoek verderop in het verhaal de reden.", "uitleg": ["Sinds de … Noa.", "Daar staat dat Ilias sinds de schoolreis verliefd is op Noa."], "kort": "Sinds de … Noa.", "t": ["A-2-4"]}, {"label": "HANDELINGEN VAN PERSONAGES", "vh": "Lees: Ik red haar. (r. 42)<br>Hoe wil Ilias Noa redden?", "oh": ["door de aandacht van de klas van Noa af te leiden", "door Kevin te vertellen dat hij niet zo vervelend moet doen", "door de schuld van de natte poster op zich te nemen", "door juf Mirjam precies uit te leggen wat er bij de vorige spreekbeurt gebeurde"], "goed": "C", "tip": "Lees wat de hoofdpersoon vlak na deze zin doet en zegt.", "uitleg": ["schuld op zich nemen", "‘Dat was mijn schuld, juf. Ik reed keihard door de plas.’ Zo hoeft Noa niets uit te leggen."], "kort": "schuld op zich nemen", "t": ["A-2-4"]}, {"label": "PERSONAGES", "vh": "Welke omschrijving past het best bij Noa?<br>Ze is vooral …", "oh": ["bang dat ze weer uitgelachen wordt.", "boos dat Ilias haar natspatte.", "verdrietig dat ze te laat komt."], "goed": "A", "tip": "Wat zegt en doet dit personage? Let vooral op wat het personage zelf zegt.", "uitleg": ["bang dat ze weer uitgelachen wordt", "‘Kevin gaat me weer uitlachen.’ Bij haar vorige spreekbeurt lachte de hele klas."], "kort": "bang dat ze weer uitgelachen wordt", "t": ["A-2-4"]}, {"label": "THEMA", "vh": "Wat is het belangrijkste thema van deze tekst?", "oh": ["Noa’s poster wordt nat.", "Ilias is verliefd op Noa.", "Ilias komt te laat op school."], "goed": "B", "tip": "Een thema is waar het verhaal eigenlijk over gaat. Dat is meer dan één gebeurtenis. Waar draait alles om?", "uitleg": ["Ilias is verliefd op Noa", "Een thema is waar het verhaal eigenlijk over gaat. De natte poster en het te laat komen zijn gebeurtenissen; alles draait om Ilias’ gevoelens voor Noa."], "kort": "Ilias is verliefd op Noa", "t": ["A-2-4"]}, {"label": "VERWIJZINGEN", "vh": "Lees: Het omgekeerde is waar. (r. 6)<br>Wat bedoelt de schrijver hier met ‘het omgekeerde’?", "oh": ["dat insecten alleen maar last bezorgen", "dat er heel veel soorten insecten zijn", "dat de meeste insecten heel nuttig zijn"], "goed": "C", "tip": "Lees de zin of zinnen vlak vóór deze regel. Daar staat waar het woord naar verwijst.", "uitleg": ["de meeste insecten zijn nuttig", "Veel mensen denken dat insecten alleen last bezorgen. Het omgekeerde: ze zijn juist nuttig."], "kort": "de meeste insecten zijn nuttig", "t": ["A-2-5"]}, {"label": "WAT DOET DE SCHRIJVER?", "vh": "Lees: Zo zorgen … insecten. (r. 7-9)<br>Wat doet de schrijver hier?<br>Hij noemt …", "oh": ["argumenten.", "doelen.", "oorzaken.", "voorbeelden."], "goed": "D", "tip": "Kijk naar het eerste woord van de zin en naar wat de zinnen erna vertellen. Zijn het voorbeelden, oorzaken, argumenten of doelen?", "uitleg": ["voorbeelden", "Bijen, kevers en vogels zijn voorbeelden van hoe nuttig insecten zijn. ‘Zo’ betekent hier: bijvoorbeeld."], "kort": "voorbeelden", "t": ["A-2-5"]}, {"label": "BEDOELING VAN DE SCHRIJVER", "vh": "Lees: Eén ding … veroverd. (r. 20 en 21)<br>Wat bedoelt de schrijver hiermee?<br>Het is duidelijk dat …", "oh": ["de supermarkt liever geen producten met insecten wil verkopen.", "producten met insecten niet snel uit de supermarkt zullen verdwijnen.", "je moet oppassen voor insecten in de supermarkt.", "er in de supermarkt veel insecten rondvliegen."], "goed": "B", "tip": "Lees de zinnen vóór deze uitspraak. Wat bedoelt de schrijver in gewone woorden?", "uitleg": ["producten met insecten blijven", "‘Een vaste plek veroverd’: de producten zijn er nu en er komen er elk jaar bij. Ze gaan niet snel weg."], "kort": "producten met insecten blijven", "t": ["A-2-5"]}, {"label": "TEKSTDOEL", "vh": "Welk doel heeft deze tekst?<br>de lezer …", "oh": ["informatie geven", "instructie geven", "vermaken", "waarschuwen"], "goed": "A", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal.", "uitleg": ["informatie geven", "De tekst geeft uitleg en feiten over insecten."], "kort": "informatie geven", "t": ["A-2-5"]}, {"label": "ZOEKEND LEZEN", "vh": "Deze tekst komt uit een boek. Je ziet hier de inhoudsopgave.<br>Jesse ziet een rups die er precies uitziet als een takje. Hij wil weten waarom de rups zo’n vorm heeft.<br>In welk hoofdstuk kan hij daar informatie over vinden?", "oh": ["in hoofdstuk 1", "in hoofdstuk 2", "in hoofdstuk 3", "in hoofdstuk 4"], "goed": "C", "tip": "Bedenk eerst waar de vraag over gaat: hoe iets eruitziet, wat het eet, hoe het leeft, of wat mensen ermee te maken hebben? Zoek dan het hoofdstuk dat daarover gaat.", "uitleg": ["hoofdstuk 3", "Een rups die op een takje lijkt, verstopt zich zo voor vogels: hij beschermt zich tegen vijanden."], "kort": "hoofdstuk 3", "figs": [{"img": "la-d2q23", "w": 1098, "h": 608, "frac": 0.84}], "t": ["A-2-5"]}]}, "B": {"1": [{"label": "VERBAND TUSSEN TEKSTDELEN", "vh": "In Stap 1 staat een tip.<br>In welke stap wordt duidelijk dat dit een handige tip is?", "oh": ["Stap 2", "Stap 3", "Stap 4", "Stap 5"], "goed": "D", "tip": "Lees de tip in stap 1 nog eens. Zoek daarna in de andere stappen de plek waar je iets doet met wat de tip noemt.", "uitleg": ["Stap 5", "In stap 5 lees je: ‘Wijst je naald steeds naar een heel andere kant? Kijk dan of er geen magneet in de buurt ligt.’ Daarom leg je de magneet in een andere kamer."], "kort": "Stap 5", "t": ["B-1-1"]}, {"label": "HOOFD- EN BIJZAKEN", "vh": "Welke stap is <b>niet</b> noodzakelijk volgens de schrijver?", "oh": ["Stap 2", "Stap 4", "Stap 6"], "goed": "C", "tip": "Zoek in de stappen naar woorden als ‘als je wilt’, ‘het mag’ of ‘het hoeft niet’.", "uitleg": ["Stap 6", "Bij stap 6 staat: ‘Dit mag, maar het hoeft niet.’"], "kort": "Stap 6", "t": ["B-1-1"]}, {"label": "OORDEEL OVER DE TEKST", "vh": "Drie kinderen praten over de tekst.<br>Wie van hen heeft gelijk?", "oh": ["Bas: “De schrijver vertelt alleen in grote lijnen wat je moet doen, zonder details.”", "Isa: “De schrijver legt elke stap precies uit en vertelt soms ook waarom.”", "Merel: “De schrijver vergeet te vertellen welke spullen je allemaal nodig hebt.”"], "goed": "B", "tip": "Lees de stappen nog eens. Staat er precies wat je moet doen, met details zoals hoeveel en hoe lang? Of staat het er alleen in grote lijnen?", "uitleg": ["Isa", "Elke stap is precies beschreven (dertig keer, een halve centimeter, aan beide kanten even ver). Soms staat er ook waarom: ‘Anders blijft het niet recht drijven.’"], "kort": "Isa", "t": ["B-1-1"]}, {"label": "TEKSTDOEL", "vh": "Wat is het doel van deze tekst?<br>de lezer …", "oh": ["informatie geven", "overtuigen", "instructie geven", "vermaken"], "goed": "C", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal.", "uitleg": ["instructie geven", "De tekst legt stap voor stap uit hoe je een kompas maakt: een instructie."], "kort": "instructie geven", "t": ["B-1-1"]}, {"label": "ZOEKEND LEZEN", "vh": "Deze tekst over een kompas staat op een website.<br>Op welke link moet je klikken om de tekst te vinden?", "oh": ["Weetjes over magneten", "Proefjes met magneten", "Knutselen met magneten", "Spelletjes met magneten"], "goed": "B", "tip": "Waar gaat de tekst over: iets onderzoeken, een proefje, iets maken of iets kleuren? Lees bij elke link ook het stukje tekst eronder.", "uitleg": ["Proefjes met magneten", "Met een kompas vind je zonder telefoon de weg. Je onderzoekt wat een magneet met een naald doet: dat is een proefje. Bij ‘knutselen’ maak je een koelkastmagneet."], "kort": "Proefjes met magneten", "figs": [{"img": "lb-d1q5", "w": 1099, "h": 678, "frac": 0.84}], "t": ["B-1-1"]}, {"label": "VERBAND TUSSEN ALINEA’S", "vh": "Wat is het verband tussen alinea 1 en 2?<br>Alinea 1 noemt een …", "oh": ["middel, alinea 2 een doel.", "oorzaak, alinea 2 een gevolg.", "probleem, alinea 2 een oplossing."], "goed": "B", "tip": "Lees alinea 1 en 2 nog eens. Waar gaat alinea 1 over? Hoe sluit alinea 2 daarop aan?", "uitleg": ["oorzaak, alinea 2 een gevolg", "Alinea 1: bliksem maakt de lucht ontzettend heet (oorzaak). Alinea 2: ‘Door die enorme hitte’ zet de lucht uit en hoor je de donder (gevolg)."], "kort": "oorzaak, alinea 2 een gevolg", "t": ["B-1-2A"]}, {"label": "SAMENVATTEN", "vh": "Lees alinea 3 en 4.<br>Welke zin vat deze alinea’s het best samen?", "oh": ["Onweer ontstaat … stapelwolken. (r. 14)", "Zulke wolken … zomerdagen. (r. 14 en 15)", "Bliksem ontstaat … raken. (r. 16 en 17)", "Wordt het … bliksem. (r. 21)"], "goed": "C", "tip": "Lees alinea 3 en 4. Kies de zin die over allebei de alinea’s gaat, niet over één klein stukje.", "uitleg": ["Bliksem ontstaat … raken.", "Alinea 3 en 4 gaan over hoe bliksem ontstaat: ijskorrels in een hoge wolk botsen en raken elektrisch geladen."], "kort": "Bliksem ontstaat … raken.", "t": ["B-1-2A"]}, {"label": "HOOFDGEDACHTE", "vh": "Lees alinea 5 en 6.<br>Waar gaan deze alinea’s vooral over?", "oh": ["hoe je gebouwen en mensen kunt beschermen tegen bliksem", "hoe de bliksemafleider is uitgevonden", "hoe vaak het in Nederland onweert", "waarom de bliksem vaak in hoge gebouwen inslaat"], "goed": "A", "tip": "Lees de eerste zin van alinea 5 en van alinea 6. Die zinnen vertellen vaak waar de alinea over gaat.", "uitleg": ["beschermen tegen bliksem", "Alinea 5: een bliksemafleider beschermt gebouwen. Alinea 6: waar je als mens veilig bent tijdens onweer."], "kort": "beschermen tegen bliksem", "t": ["B-1-2A"]}, {"label": "ZOEKEND LEZEN", "vh": "Jip wil weten of er vandaag onweer wordt verwacht waar hij woont.<br>Op welk zoekresultaat kan hij het best klikken?", "oh": ["<div class=\"zr\"><div class=\"zr-site\">Weetjesbank</div><div class=\"zr-url\">https://www.weetjesbank.nl/natuur/onweer</div><div class=\"zr-titel\"><span class=\"k-link\">Hoe ontstaat onweer? – Weetjesbank</span></div><div class=\"zr-tekst\">Op warme, vochtige dagen stijgt lucht snel op. Lees hoe daardoor <b>onweer</b> ontstaat …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Nieuws van Nu</div><div class=\"zr-url\">https://www.nieuwsvannu.nl/binnenland/onweer</div><div class=\"zr-titel\"><span class=\"k-link\">Zwaar onweer trok over het land – Nieuws van Nu</span></div><div class=\"zr-tekst\">Gisteravond sloeg de bliksem op tientallen plekken in. In Zwolle viel de stroom uit en in Ede brandde een schuur af …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Veiligwijzer</div><div class=\"zr-url\">https://www.veiligwijzer.nl/onweer</div><div class=\"zr-titel\"><span class=\"k-link\">Veilig bij onweer: 5 tips – Veiligwijzer</span></div><div class=\"zr-tekst\">Ga niet onder een boom staan en zoek een huis of auto op. Zo blijf je veilig als het <b>onweert</b> …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Weerwijs</div><div class=\"zr-url\">https://www.weerwijs.nl/mijn-plaats</div><div class=\"zr-titel\"><span class=\"k-link\">Het weer in jouw buurt – Weerwijs</span></div><div class=\"zr-tekst\">Typ je woonplaats in en zie per uur wat er <b>vandaag</b> aankomt: zon, regen of <b>onweer</b>. Ook voor morgen …</div></div>"], "goed": "D", "tip": "Lees de vraag nog eens: wat wil iemand precies weten? Lees bij elk resultaat de titel én het stukje tekst eronder. Welk resultaat geeft daar écht antwoord op?", "uitleg": ["Weerwijs", "Jip wil weten wat er vandaag in zijn woonplaats komt. Alleen Weerwijs geeft het weer per uur voor jouw woonplaats. Nieuws van Nu gaat over onweer van gisteren."], "kort": "Weerwijs", "t": ["B-1-2A"]}, {"label": "TITEL", "vh": "Welke titel past het best bij tekst 2B?", "oh": ["De uitvinding van de bliksemafleider", "Een tekst in het Latijn", "Klokken luiden tegen onweer", "Het hoogste gebouw van het dorp"], "goed": "C", "tip": "Een goede titel past bij de hele tekst, niet bij één klein stukje. Waar gaat tekst 2B vooral over?", "uitleg": ["Klokken luiden tegen onweer", "De hele tekst gaat over het luiden van de klokken bij onweer en wat dat voor de klokkenluiders betekende. De andere titels gaan over een klein stukje van de tekst."], "kort": "Klokken luiden tegen onweer", "t": ["B-1-2B"]}, {"label": "VERBAND TUSSEN TEKSTEN", "vh": "Welke zin beschrijft het verband tussen tekst 2A en 2B het best?", "oh": ["Vroeger kwamen veel klokkenluiders om, omdat niemand wist hoe bliksem ontstaat en hoe je een toren kunt beschermen.", "Vroeger kwamen veel klokkenluiders om, omdat de zware klokken bij onweer vaak uit de toren naar beneden vielen.", "Vroeger kwamen veel klokkenluiders om, omdat het in die tijd veel vaker en veel harder onweerde dan nu."], "goed": "A", "tip": "Wat leer je in tekst 2A? Gebruik dat om te begrijpen waarom het in tekst 2B misging. Kijk bij beide teksten.", "uitleg": ["niet wisten hoe bliksem ontstaat en hoe je je beschermt", "Tekst 2A legt uit hoe bliksem ontstaat en hoe een bliksemafleider beschermt. Tekst 2B vertelt dat mensen dat vroeger nog niet wisten."], "kort": "niet wisten hoe bliksem ontstaat en hoe je je beschermt", "t": ["B-1-2A", "B-1-2B"]}, {"label": "TEKSTDOEL", "vh": "Wat is het doel van tekst 2A en 2B?", "oh": ["Het doel van beide teksten is waarschuwen.", "Het doel van tekst 2A is informeren en van tekst 2B waarschuwen.", "Het doel van beide teksten is informeren.", "Het doel van tekst 2A is waarschuwen en van tekst 2B informeren."], "goed": "C", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal. Bekijk de twee teksten apart.", "uitleg": ["beide informeren", "Beide teksten geven uitleg en feiten over bliksem. Ook het stukje over veilig zijn bij onweer is vooral informatie."], "kort": "beide informeren", "t": ["B-1-2A", "B-1-2B"]}, {"label": "WAT DOET DE SCHRIJVER?", "vh": "Lees regel 2 tot en met 9.<br>Wat doet de schrijver vooral in deze alinea?", "oh": ["Hij legt uit waarom Milo bij zijn opa op Terschelling gaat logeren.", "Hij omschrijft wat Milo denkt en voelt voordat hij alleen met de boot gaat.", "Hij vertelt hoe Milo de boot van 10.15 uur bijna mist.", "Hij laat zien dat Milo al vaak alleen met de boot is gegaan."], "goed": "B", "tip": "Lees de regels nog eens. Waar gaat het vooral over: wat er gebeurt, of wat er in de hoofdpersoon omgaat?", "uitleg": ["wat Milo denkt en voelt", "De alinea gaat over Milo’s gedachten: stoer willen zijn, toch zenuwachtig zijn, zichzelf streng toespreken."], "kort": "wat Milo denkt en voelt", "t": ["B-1-3"]}, {"label": "AANWIJZINGEN IN DE TEKST", "vh": "De schrijver geeft veel aanwijzingen dat er iets misgaat tijdens de bootreis van Milo.<br>In welke zin staat <b>geen</b> aanwijzing hiervoor?", "oh": ["Achteraf … geweest. (r. 2 en 3)", "Nou, … dus. (r. 9)", "Een grapje … gelijk. (r. 11 en 12)", "Ik zal … gaat. (r. 15)"], "goed": "D", "tip": "Bij drie zinnen voel je al dat het straks misgaat. Zoek de zin die alleen iets vertelt, zonder dat je merkt dat er iets fout gaat.", "uitleg": ["Ik zal … gaat.", "Daar vertelt Milo alleen dat hij het boek gaat samenvatten. De andere zinnen laten al merken dat het misgaat."], "kort": "Ik zal … gaat.", "t": ["B-1-3"]}, {"label": "OORZAAK EN GEVOLG", "vh": "Lees: Mijn hart … keel. (r. 30)<br>Waardoor bonkte Milo’s hart in zijn keel?", "oh": ["Hij dacht dat de mannen echt iets wilden smokkelen, net als in zijn boek.", "Hij was bang dat zijn opa niet bij de boot zou staan om hem op te halen.", "Hij schrok omdat er buiten een dikke mist opkwam, net als in zijn boek."], "goed": "A", "tip": "Lees de zinnen vlak vóór deze regel. Wat ziet of hoort de hoofdpersoon net daarvoor?", "uitleg": ["dacht dat de mannen iets wilden smokkelen", "Hij hoort de mannen fluisteren dat ‘niemand hem mag zien’ en denkt: ‘Werd mijn boek ineens werkelijkheid?’"], "kort": "dacht dat de mannen iets wilden smokkelen", "t": ["B-1-3"]}, {"label": "VERGELIJKEN", "vh": "Welke van de vergelijkingen tussen Jens en Milo zijn juist?<br>Zet een kruisje bij de <b>twee</b> vergelijkingen die kloppen.", "oh": ["Jens en Milo reizen allebei voor het eerst alleen met de boot.", "Jens en Milo ontdekken allebei echte smokkelaars.", "Jens en Milo horen allebei twee mannen praten over iets wat niemand mag zien.", "Jens en Milo raken allebei de weg kwijt in de mist."], "goed": "AC", "tip": "Vergelijk het verhaal in het kader met wat de hoofdpersoon zelf meemaakt. Een vergelijking klopt alleen als hij voor allebei waar is. Kies er twee.", "uitleg": ["1 en 3", "Jens en Milo reizen allebei voor het eerst alleen met de boot en horen allebei twee mannen fluisteren over iets geheims. Milo ontdekt geen smokkelaars (het is een taart) en er is bij hem geen mist."], "kort": "1 en 3", "twee": true, "t": ["B-1-3"]}, {"label": "VERLOOP VAN HET VERHAAL", "vh": "Hoe komt het dat Milo niet op Terschelling aankomt?", "oh": ["De boot moest omvaren door de mist.", "Hij heeft de boot van 10.15 uur gemist.", "Zijn opa heeft hem naar Vlieland gestuurd.", "Hij is op de verkeerde boot gestapt."], "goed": "D", "tip": "Lees het einde van het verhaal nog eens. Wat ontdekt de hoofdpersoon daar? Kijk ook wat er aan het begin over staat.", "uitleg": ["verkeerde boot", "In Harlingen lagen twee boten naast elkaar. Al lezend liep Milo de eerste de beste loopplank op: de boot naar Vlieland."], "kort": "verkeerde boot", "t": ["B-1-3"]}, {"label": "OPBOUW VAN DE TEKST", "vh": "Lees regel 2 tot en met 19.<br>Wat doet de schrijver in deze alinea’s?<br>Hij legt eerst uit …", "oh": ["hoe de paddentrek begint en daarna hoe een poel eruitziet.", "aan welke regels je je moet houden en daarna waarom de padden hulp nodig hebben.", "waar de overzetplekken zijn en daarna hoe laat je moet komen.", "wie de vrijwilligers zijn en daarna wat ze precies doen."], "goed": "B", "tip": "Lees de regels nog eens. Wat vertelt de schrijver eerst, en wat komt daarna?", "uitleg": ["eerst de regels, daarna waarom padden hulp nodig hebben", "Eerst: help je mee, houd je dan aan deze regels. Daarna: achtergrond over de gevaarlijke tocht van de padden."], "kort": "eerst de regels, daarna waarom padden hulp nodig hebben", "t": ["B-1-4"]}, {"label": "VOORBEELD", "vh": "Lees: Een ander … kamsalamander. (r. 21)<br>Waarvan is de kamsalamander een voorbeeld?<br>van dieren die …", "oh": ["alleen in schone poelen leven", "door vrijwilligers in emmers worden overgezet", "in heel Europa voorkomen", "steeds zeldzamer worden in Nederland"], "goed": "D", "tip": "Lees de alinea’s ervóór. Welk probleem hebben de dieren in deze tekst? Dit dier is nog een voorbeeld daarvan.", "uitleg": ["steeds zeldzamer worden", "Net als de padden (‘bijna geen padden meer over’) is de kamsalamander in Nederland zeldzaam geworden."], "kort": "steeds zeldzamer worden", "t": ["B-1-4"]}, {"label": "TITEL", "vh": "Lees de titel.<br>Waarom zal de schrijver deze titel gekozen hebben?", "oh": ["omdat padden volgens de verkeersregels altijd voorrang hebben op auto’s en fietsers", "omdat hij wil laten zien dat padden veel sneller oversteken dan je zou denken", "omdat hij wil dat mensen in het voorjaar rekening houden met overstekende padden"], "goed": "C", "tip": "Wat betekent de titel letterlijk? En wat wil de schrijver dat de lezers doen of laten?", "uitleg": ["rekening houden met overstekende padden", "‘Voorrang’ geef je als je even op een ander wacht. De schrijver vraagt automobilisten en helpers om de padden de ruimte te geven."], "kort": "rekening houden met overstekende padden", "t": ["B-1-4"]}, {"label": "TEKSTDOEL", "vh": "Wat is het belangrijkste doel van deze tekst?<br>de lezer uitleggen …", "oh": ["hoe en waarom je padden kunt helpen bij hun tocht naar de poel", "hoe vrijwilligers padden vangen met een scherm en emmers", "waarom de kamsalamander in heel Europa een beschermd dier is", "wanneer de paddentrek in het voorjaar precies begint"], "goed": "A", "tip": "Lees het begin en het einde van de tekst nog eens. Wat wil de schrijver vooral dat je onthoudt?", "uitleg": ["hoe en waarom je padden kunt helpen", "De tekst begint met de regels voor helpers en eindigt met: ‘Zo geven we de padden samen voorrang.’ De andere antwoorden zijn kleine stukjes."], "kort": "hoe en waarom je padden kunt helpen", "t": ["B-1-4"]}, {"label": "TABEL LEZEN", "vh": "Het is 25 april. Fenna ziet deze kalender bij de poel in het bos. Ze wil weten welke jonge dieren ze vandaag in de poel kan zien.<br>Welke jonge dieren kan ze zeker zien?", "oh": ["padden en kamsalamanders", "bruine kikkers en padden", "bruine kikkers en kamsalamanders", "bruine kikkers, padden en kamsalamanders"], "goed": "B", "tip": "Zoek eerst de kolom van de maand. Is het de eerste of de tweede helft van de maand? Kijk dan welke rijen in dat vakje gekleurd zijn.", "uitleg": ["bruine kikkers en padden", "25 april is de tweede helft van april. Dan zijn de rijen ‘kikkervisjes’ van de bruine kikker en van de pad gekleurd. De larven van de kamsalamander komen pas in mei."], "kort": "bruine kikkers en padden", "figs": [{"img": "lb-d1q22", "w": 958, "h": 493, "frac": 0.73}], "t": ["B-1-4"]}], "2": [{"label": "BEDOELING VAN DE SCHRIJVER", "vh": "Lees regel 12 tot en met 14.<br>Wat wil Kai hiermee zeggen?", "oh": ["Hij en Ravi zijn de beste muzikanten van het orkest.", "Hij weet zeker dat Ravi een beroemde trompettist wordt.", "Hij kan zich niet voorstellen dat hij zonder Ravi muziek maakt."], "goed": "C", "tip": "Lees de regels nog eens. Wat vertelt de hoofdpersoon hier over de ander? Zeg het in je eigen woorden.", "uitleg": ["niet zonder Ravi", "‘Ik kon me geen concert herinneren zonder Ravi naast me.’ Ravi is er altijd bij."], "kort": "niet zonder Ravi", "t": ["B-2-1"]}, {"label": "UITSPRAAK BEGRIJPEN", "vh": "Lees: Als de … gezien. (r. 26 en 27)<br>Wat blijkt uit deze uitspraak van Kai?", "oh": ["dat hij bang is dat hij zelf niet wordt gekozen", "dat hij vindt dat de auditie niet eerlijk was", "dat hij zeker weet dat Ravi beter speelt dan hij"], "goed": "A", "tip": "Lees de zinnen vóór de uitspraak. Wat is er net gebeurd? Waar maakt de hoofdpersoon zich zorgen over?", "uitleg": ["bang dat hij niet wordt gekozen", "Ravi is gekozen. Kai is bang dat er dan voor hem geen plek is: ‘Lag er thuis ook zo’n brief voor mij?’"], "kort": "bang dat hij niet wordt gekozen", "t": ["B-2-1"]}, {"label": "SCHRIJFSTIJL", "vh": "Lees regel 32 en 33.<br>Waarom maakt Kai deze zin niet af?<br>om aan te geven dat …", "oh": ["het een te lang verhaal is om uit te leggen", "Ravi hem in de rede valt met een nieuwe vraag", "Kai twijfelt of hij het antwoord wel wil weten"], "goed": "C", "tip": "Lees wat er vlak vóór en na deze regels gebeurt. Waarom stopt de zin halverwege?", "uitleg": ["Kai twijfelt of hij het wil weten", "Direct daarna staat: ‘Wilde ik eigenlijk wel weten wat er thuis op de mat lag?’ Ravi zegt niets, dus hij onderbreekt Kai niet."], "kort": "Kai twijfelt of hij het wil weten", "t": ["B-2-1"]}, {"label": "ONDERWERP", "vh": "Waar gaat deze tekst vooral over?", "oh": ["over hoe Kai op zeilkamp elke avond oefent voor zijn auditie", "over hoe Ravi op de bezoekdag een verrassing voor Kai bedenkt", "over hoe Kai en Ravi elkaar in het fanfareorkest leren kennen", "over hoe twee vrienden ontdekken dat ze allebei naar het Jeugdorkest mogen"], "goed": "D", "tip": "Waar draait het hele verhaal om, van begin tot eind? Kies niet iets wat maar in een klein stukje staat.", "uitleg": ["erachter komen dat ze naar het Jeugdorkest mogen", "Het hele verhaal draait om de brieven van het Jeugdorkest. Het zeilkamp en de trompet zijn de achtergrond."], "kort": "erachter komen dat ze naar het Jeugdorkest mogen", "t": ["B-2-1"]}, {"label": "TEKSTSOORT", "vh": "Waar zal deze tekst in staan?", "oh": ["in een muziektijdschrift", "in een leesboek", "op de website van een krant", "op de website van een muziekschool"], "goed": "B", "tip": "Wat voor tekst is dit: een verhaal met een ik-verteller en gevoelens, of een tekst met feiten en nieuws?", "uitleg": ["in een leesboek", "Het is een verhaal met een ik-verteller, gevoelens en spanning: een fragment uit een leesboek."], "kort": "in een leesboek", "t": ["B-2-1"]}, {"label": "VOLGORDE VAN STAPPEN", "vh": "Welke stappen kun je niet goed uitvoeren als je stap 1 overslaat?", "oh": ["stap 4 en 6", "stap 4 en 7", "stap 6 en 8"], "goed": "A", "tip": "Wat maak of doe je in stap 1? Zoek in de andere stappen waar je dat weer nodig hebt.", "uitleg": ["stap 4 en 6", "In stap 4 gebruik je de suiker uit het kleine schaaltje en in stap 6 de suiker uit het grote schaaltje. Die schaaltjes maak je in stap 1."], "kort": "stap 4 en 6", "t": ["B-2-2"]}, {"label": "DOEL VAN EEN STAP", "vh": "Waarvoor is het citroensap (stap 3) bedoeld?", "oh": ["om de appels zoeter te maken", "om de crumble knapperig te maken", "om ervoor te zorgen dat de appels niet bruin worden"], "goed": "C", "tip": "Lees de stap nog eens. Wat zou er misgaan als je dit niet doet?", "uitleg": ["appels worden niet bruin", "Je schept het sap er ‘meteen’ door, direct na het snijden. Gesneden appel wordt snel bruin; citroensap voorkomt dat. Zoeter wordt de appel er niet van: citroen is zuur."], "kort": "appels worden niet bruin", "t": ["B-2-2"]}, {"label": "TEKSTDOEL", "vh": "Waarom heeft de schrijver deze tekst geschreven?<br>om de lezer …", "oh": ["informatie te geven", "instructie te geven", "te overtuigen", "te vermaken"], "goed": "B", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal.", "uitleg": ["instructie te geven", "Een recept vertelt stap voor stap wat je moet doen."], "kort": "instructie te geven", "t": ["B-2-2"]}, {"label": "ZOEKEND LEZEN", "vh": "Joep wil weten waarom je voor crumble koude boter moet gebruiken. Hij zoekt het antwoord op internet.<br>Op welk zoekresultaat kan hij het best klikken?", "oh": ["<div class=\"zr\"><div class=\"zr-site\">Bakwijzer</div><div class=\"zr-url\">https://www.bakwijzer.nl/tips/appelcrumble</div><div class=\"zr-titel\"><span class=\"k-link\">Zo maak je de lekkerste appelcrumble – Bakwijzer</span></div><div class=\"zr-tekst\">Met deze tips wordt je <b>crumble</b> goudbruin en knapperig. Gebruik koude <b>boter</b>: die smelt pas in de oven, zodat er losse kruimels ontstaan …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Keukenweetjes</div><div class=\"zr-url\">https://www.keukenweetjes.nl/boter-of-margarine</div><div class=\"zr-titel\"><span class=\"k-link\">Boter of margarine: wat is het verschil? – Keukenweetjes</span></div><div class=\"zr-tekst\"><b>Boter</b> maak je van room, margarine van plantaardige olie. Welke kies jij voor je <b>crumble</b>? …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Koelkastgids</div><div class=\"zr-url\">https://www.koelkastgids.nl/zuivel/boter</div><div class=\"zr-titel\"><span class=\"k-link\">Boter goed bewaren – Koelkastgids</span></div><div class=\"zr-tekst\">Koude <b>boter</b> blijft weken goed. Bewaar het pakje in de deur van de koelkast …</div></div>"], "goed": "A", "tip": "Lees de vraag nog eens: wat wil iemand precies weten? Lees bij elk resultaat de titel én het stukje tekst eronder. Welk resultaat geeft daar écht antwoord op?", "uitleg": ["Bakwijzer", "Alle drie gaan over boter. Alleen Bakwijzer legt uit waaróm je koude boter gebruikt: die smelt pas in de oven, zodat je losse kruimels krijgt. Koelkastgids noemt ook ‘koude boter’, maar gaat over bewaren."], "kort": "Bakwijzer", "t": ["B-2-2"]}, {"label": "WOORDBETEKENIS", "vh": "Lees regel 19 tot en met 22.<br>Wat is een rudiment?", "oh": ["een reactie van je lichaam die je krijgt als je het koud hebt", "een klein spiertje dat een haartje in je huid rechtop zet", "iets in je lichaam dat vroeger nuttig was, maar nu bijna niets meer doet", "een botje onderaan je rug dat je helpt om rechtop te zitten"], "goed": "C", "tip": "Lees de zinnen rond het woord. Vaak legt de tekst zelf uit wat het woord betekent.", "uitleg": ["vroeger nuttig, nu bijna niets", "Kippenvel is een ‘overblijfsel’ uit de tijd dat we veel haar hadden; het staartbeentje is wat over is van een staart. Allebei hadden ze vroeger een taak en nu bijna niet meer."], "kort": "vroeger nuttig, nu bijna niets", "t": ["B-2-3"]}, {"label": "KOPJE BIJ ALINEA", "vh": "Bij welke alinea past het kopje ‘Een warme jas van lucht’ het best?", "oh": ["alinea 1", "alinea 2", "alinea 3", "alinea 4"], "goed": "B", "tip": "Een kopje zegt in een paar woorden waar een alinea over gaat. Lees van elke alinea de eerste zin. Welke alinea gaat hierover?", "uitleg": ["alinea 2", "Alinea 2 gaat over dieren die hun haren of veren opzetten, zodat een laagje warme lucht de kou tegenhoudt."], "kort": "alinea 2", "t": ["B-2-3"]}, {"label": "TEKSTDOEL", "vh": "Waarom heeft de schrijver deze tekst vooral geschreven?<br>om de lezer …", "oh": ["informatie te geven over het verschijnsel kippenvel", "te adviseren wat je tegen kippenvel kunt doen", "te waarschuwen voor de gevaren van kou", "uitleg te geven over onderzoek naar kippenvel"], "goed": "A", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal. Waar gaat het grootste deel van de tekst over?", "uitleg": ["informatie over kippenvel", "De tekst legt uit wat kippenvel is, waarom dieren het hebben en waarom mensen het nog krijgen."], "kort": "informatie over kippenvel", "t": ["B-2-3"]}, {"label": "ZOEKEND LEZEN", "vh": "Lina krijgt altijd kippenvel bij één bepaald liedje. Ze wil weten hoe dat komt.<br>Op welk zoekresultaat kan ze het best klikken?", "oh": ["<div class=\"zr\"><div class=\"zr-site\">Dierenweetjes</div><div class=\"zr-url\">https://www.dierenweetjes.nl/katten/staart</div><div class=\"zr-titel\"><span class=\"k-link\">Waarom zet een kat haar staart op? – Dierenweetjes</span></div><div class=\"zr-tekst\">Een bange kat maakt zich groot. Haar haren gaan rechtop staan en haar staart wordt dik …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Lichaamswijzer</div><div class=\"zr-url\">https://www.lichaamswijzer.nl/huid/kippenvel</div><div class=\"zr-titel\"><span class=\"k-link\">Kippenvel als je het koud hebt – Lichaamswijzer</span></div><div class=\"zr-tekst\">Heb je het koud? Dan trekken kleine spiertjes in je huid samen en krijg je <b>kippenvel</b> …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Muziekplein</div><div class=\"zr-url\">https://www.muziekplein.nl/zingen/nieuw-liedje</div><div class=\"zr-titel\"><span class=\"k-link\">Sneller een nieuw liedje leren – Muziekplein</span></div><div class=\"zr-tekst\">Krijg je een nieuw <b>liedje</b> niet onder de knie? Met deze tips zing je het zo mee …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Hersenweetjes</div><div class=\"zr-url\">https://www.hersenweetjes.nl/muziek</div><div class=\"zr-titel\"><span class=\"k-link\">Waarom raakt muziek je zo? – Hersenweetjes</span></div><div class=\"zr-tekst\">Bij een mooi <b>liedje</b> maken je hersenen een stofje aan waar je blij van wordt. Soms gaan je haartjes er zelfs van rechtop staan …</div></div>"], "goed": "D", "tip": "Lees de vraag nog eens: wat wil iemand precies weten? Lees bij elk resultaat de titel én het stukje tekst eronder. Welk resultaat geeft daar écht antwoord op?", "uitleg": ["Hersenweetjes", "Lina krijgt kippenvel van een liedje. Lichaamswijzer gaat over kippenvel door kou, Muziekplein over liedjes leren. Alleen Hersenweetjes legt uit waarom muziek je kippenvel geeft (‘je haartjes gaan rechtop staan’)."], "kort": "Hersenweetjes", "t": ["B-2-3"]}, {"label": "GEVOELENS VAN PERSONAGES", "vh": "Lees: “S-sorry”, stamelde … knalrood. (r. 9)<br>Waarom stamelt Jayden?", "oh": ["omdat hij boos is dat Mila precies in de weg stond", "omdat hij nog buiten adem is van het voetballen", "omdat hij schrikt en zich schaamt voor wat er gebeurd is", "omdat hij stiekem verliefd is op Mila"], "goed": "C", "tip": "Lees de zin nog eens. Wat gebeurt er met zijn gezicht? Wat zegt dat over hoe hij zich voelt?", "uitleg": ["schrikt en schaamt zich", "Hij heeft met zijn bal de doos uit Mila’s handen geschoten. Zijn oren worden knalrood: hij schaamt zich."], "kort": "schrikt en schaamt zich", "t": ["B-2-4"]}, {"label": "VERBANDEN IN HET VERHAAL", "vh": "Lees regel 10.<br>In welk deel van de tekst staat waarom Jayden dit vindt?", "oh": ["“Ik ben … gebakken.” (r. 14)", "Mila zat … voelde. (r. 18-20)", "“Nu heb … raar.” (r. 24 en 25)", "Even was … harder. (r. 38 en 39)"], "goed": "B", "tip": "Wat vindt de hoofdpersoon in deze regel? Zoek verderop in het verhaal de reden.", "uitleg": ["Mila zat … voelde.", "Mila is nieuw en staat vaak alleen. Jayden weet hoe dat voelt: vorig jaar was hij zelf nieuw. Dat Mila jarig is, weet hij op dat moment nog niet."], "kort": "Mila zat … voelde.", "t": ["B-2-4"]}, {"label": "HANDELINGEN VAN PERSONAGES", "vh": "Lees: Ik weet wat ik doe, dacht hij. (r. 32)<br>Wat wil Jayden doen?", "oh": ["de jongens bij het raam vertellen dat ze moeten ophouden", "meester Ruud vragen of Mila morgen mag trakteren", "de cupcakes vanavond samen met Mila opnieuw bakken", "ervoor zorgen dat Mila toch een fijne verjaardag heeft in de klas"], "goed": "D", "tip": "Lees wat de hoofdpersoon vlak na deze zin doet en zegt.", "uitleg": ["Mila toch een fijne verjaardag geven", "Hij vertelt dat het zijn schuld was, vraagt de klas extra hard te zingen en neemt morgen iets lekkers mee ‘namens Mila en mij’."], "kort": "Mila toch een fijne verjaardag geven", "t": ["B-2-4"]}, {"label": "PERSONAGES", "vh": "Welke omschrijving past het best bij Mila?<br>Ze is vooral …", "oh": ["bang dat ze er in de klas niet bij hoort.", "boos op Jayden omdat hij haar cupcakes kapotschoot.", "blij dat ze vandaag jarig is."], "goed": "A", "tip": "Wat zegt en doet dit personage? Let vooral op wat het personage zelf zegt.", "uitleg": ["bang dat ze er niet bij hoort", "‘Ze vinden me toch al zo raar.’ Ze is nieuw, staat vaak alleen en kijkt naar de grond als de jongens grinniken."], "kort": "bang dat ze er niet bij hoort", "t": ["B-2-4"]}, {"label": "THEMA", "vh": "Wat is het belangrijkste thema van deze tekst?", "oh": ["Mila’s cupcakes gaan kapot.", "Jayden en Thijs voetballen op het plein.", "Jayden wil dat Mila zich welkom voelt."], "goed": "C", "tip": "Een thema is waar het verhaal eigenlijk over gaat. Dat is meer dan één gebeurtenis. Waar draait alles om?", "uitleg": ["Jayden wil dat Mila zich welkom voelt", "Een thema is waar het verhaal eigenlijk over gaat. De kapotte cupcakes en het voetballen zijn gebeurtenissen; alles draait om een nieuw meisje dat zich welkom moet voelen."], "kort": "Jayden wil dat Mila zich welkom voelt", "t": ["B-2-4"]}, {"label": "VERWIJZINGEN", "vh": "Lees: Daarom noemen … bos. (r. 14)<br>Waarnaar verwijst ‘dit netwerk’?", "oh": ["naar de draadjes van de schimmel die bomen met elkaar verbinden", "naar de paden en wandelroutes die door het hele bos lopen", "naar de wortels die onder één grote, oude boom liggen"], "goed": "A", "tip": "Lees de zin of zinnen vlak vóór deze regel. Daar staat waar het woord naar verwijst.", "uitleg": ["de draadjes van de schimmel", "‘Via de draadjes zijn bomen ook met elkaar verbonden.’ Dat netwerk van schimmeldraadjes heet het internet van het bos."], "kort": "de draadjes van de schimmel", "t": ["B-2-5"]}, {"label": "WAT DOET DE SCHRIJVER?", "vh": "Lees: Dat komt … van. (r. 16-18)<br>Wat doet de schrijver hier?<br>Hij noemt …", "oh": ["argumenten.", "doelen.", "oorzaken.", "voorbeelden."], "goed": "C", "tip": "Kijk naar het eerste woord van de zin en naar wat de zinnen erna vertellen. Zijn het voorbeelden, oorzaken, argumenten of doelen?", "uitleg": ["oorzaken", "‘Dat komt doordat …’ en ‘Bovendien …’: de schrijver noemt waarom paddenstoelen vooral in de herfst groeien."], "kort": "oorzaken", "t": ["B-2-5"]}, {"label": "BEDOELING VAN DE SCHRIJVER", "vh": "Lees: Misschien … paddenstoelen. (r. 30 en 31)<br>Wat bedoelt de schrijver hiermee?<br>Het is mogelijk dat …", "oh": ["je later in het bos tussen de paddenstoelen gaat wonen.", "er later huizen worden gebouwd met materiaal van schimmels.", "huizen later vol schimmel zullen zitten.", "paddenstoelen later in huizen worden gekweekt."], "goed": "B", "tip": "Lees de zinnen vóór deze uitspraak. Wat bedoelt de schrijver in gewone woorden?", "uitleg": ["huizen van schimmelmateriaal", "De alinea gaat over stevige blokken van zwamvlok. Misschien bouwen we daar later ook huizen van."], "kort": "huizen van schimmelmateriaal", "t": ["B-2-5"]}, {"label": "TEKSTDOEL", "vh": "Welk doel heeft deze tekst?<br>de lezer …", "oh": ["informatie geven", "instructie geven", "vermaken", "waarschuwen"], "goed": "A", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal.", "uitleg": ["informatie geven", "De tekst geeft uitleg en feiten over paddenstoelen en schimmels."], "kort": "informatie geven", "t": ["B-2-5"]}, {"label": "ZOEKEND LEZEN", "vh": "Deze tekst komt uit een boek. Je ziet hier de inhoudsopgave.<br>Ruben ziet in het bos een omgevallen boom die helemaal zacht en kruimelig is geworden. Hij wil weten hoe dat komt.<br>In welk hoofdstuk kan hij daar informatie over vinden?", "oh": ["in hoofdstuk 1", "in hoofdstuk 2", "in hoofdstuk 3", "in hoofdstuk 4"], "goed": "D", "tip": "Bedenk eerst waar de vraag over gaat: hoe iets eruitziet, wat het eet, hoe het leeft, of wat mensen ermee te maken hebben? Zoek dan het hoofdstuk dat daarover gaat.", "uitleg": ["hoofdstuk 4", "Schimmels breken dood hout af tot nieuwe aarde. Dat staat in het hoofdstuk ‘Opruimers in het bos’."], "kort": "hoofdstuk 4", "figs": [{"img": "lb-d2q23", "w": 880, "h": 707, "frac": 0.67}], "t": ["B-2-5"]}]}, "C": {"1": [{"label": "VERBAND TUSSEN TEKSTDELEN", "vh": "In Stap 1 staat een tip.<br>In welke stap wordt duidelijk dat dit een handige tip is?", "oh": ["Stap 3", "Stap 4", "Stap 5", "Stap 6"], "goed": "B", "tip": "Lees de tip in stap 1 nog eens. Zoek daarna in de andere stappen de plek waar je iets doet met wat de tip noemt.", "uitleg": ["Stap 4", "In stap 4 staat: ‘Staat de liniaal scheef omdat de fles niet recht is? Dan kloppen je metingen straks niet.’ Daarom kies je in stap 1 een fles met rechte zijkanten."], "kort": "Stap 4", "t": ["C-1-1"]}, {"label": "HOOFD- EN BIJZAKEN", "vh": "Welke stap is <b>niet</b> noodzakelijk volgens de schrijver?", "oh": ["Stap 2", "Stap 4", "Stap 5"], "goed": "C", "tip": "Zoek in de stappen naar woorden als ‘als je wilt’, ‘het mag’ of ‘het hoeft niet’.", "uitleg": ["Stap 5", "Bij stap 5 (de stickers) staat: ‘Dit mag, maar het hoeft niet.’"], "kort": "Stap 5", "t": ["C-1-1"]}, {"label": "OORDEEL OVER DE TEKST", "vh": "Drie kinderen praten over de tekst.<br>Wie van hen heeft gelijk?", "oh": ["Mees: “De schrijver legt precies uit wat je moet doen en waar je op moet letten.”", "Finn: “De schrijver vertelt alleen wat je nodig hebt, maar niet hoe je het maakt.”", "Yara: “De schrijver zet de stappen in een vreemde volgorde, dus het is lastig.”"], "goed": "A", "tip": "Lees de stappen nog eens. Staat er precies wat je moet doen, met details zoals hoeveel en hoe lang? Of staat het er alleen in grote lijnen?", "uitleg": ["Mees", "De stappen zijn precies (tien centimeter, elke centimeter een streepje) en de schrijver zegt waar je op moet letten: niet over de streepjes plakken, niet onder een boom."], "kort": "Mees", "t": ["C-1-1"]}, {"label": "TEKSTDOEL", "vh": "Wat is het doel van deze tekst?<br>de lezer …", "oh": ["informatie geven", "overtuigen", "vermaken", "instructie geven"], "goed": "D", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal.", "uitleg": ["instructie geven", "De tekst legt stap voor stap uit hoe je een regenmeter maakt: een instructie."], "kort": "instructie geven", "t": ["C-1-1"]}, {"label": "ZOEKEND LEZEN", "vh": "Deze tekst over een regenmeter staat op een website.<br>Op welke link moet je klikken om de tekst te vinden?", "oh": ["Weetjes over regen", "Zelf het weer meten", "Knutselen met flessen", "Proefjes met water"], "goed": "B", "tip": "Waar gaat de tekst over: iets onderzoeken, een proefje, iets maken of iets kleuren? Lees bij elke link ook het stukje tekst eronder.", "uitleg": ["Zelf het weer meten", "Met een regenmeter meet je hoeveel regen er valt. Je maakt hem wel van een fles, maar bij ‘Knutselen met flessen’ gaat het om een bloempotje."], "kort": "Zelf het weer meten", "figs": [{"img": "lc-d1q5", "w": 1099, "h": 678, "frac": 0.84}], "t": ["C-1-1"]}, {"label": "VERBAND TUSSEN ALINEA’S", "vh": "Wat is het verband tussen alinea 1 en 2?<br>Alinea 1 noemt een …", "oh": ["middel, alinea 2 een doel.", "oorzaak, alinea 2 een gevolg.", "probleem, alinea 2 een oplossing."], "goed": "A", "tip": "Lees alinea 1 en 2 nog eens. Waar gaat alinea 1 over? Hoe sluit alinea 2 daarop aan?", "uitleg": ["middel, alinea 2 een doel", "Alinea 1: de ijsmeesters meten het ijs (middel). Alinea 2: ‘Zo willen ze ervoor zorgen dat er niemand door het ijs zakt’ (doel)."], "kort": "middel, alinea 2 een doel", "t": ["C-1-2A"]}, {"label": "SAMENVATTEN", "vh": "Lees alinea 3 en 4.<br>Welke zin vat deze alinea’s het best samen?", "oh": ["Als het … af. (r. 11)", "Koud water … beneden. (r. 11 en 12)", "Vissen en … doorkomen. (r. 17 en 18)", "Zo ontstaat … blijft. (r. 18 en 19)"], "goed": "D", "tip": "Lees alinea 3 en 4. Kies de zin die over allebei de alinea’s gaat, niet over één klein stukje.", "uitleg": ["Zo ontstaat … blijft.", "Alinea 3 en 4 gaan over hoe ijs ontstaat en waarom het blijft drijven. De laatste zin vat dat samen."], "kort": "Zo ontstaat … blijft.", "t": ["C-1-2A"]}, {"label": "HOOFDGEDACHTE", "vh": "Lees alinea 5 en 6.<br>Waar gaan deze alinea’s vooral over?", "oh": ["hoe je iemand helpt die door het ijs is gezakt", "welke dieren de winter onder het ijs doorbrengen", "waarom het ijs op sommige plekken dunner is", "waarom ijs lichter is dan het water eronder"], "goed": "C", "tip": "Lees de eerste zin van alinea 5 en van alinea 6. Die zinnen vertellen vaak waar de alinea over gaat.", "uitleg": ["waarom het ijs op sommige plekken dunner is", "Alinea 5 en 6 noemen plekken met dun ijs: onder een brug, bij riet, bij stromend water en bij een wak."], "kort": "waarom het ijs op sommige plekken dunner is", "t": ["C-1-2A"]}, {"label": "ZOEKEND LEZEN", "vh": "Femke wil weten of ze morgen kan schaatsen op de ijsbaan van haar dorp, aan de Kerkweg.<br>Op welk zoekresultaat kan ze het best klikken?", "oh": ["<div class=\"zr\"><div class=\"zr-site\">IJsclub De Vlijt</div><div class=\"zr-url\">https://www.ijsclubdevlijt.nl/nieuws</div><div class=\"zr-titel\"><span class=\"k-link\">Laatste nieuws – IJsclub De Vlijt</span></div><div class=\"zr-tekst\">Goed nieuws: de baan aan de <b>Kerkweg</b> gaat <b>morgen</b> om 10.00 uur weer open. Tot 16.00 uur kun je …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Dorpskrant</div><div class=\"zr-url\">https://www.dorpskrant.nl/sport/ijs</div><div class=\"zr-titel\"><span class=\"k-link\">Honderden kinderen op het ijs – Dorpskrant</span></div><div class=\"zr-tekst\">Gisteren schaatsten honderden kinderen op de baan aan de <b>Kerkweg</b>. De ijsclub deelde gratis chocolademelk uit …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Weetjesbank</div><div class=\"zr-url\">https://www.weetjesbank.nl/natuur/natuurijs</div><div class=\"zr-titel\"><span class=\"k-link\">Hoe ontstaat natuurijs? – Weetjesbank</span></div><div class=\"zr-tekst\">Na een paar koude nachten ontstaat er ijs op sloten en vaarten. Lees hoe dat werkt …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Sportwijzer</div><div class=\"zr-url\">https://www.sportwijzer.nl/schaatsen-kopen</div><div class=\"zr-titel\"><span class=\"k-link\">Nieuwe schaatsen kopen? Let hierop – Sportwijzer</span></div><div class=\"zr-tekst\">Noren of kunstschaatsen? Kies <b>schaatsen</b> die goed om je enkels sluiten …</div></div>"], "goed": "A", "tip": "Lees de vraag nog eens: wat wil iemand precies weten? Lees bij elk resultaat de titel én het stukje tekst eronder. Welk resultaat geeft daar écht antwoord op?", "uitleg": ["IJsclub De Vlijt", "Femke wil weten wat er morgen gebeurt. De Dorpskrant noemt ook de Kerkweg, maar gaat over gisteren. Alleen de ijsclub zegt dat de baan morgen opengaat."], "kort": "IJsclub De Vlijt", "t": ["C-1-2A"]}, {"label": "TITEL", "vh": "Welke titel past het best bij tekst 2B?", "oh": ["Een winterse dag in Friesland", "De zwaarste Elfstedentocht ooit", "Bevroren tenen en vingers", "Een bord pap onderweg"], "goed": "B", "tip": "Een goede titel past bij de hele tekst, niet bij één klein stukje. Waar gaat tekst 2B vooral over?", "uitleg": ["De zwaarste Elfstedentocht ooit", "De hele tekst gaat over de barre tocht van 1963. ‘Bevroren tenen’ en ‘een bord pap’ zijn kleine stukjes; ‘een winterse dag’ is te algemeen."], "kort": "De zwaarste Elfstedentocht ooit", "t": ["C-1-2B"]}, {"label": "VERBAND TUSSEN TEKSTEN", "vh": "Welke zin beschrijft het verband tussen tekst 2A en 2B het best?", "oh": ["In 1963 kon de tocht doorgaan, omdat de ijsmeesters toen nog niet hoefden te meten hoe dik het ijs was.", "In 1963 kon de tocht doorgaan, omdat er die hele winter geen sneeuw en geen harde wind was geweest.", "In 1963 kon de tocht doorgaan, omdat het zo lang en hard had gevroren dat het ijs overal dik genoeg was."], "goed": "C", "tip": "Wat leer je in tekst 2A? Gebruik dat om te begrijpen waarom het in tekst 2B misging. Kijk bij beide teksten.", "uitleg": ["ijs overal dik genoeg", "Tekst 2A: voor een Elfstedentocht moet het ijs op de hele route vijftien centimeter dik zijn. Tekst 2B: in 1963 vroor het wekenlang, tot het ijs overal dik genoeg was."], "kort": "ijs overal dik genoeg", "t": ["C-1-2A", "C-1-2B"]}, {"label": "TEKSTDOEL", "vh": "Wat is het doel van tekst 2A en 2B?", "oh": ["Het doel van beide teksten is waarschuwen.", "Het doel van tekst 2A is informeren en van tekst 2B waarschuwen.", "Het doel van tekst 2A is waarschuwen en van tekst 2B informeren.", "Het doel van beide teksten is informeren."], "goed": "D", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal. Bekijk de twee teksten apart.", "uitleg": ["beide informeren", "Tekst 2A legt uit hoe ijs ontstaat en waar het dun is; tekst 2B vertelt over de tocht van 1963. Geen van beide zegt de lezer wat hij moet doen."], "kort": "beide informeren", "t": ["C-1-2A", "C-1-2B"]}, {"label": "WAT DOET DE SCHRIJVER?", "vh": "Lees regel 2 tot en met 9.<br>Wat doet de schrijver vooral in deze alinea?", "oh": ["Hij legt uit waarom Nina bij haar oma in de stad gaat logeren.", "Hij vertelt hoe Nina bijna de verkeerde bus neemt.", "Hij laat zien dat Nina al vaak alleen met de bus is gegaan.", "Hij omschrijft wat Nina denkt en voelt voor haar eerste busreis."], "goed": "D", "tip": "Lees de regels nog eens. Waar gaat het vooral over: wat er gebeurt, of wat er in de hoofdpersoon omgaat?", "uitleg": ["wat Nina denkt en voelt", "De alinea gaat over Nina’s gedachten: ze doet stoer, vindt het stiekem spannend en spreekt zichzelf moed in."], "kort": "wat Nina denkt en voelt", "t": ["C-1-3"]}, {"label": "AANWIJZINGEN IN DE TEKST", "vh": "De schrijver geeft veel aanwijzingen dat er iets misgaat tijdens de busreis van Nina.<br>In welke zin staat <b>geen</b> aanwijzing hiervoor?", "oh": ["Instappen, … zoeken. (r. 8)", "Die kerk … Dacht ik. (r. 8 en 9)", "Na drie … buiten. (r. 12 en 13)", "Maar ze … ook. (r. 31)"], "goed": "A", "tip": "Bij drie zinnen voel je al dat het straks misgaat. Zoek de zin die alleen iets vertelt, zonder dat je merkt dat er iets fout gaat.", "uitleg": ["Instappen, … zoeken.", "Daar zegt Nina alleen wat ze gaat doen. De andere zinnen laten al merken dat ze de kerk gaat missen."], "kort": "Instappen, … zoeken.", "t": ["C-1-3"]}, {"label": "OORZAAK EN GEVOLG", "vh": "Lees: Mijn handen werden klam. (r. 28)<br>Waardoor werden Nina’s handen klam?", "oh": ["Ze was bang dat ze de verkeerde bus had genomen naar oma.", "Ze dacht dat de vrouwen iets gevaarlijks van plan waren.", "Ze schrok omdat de bus ineens heel hard moest remmen."], "goed": "B", "tip": "Lees de zinnen vlak vóór deze regel. Wat ziet of hoort de hoofdpersoon net daarvoor?", "uitleg": ["dacht dat de vrouwen iets gevaarlijks van plan waren", "Ze hoort ‘opgesloten’ en ‘met de kooi’ en denkt dat het net als in haar spionnenboek gaat."], "kort": "dacht dat de vrouwen iets gevaarlijks van plan waren", "t": ["C-1-3"]}, {"label": "VERGELIJKEN", "vh": "Welke van de vergelijkingen tussen Roos en Nina zijn juist?<br>Zet een kruisje bij de <b>twee</b> vergelijkingen die kloppen.", "oh": ["Roos en Nina gaan allebei voor het eerst alleen met de bus.", "Roos en Nina horen allebei mensen zachtjes praten over een plan.", "Roos en Nina volgen allebei de mensen een donker gebouw in.", "Roos en Nina blijven allebei in de bus zitten tot de eindhalte."], "goed": "BD", "tip": "Vergelijk het verhaal in het kader met wat de hoofdpersoon zelf meemaakt. Een vergelijking klopt alleen als hij voor allebei waar is. Kies er twee.", "uitleg": ["2 en 4", "Roos en Nina horen allebei mensen zachtjes praten over een plan en blijven allebei tot de eindhalte zitten. Roos neemt elke dag de bus, en alleen Roos volgt de mannen een gebouw in."], "kort": "2 en 4", "twee": true, "t": ["C-1-3"]}, {"label": "VERLOOP VAN HET VERHAAL", "vh": "Hoe komt het dat Nina niet bij haar oma uitstapt?", "oh": ["De bus reed die dag een andere route dan normaal.", "De chauffeur vergat te stoppen bij de halte van oma.", "Ze keek niet naar buiten en zag de kerk daardoor niet.", "Ze had de verkeerde bus genomen en kwam niet langs de kerk."], "goed": "C", "tip": "Lees het einde van het verhaal nog eens. Wat ontdekt de hoofdpersoon daar? Kijk ook wat er aan het begin over staat.", "uitleg": ["zag de kerk niet", "Ze moest op de knop drukken bij de kerk, maar ‘na drie bladzijden keek ik al niet meer naar buiten’."], "kort": "zag de kerk niet", "t": ["C-1-3"]}, {"label": "OPBOUW VAN DE TEKST", "vh": "Lees regel 2 tot en met 16.<br>Wat doet de schrijver in deze alinea’s?<br>Hij legt eerst uit …", "oh": ["hoe groot het natuurgebied is en daarna welke vogels er wonen.", "wie de boswachters zijn en daarna wat ze de hele dag doen.", "welke regels er in het voorjaar gelden en daarna waarom dat nodig is.", "waar je met je hond mag lopen en daarna hoe lang dat mag."], "goed": "C", "tip": "Lees de regels nog eens. Wat vertelt de schrijver eerst, en wat komt daarna?", "uitleg": ["eerst de regels, daarna waarom ze nodig zijn", "Eerst de regels van 15 maart tot 15 juli. Daarna de achtergrond: vogels met nesten op de grond worden door honden verstoord."], "kort": "eerst de regels, daarna waarom ze nodig zijn", "t": ["C-1-4"]}, {"label": "VOORBEELD", "vh": "Lees: Een ander … ree. (r. 18)<br>Waarvan is de ree een voorbeeld?<br>van dieren …", "oh": ["waarvan de jongen stil op de grond of in het gras liggen", "die alleen in natuurgebied De Hooge Velden voorkomen", "die in het voorjaar uit warme landen weer terugkomen", "die door de boswachters regelmatig worden geteld"], "goed": "A", "tip": "Lees de alinea’s ervóór. Welk probleem hebben de dieren in deze tekst? Dit dier is nog een voorbeeld daarvan.", "uitleg": ["jongen op de grond / in het gras", "Net als de eieren van de kievit en de veldleeuwerik liggen de kalfjes van de ree op de grond, waar een hond ze kan vinden."], "kort": "jongen op de grond / in het gras", "t": ["C-1-4"]}, {"label": "TITEL", "vh": "Lees de titel.<br>Waarom zal de schrijver deze titel gekozen hebben?", "oh": ["omdat honden in het voorjaar maar korte wandelingen mogen maken", "omdat je je hond in het voorjaar aan de lijn houdt voor de jonge dieren", "omdat er in het voorjaar alleen korte paden open zijn in het gebied"], "goed": "B", "tip": "Wat betekent de titel letterlijk? En wat wil de schrijver dat de lezers doen of laten?", "uitleg": ["hond aan de lijn voor de jonge dieren", "‘Iemand kort houden’ betekent hem dicht bij je houden. Met ‘kort lijntje’ bedoelt de schrijver: hond aan de lijn, zodat de jonge dieren rust hebben."], "kort": "hond aan de lijn voor de jonge dieren", "t": ["C-1-4"]}, {"label": "TEKSTDOEL", "vh": "Wat is het belangrijkste doel van deze tekst?<br>de lezer uitleggen …", "oh": ["welke regels er in het voorjaar gelden en waarom", "hoe je het nest van een kievit herkent in het gras", "wanneer een reegeit haar kalfjes krijgt en voedt", "hoe boswachters de wandelaars en honden controleren"], "goed": "A", "tip": "Lees het begin en het einde van de tekst nog eens. Wat wil de schrijver vooral dat je onthoudt?", "uitleg": ["welke regels er gelden en waarom", "De tekst begint met de regels en legt daarna uit waarom ze nodig zijn. De andere antwoorden zijn kleine stukjes."], "kort": "welke regels er gelden en waarom", "t": ["C-1-4"]}, {"label": "TABEL LEZEN", "vh": "Het is 20 juni. Mats ziet deze kalender bij de ingang van het natuurgebied.<br>Hij wil weten welke jonge dieren er nu in het veld zijn.<br>Welke jonge dieren zijn er zeker?", "oh": ["kieviten en reeën", "kieviten en veldleeuweriken", "kieviten, veldleeuweriken en reeën", "veldleeuweriken en reeën"], "goed": "D", "tip": "Zoek eerst de kolom van de maand. Is het de eerste of de tweede helft van de maand? Kijk dan welke rijen in dat vakje gekleurd zijn.", "uitleg": ["veldleeuweriken en reeën", "20 juni is de tweede helft van juni. Dan zijn ‘jongen’ van de veldleeuwerik en ‘kalfjes in het gras’ van de ree gekleurd. De kuikens van de kievit zijn half juni al groot."], "kort": "veldleeuweriken en reeën", "figs": [{"img": "lc-d1q22", "w": 958, "h": 444, "frac": 0.73}], "t": ["C-1-4"]}], "2": [{"label": "BEDOELING VAN DE SCHRIJVER", "vh": "Lees regel 8 en 9.<br>Wat wil Yara hiermee zeggen?", "oh": ["Bo en zij lijken zo op elkaar dat mensen ze vaak verwarren.", "Bo en zij horen zo bij elkaar dat ze bijna alles samen doen.", "Bo en zij zijn de beste toneelspelers van de hele klas."], "goed": "B", "tip": "Lees de regels nog eens. Wat vertelt de hoofdpersoon hier over de ander? Zeg het in je eigen woorden.", "uitleg": ["ze horen bij elkaar", "Ze zitten overal samen: in de klas, op zwemles, op toneelles. Eén van de twee zonder de ander ‘bestond gewoon niet’."], "kort": "ze horen bij elkaar", "t": ["C-2-1"]}, {"label": "UITSPRAAK BEGRIJPEN", "vh": "Lees: In een … thuis. (r. 23 en 24)<br>Wat blijkt uit deze uitspraak van Yara?", "oh": ["dat ze bang is dat ze zelf toch geen rol krijgt", "dat ze vindt dat Bo beter had moeten oefenen", "dat ze zeker weet dat Bo ook een rol heeft gekregen", "dat ze bang is dat Bo niet is gekozen"], "goed": "D", "tip": "Lees de zinnen vóór de uitspraak. Wat is er net gebeurd? Waar maakt de hoofdpersoon zich zorgen over?", "uitleg": ["bang dat Bo niet is gekozen", "Yara is zelf al aangenomen. Omdat Bo niks laat horen, is ze bang dat haar vriendin thuis moet blijven."], "kort": "bang dat Bo niet is gekozen", "t": ["C-2-1"]}, {"label": "SCHRIJFSTIJL", "vh": "Lees regel 31 en 32.<br>Waarom maakt Yara haar zin niet af?<br>om aan te geven dat …", "oh": ["Bo haar onderbreekt omdat ze haar nieuws niet kan inhouden", "Yara niet durft te vragen of Bo ook een brief heeft gekregen", "Yara even niet meer weet wat ze wilde vragen aan Bo"], "goed": "A", "tip": "Lees wat er vlak vóór en na deze regels gebeurt. Waarom stopt de zin halverwege?", "uitleg": ["Bo onderbreekt haar", "‘Een brief? JA!’ riep Bo er dwars doorheen: Bo valt haar in de rede, zo graag wil ze haar nieuws vertellen."], "kort": "Bo onderbreekt haar", "t": ["C-2-1"]}, {"label": "ONDERWERP", "vh": "Waar gaat deze tekst vooral over?", "oh": ["over hoe Yara en Bo bij het zwembad hun liedjes oefenen", "over hoe Yara ontdekt dat Bo en zij allebei mogen meespelen", "over hoe Bo in de meivakantie een verrassing voor Yara maakt", "over hoe Yara en Bo elkaar in groep 1 hebben leren kennen"], "goed": "B", "tip": "Waar draait het hele verhaal om, van begin tot eind? Kies niet iets wat maar in een klein stukje staat.", "uitleg": ["ontdekt dat ze allebei mogen meespelen", "Het hele verhaal draait om de brieven van het theater. Het zwembad en groep 1 zijn de achtergrond."], "kort": "ontdekt dat ze allebei mogen meespelen", "t": ["C-2-1"]}, {"label": "TEKSTSOORT", "vh": "Waar zal deze tekst in staan?", "oh": ["in een theaterblad", "op de website van een theater", "in een leesboek", "in een krant"], "goed": "C", "tip": "Wat voor tekst is dit: een verhaal met een ik-verteller en gevoelens, of een tekst met feiten en nieuws?", "uitleg": ["in een leesboek", "Het is een verhaal met een ik-verteller, gevoelens en spanning: een fragment uit een leesboek."], "kort": "in een leesboek", "t": ["C-2-1"]}, {"label": "VOLGORDE VAN STAPPEN", "vh": "Welke stappen kun je niet goed uitvoeren als je stap 1 overslaat?", "oh": ["stap 4 en 10", "stap 4 en 8", "stap 5 en 10"], "goed": "A", "tip": "Wat maak of doe je in stap 1? Zoek in de andere stappen waar je dat weer nodig hebt.", "uitleg": ["stap 4 en 10", "In stap 4 gebruik je de peterselie uit het kleine schaaltje, in stap 10 die uit het grote schaaltje. Die schaaltjes maak je in stap 1."], "kort": "stap 4 en 10", "t": ["C-2-2"]}, {"label": "DOEL VAN EEN STAP", "vh": "Waarom maak je in stap 5 je handen een beetje nat?", "oh": ["zodat de balletjes sneller gaar worden in de soep", "zodat de soep niet te dik wordt door het gehakt", "zodat het gehakt niet aan je handen blijft plakken"], "goed": "C", "tip": "Lees de stap nog eens. Wat zou er misgaan als je dit niet doet?", "uitleg": ["gehakt plakt niet", "Je draait de balletjes met je handen. Met natte handen blijft het gehakt niet plakken. Op het gaar worden of de dikte van de soep heeft het geen invloed."], "kort": "gehakt plakt niet", "t": ["C-2-2"]}, {"label": "TEKSTDOEL", "vh": "Waarom heeft de schrijver deze tekst geschreven?<br>om de lezer …", "oh": ["informatie te geven", "te overtuigen", "te vermaken", "instructie te geven"], "goed": "D", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal.", "uitleg": ["instructie te geven", "Een recept vertelt stap voor stap wat je moet doen."], "kort": "instructie te geven", "t": ["C-2-2"]}, {"label": "ZOEKEND LEZEN", "vh": "Bram wil de soep die over is morgen nog opeten. Hij wil weten hoe hij hem het best kan bewaren.<br>Op welk zoekresultaat kan hij het best klikken?", "oh": ["<div class=\"zr\"><div class=\"zr-site\">Vleesgids</div><div class=\"zr-url\">https://www.vleesgids.nl/bewaren/gehakt</div><div class=\"zr-titel\"><span class=\"k-link\">Hoe lang kun je gehakt bewaren? – Vleesgids</span></div><div class=\"zr-tekst\">Rauw <b>gehakt</b> bewaar je in de koelkast en eet je binnen twee dagen op. Invriezen kan ook …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Kookhulp</div><div class=\"zr-url\">https://www.kookhulp.nl/tips/kliekjes</div><div class=\"zr-titel\"><span class=\"k-link\">Kliekjes? Zo eet je morgen nog lekker – Kookhulp</span></div><div class=\"zr-tekst\">Laat de <b>soep</b> snel afkoelen en zet hem in een afgesloten bak in de koelkast. Warm hem morgen goed door …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Groentewijzer</div><div class=\"zr-url\">https://www.groentewijzer.nl/tomaten</div><div class=\"zr-titel\"><span class=\"k-link\">Tomaten: wel of niet in de koelkast? – Groentewijzer</span></div><div class=\"zr-tekst\"><b>Tomaten</b> smaken het lekkerst als je ze buiten de koelkast <b>bewaart</b>, op een koele plek …</div></div>"], "goed": "B", "tip": "Lees de vraag nog eens: wat wil iemand precies weten? Lees bij elk resultaat de titel én het stukje tekst eronder. Welk resultaat geeft daar écht antwoord op?", "uitleg": ["Kookhulp", "Alle drie gaan over bewaren, maar alleen Kookhulp gaat over soep die over is. Vleesgids gaat over rauw gehakt en Groentewijzer over losse tomaten."], "kort": "Kookhulp", "t": ["C-2-2"]}, {"label": "WOORDBETEKENIS", "vh": "Lees regel 13 tot en met 17.<br>Wat is empathie?", "oh": ["kunnen aanvoelen hoe een ander zich voelt", "alles nadoen wat een ander op dat moment doet", "snel moe worden als je bij andere mensen bent", "goed kunnen onthouden wat iemand je vertelt"], "goed": "A", "tip": "Lees de zinnen rond het woord. Vaak legt de tekst zelf uit wat het woord betekent.", "uitleg": ["aanvoelen hoe een ander zich voelt", "Kinderen gapen pas mee als ze begrijpen ‘dat een ander verdrietig, bang of blij kan zijn’, en je gaapt sneller mee met je beste vriend. Empathie is dus: aanvoelen hoe een ander zich voelt."], "kort": "aanvoelen hoe een ander zich voelt", "t": ["C-2-3"]}, {"label": "KOPJE BIJ ALINEA", "vh": "Bij welke alinea past het kopje ‘Kijk eens wat een tanden!’ het best?", "oh": ["alinea 1", "alinea 2", "alinea 3", "alinea 4"], "goed": "D", "tip": "Een kopje zegt in een paar woorden waar een alinea over gaat. Lees van elke alinea de eerste zin. Welke alinea gaat hierover?", "uitleg": ["alinea 4", "In alinea 4 sperren een nijlpaard en een baviaan hun bek open om hun tanden te laten zien."], "kort": "alinea 4", "t": ["C-2-3"]}, {"label": "TEKSTDOEL", "vh": "Waarom heeft de schrijver deze tekst vooral geschreven?<br>om de lezer …", "oh": ["te waarschuwen voor te veel gapen in de klas", "informatie te geven over het verschijnsel gapen", "uit te leggen hoe je kunt stoppen met gapen", "te vertellen over een onderzoek bij nijlpaarden"], "goed": "B", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal. Waar gaat het grootste deel van de tekst over?", "uitleg": ["informatie over gapen", "De tekst legt uit wat gapen is, waarom we het misschien doen, dat het aanstekelijk is en hoe dieren gapen."], "kort": "informatie over gapen", "t": ["C-2-3"]}, {"label": "ZOEKEND LEZEN", "vh": "Jesse ziet in de dierentuin een orang-oetan gapen, vlak nadat de verzorger gaapte. Hij wil weten of apen echt meegapen.<br>Op welk zoekresultaat kan hij het best klikken?", "oh": ["<div class=\"zr\"><div class=\"zr-site\">Dierentuinwijzer</div><div class=\"zr-url\">https://www.dierentuinwijzer.nl/nijlpaard</div><div class=\"zr-titel\"><span class=\"k-link\">Waarom gaapt een nijlpaard zo vaak? – Dierentuinwijzer</span></div><div class=\"zr-tekst\">Een gapend <b>nijlpaard</b> is niet moe. Het laat zijn tanden zien als waarschuwing …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Weetjesbank</div><div class=\"zr-url\">https://www.weetjesbank.nl/lichaam/meegapen</div><div class=\"zr-titel\"><span class=\"k-link\">Meegapen: waarom doen mensen dat? – Weetjesbank</span></div><div class=\"zr-tekst\">Zie je iemand <b>gapen</b>, dan doe je het vaak zelf ook. Bij <b>mensen</b> heeft dat te maken met …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Dierenbrein</div><div class=\"zr-url\">https://www.dierenbrein.nl/onderzoek/nadoen</div><div class=\"zr-titel\"><span class=\"k-link\">Wat apen van ons overnemen – Dierenbrein</span></div><div class=\"zr-tekst\">Onderzoekers zagen dat chimpansees en <b>orang-oetans</b> vaker <b>gapen</b> als ze een ander zien gapen …</div></div>", "<div class=\"zr\"><div class=\"zr-site\">Apenpark</div><div class=\"zr-url\">https://www.apenpark.nl/bezoek</div><div class=\"zr-titel\"><span class=\"k-link\">Orang-oetans bekijken? Openingstijden – Apenpark</span></div><div class=\"zr-tekst\">Kom de <b>orang-oetans</b> bekijken! Het park is dagelijks open van 9.00 tot 17.00 uur …</div></div>"], "goed": "C", "tip": "Lees de vraag nog eens: wat wil iemand precies weten? Lees bij elk resultaat de titel én het stukje tekst eronder. Welk resultaat geeft daar écht antwoord op?", "uitleg": ["Dierenbrein", "Jesse wil weten of apen meegapen. Weetjesbank gaat over mensen, Apenpark over openingstijden. Alleen Dierenbrein vertelt over onderzoek naar apen die meegapen."], "kort": "Dierenbrein", "t": ["C-2-3"]}, {"label": "GEVOELENS VAN PERSONAGES", "vh": "Lees: “N-nee … stamelde … gloeiden. (r. 15)<br>Waarom stamelt Sem?", "oh": ["omdat hij niet weet welke portemonnee de man bedoelt", "omdat hij het geld liever zelf wil houden", "omdat hij bang is dat meneer Willems boos op hem wordt", "omdat hij niet wil liegen, maar Joep ook niet wil verraden"], "goed": "D", "tip": "Lees de zin nog eens. Wat gebeurt er met zijn gezicht? Wat zegt dat over hoe hij zich voelt?", "uitleg": ["wil niet liegen en Joep niet verraden", "Sem weet dat Joep de portemonnee heeft. Hij wil niet liegen tegen meneer Willems, maar ook zijn vriend niet verraden. Zijn wangen gloeien."], "kort": "wil niet liegen en Joep niet verraden", "t": ["C-2-4"]}, {"label": "VERBANDEN IN HET VERHAAL", "vh": "Lees regel 17.<br>In welk deel van de tekst staat waarom Sem dit vindt?", "oh": ["Vorige zomer … gezegd. (r. 18-21)", "Het geld … foto … (r. 23 en 24)", "Sem wist … terug. (r. 27 en 28)", "Toen hij … hij. (r. 40)"], "goed": "A", "tip": "Wat vindt de hoofdpersoon in deze regel? Zoek verderop in het verhaal de reden.", "uitleg": ["Vorige zomer … gezegd.", "Meneer Willems repareerde vorige zomer gratis Sems fiets. Juist van zo’n aardige buurman wil je niets houden. Dat van de foto hoort Sem pas daarna."], "kort": "Vorige zomer … gezegd.", "t": ["C-2-4"]}, {"label": "HANDELINGEN VAN PERSONAGES", "vh": "Lees: Ik weet hoe ik het oplos, dacht Sem. (r. 31)<br>Hoe wil Sem het oplossen?", "oh": ["door meneer Willems te vertellen dat Joep de portemonnee heeft", "door Joep de kans te geven de portemonnee zelf terug te geven", "door zijn eigen zakgeld aan meneer Willems te geven als troost", "door samen met Joep in het park naar de foto te gaan zoeken"], "goed": "B", "tip": "Lees wat de hoofdpersoon vlak na deze zin doet en zegt.", "uitleg": ["Joep de kans geven hem zelf terug te geven", "Sem zegt: ‘Kijk anders even in je jaszak.’ Zo kan Joep de portemonnee teruggeven zonder dat iemand hem een dief noemt."], "kort": "Joep de kans geven hem zelf terug te geven", "t": ["C-2-4"]}, {"label": "PERSONAGES", "vh": "Welke omschrijving past het best bij Joep?<br>Hij is vooral …", "oh": ["boos op Sem omdat die hem verraadt.", "een dief die het geld wil houden.", "iemand die fout doet en zich schaamt."], "goed": "C", "tip": "Wat zegt en doet dit personage? Let vooral op wat het personage zelf zegt.", "uitleg": ["iemand die fout doet en zich schaamt", "‘Joep had gewoon een domme gedachte gehad, en nu durfde hij niet meer terug.’ Zijn oren worden rood en hij bedankt Sem."], "kort": "iemand die fout doet en zich schaamt", "t": ["C-2-4"]}, {"label": "THEMA", "vh": "Wat is het belangrijkste thema van deze tekst?", "oh": ["Sem helpt Joep om toch eerlijk te zijn.", "Sem en Joep voeren eenden in het park.", "Meneer Willems verliest zijn portemonnee."], "goed": "A", "tip": "Een thema is waar het verhaal eigenlijk over gaat. Dat is meer dan één gebeurtenis. Waar draait alles om?", "uitleg": ["Sem helpt Joep om eerlijk te zijn", "Een thema is waar het verhaal eigenlijk over gaat. De eenden en de verloren portemonnee zijn gebeurtenissen; alles draait om eerlijk zijn, ook als dat moeilijk is."], "kort": "Sem helpt Joep om eerlijk te zijn", "t": ["C-2-4"]}, {"label": "VERWIJZINGEN", "vh": "Lees: Dat lukte … gedacht. (r. 7)<br>Waarnaar verwijst ‘Dat’?", "oh": ["naar het vangen van bevers om hun dikke vacht", "naar het doden van de laatste bever in 1826", "naar het opnieuw vrijlaten van bevers in Nederland"], "goed": "C", "tip": "Lees de zin of zinnen vlak vóór deze regel. Daar staat waar het woord naar verwijst.", "uitleg": ["het opnieuw vrijlaten van bevers", "Natuurbeschermers lieten in 1988 bevers vrij in de Biesbosch. ‘Dat lukte beter dan iemand had gedacht’: er leven er nu weer duizenden."], "kort": "het opnieuw vrijlaten van bevers", "t": ["C-2-5"]}, {"label": "WAT DOET DE SCHRIJVER?", "vh": "Lees: Hij doet … komen. (r. 15-18)<br>Wat doet de schrijver hier?<br>Hij noemt …", "oh": ["argumenten.", "voorbeelden.", "oorzaken.", "doelen."], "goed": "D", "tip": "Kijk naar het eerste woord van de zin en naar wat de zinnen erna vertellen. Zijn het voorbeelden, oorzaken, argumenten of doelen?", "uitleg": ["doelen", "‘Hij doet dat om …’: de schrijver noemt waarvoor de bever een dam bouwt. Dat zijn doelen."], "kort": "doelen", "t": ["C-2-5"]}, {"label": "BEDOELING VAN DE SCHRIJVER", "vh": "Lees: De bever … niet. (r. 27 en 28)<br>Wat bedoelt de schrijver hiermee?<br>Het is duidelijk dat …", "oh": ["mensen de bever het liefst weer zouden wegsturen.", "de bever alleen nog in de Biesbosch mag wonen.", "de bever met zijn dammen en gangen de natuur verandert.", "waterschappen de bever helpen met het bouwen."], "goed": "C", "tip": "Lees de zinnen vóór deze uitspraak. Wat bedoelt de schrijver in gewone woorden?", "uitleg": ["de bever verandert de natuur", "Met zijn dammen, burchten en gangen verandert de bever het land om zich heen: soms is dat goed, soms lastig voor mensen."], "kort": "de bever verandert de natuur", "t": ["C-2-5"]}, {"label": "TEKSTDOEL", "vh": "Welk doel heeft deze tekst?<br>de lezer …", "oh": ["vermaken", "informatie geven", "instructie geven", "waarschuwen"], "goed": "B", "tip": "Wat wil de schrijver met de lezer? Informatie geven: feiten en uitleg. Instructie geven: zeggen hoe je iets doet. Overtuigen: je ergens van overhalen. Waarschuwen: je wijzen op gevaar. Vermaken: je laten genieten van een verhaal.", "uitleg": ["informatie geven", "De tekst geeft uitleg en feiten over de bever."], "kort": "informatie geven", "t": ["C-2-5"]}, {"label": "ZOEKEND LEZEN", "vh": "Deze tekst komt uit een boek. Je ziet hier de inhoudsopgave.<br>Lotte leest in de krant dat een waterschap gaas in een dijk stopt. Ze wil weten waarom dat nodig is.<br>In welk hoofdstuk kan ze daar informatie over vinden?", "oh": ["in hoofdstuk 1", "in hoofdstuk 2", "in hoofdstuk 3", "in hoofdstuk 4"], "goed": "D", "tip": "Bedenk eerst waar de vraag over gaat: hoe iets eruitziet, wat het eet, hoe het leeft, of wat mensen ermee te maken hebben? Zoek dan het hoofdstuk dat daarover gaat.", "uitleg": ["hoofdstuk 4", "Bevers graven gangen in dijken. Daar hebben mensen last van, dus dat staat in ‘Bevers en mensen’. Bij ‘Bouwen in en onder water’ gaat het om burchten en dammen."], "kort": "hoofdstuk 4", "figs": [{"img": "lc-d2q23", "w": 926, "h": 524, "frac": 0.71}], "t": ["C-2-5"]}]}};
@@ -1270,7 +2339,7 @@ const LEESBLOKKEN = [{"id": "A-1-1", "versie": "A", "deel": 1, "teksten": ["A-1-
    ============================================================ */
 
 const VAKKEN = {
-  rekenen: { id: "rekenen", naam: "Rekenen", icoon: "🧮", symbool: "+−", versies: ["A"], per: { 1: 30, 2: 30 }, modus: "domeinen",
+  rekenen: { id: "rekenen", naam: "Rekenen", icoon: "🧮", symbool: "+−", versies: ["A", "B"], per: { 1: 30, 2: 30 }, modus: "domeinen",
     uitleg: "Getallen, verhoudingen, meten en meetkunde, en verbanden. Uitrekenen doe je op papier." },
   taal: { id: "taal", naam: "Taalverzorging", icoon: "✒️", versies: ["A"], per: { 1: 20, 2: 20 }, modus: "domeinen",
     uitleg: "Spelling, werkwoordspelling, leestekens en hoofdletters." },
@@ -2000,7 +3069,7 @@ function toonStart() {
       el("div", { class: "vak-beeld", "aria-hidden": "true", html: `<svg viewBox="0 0 256 256" fill="#fff">${ICONEN[V.icoon.replace(/\uFE0F/g, "")].replace(/class="d"/g, 'opacity=".35"')}</svg>` }),
       el("h3", {}, el("small", {}, "Doorstroomtraining"), el("b", {}, V.naam)),
       el("p", {}, V.uitleg),
-      el("div", { class: "vak-info num" }, el("span", { class: "pil" }, `${ids.length} opgaven`), el("span", { class: "pil" }, V.versies.length > 1 ? `Versie ${V.versies[0]} t/m ${V.versies[V.versies.length - 1]}` : `Versie ${V.versies[0]}`), p.gedaan ? el("span", { class: "pil" }, `${p.gedaan} gemaakt`) : null),
+      el("div", { class: "vak-info num" }, el("span", { class: "pil" }, `${ids.length} opgaven`), el("span", { class: "pil" }, V.versies.length > 2 ? `Versie ${V.versies[0]} t/m ${V.versies[V.versies.length - 1]}` : V.versies.length === 2 ? `Versie ${V.versies[0]} en ${V.versies[1]}` : `Versie ${V.versies[0]}`), p.gedaan ? el("span", { class: "pil" }, `${p.gedaan} gemaakt`) : null),
       el("span", { class: "knop hoofd ga" }, "Oefen " + V.naam.toLowerCase())));
   });
   sc.append(grid);
