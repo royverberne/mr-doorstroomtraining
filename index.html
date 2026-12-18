@@ -597,9 +597,9 @@ body.met-balk main { padding-bottom: 120px; }
 .tekstrol { overflow: auto; padding: 16px 18px 22px; overscroll-behavior: contain; }
 .tekstblad { font-size: 1.04rem; line-height: 1.55; color: var(--tekst); }
 .tekstblad::after { content: ""; display: block; clear: both; }
-.tr { display: grid; grid-template-columns: 2.1em 1.4em minmax(0, 1fr); align-items: baseline; border-radius: 6px; }
-.tr .ln { color: #7a8ea3; font-size: .74em; font-weight: 700; text-align: right; padding-right: .4em; font-variant-numeric: tabular-nums; user-select: none; }
-.tr .al { color: var(--navy); font-weight: 900; font-size: .86em; text-align: center; user-select: none; }
+.tr { display: grid; grid-template-columns: calc(2.1em / var(--z, 1)) calc(1.4em / var(--z, 1)) minmax(0, 1fr); align-items: baseline; border-radius: 6px; }
+.tr .ln { color: #7a8ea3; font-size: calc(.74em / var(--z, 1)); font-weight: 700; text-align: right; padding-right: .4em; font-variant-numeric: tabular-nums; user-select: none; }
+.tr .al { color: var(--navy); font-weight: 900; font-size: calc(.86em / var(--z, 1)); text-align: center; user-select: none; }
 :root[data-theme="dark"] .tr .al { color: var(--cyaan); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tr .al { color: var(--cyaan); } }
 .tekstblad.zonder-ln .tr { grid-template-columns: 0 0 minmax(0, 1fr); }
@@ -618,8 +618,6 @@ body.met-balk main { padding-bottom: 120px; }
 .tr.kader.laatste .rt { border-radius: 0 0 12px 12px; padding-bottom: 8px; }
 .tr.kader.eerste.laatste .rt { border-radius: 12px; }
 .tr.alinea-start { margin-top: 8px; }
-.tr.hl { background: var(--geel-licht); box-shadow: -4px 0 0 var(--geel); }
-.tr.hl .rt { font-weight: 700; }
 .tb-img { margin: 10px auto 12px; max-width: 100%; }
 .tb-img.rechts { float: right; margin: 4px 0 10px 16px; max-width: 46%; }
 .tb-img img { width: 100%; height: auto; display: block; border-radius: 12px; }
@@ -630,6 +628,14 @@ body.met-balk main { padding-bottom: 120px; }
 .lees-vraag .vraagtekst { font-size: clamp(1.08rem, 1.4vw, 1.25rem); }
 .nieuwe-tekst { display: flex; gap: 10px; align-items: center; padding: 10px 14px; border-radius: 14px; background: var(--cyaan-licht); border: 2px solid var(--accent-rand); font-weight: 800; }
 .toon-tekst-knop { display: none; }
+.tekst-zoom { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border-radius: 12px; background: var(--wit); border: 2px solid var(--rand-licht); margin-left: auto; }
+.tekst-zoom button { min-width: 38px; min-height: 36px; padding: 0 8px; border: 0; border-radius: 9px; background: none; color: var(--navy); font: 900 1.25rem/1 var(--font); cursor: pointer; }
+.tekst-zoom .tz-waarde { min-width: 56px; font-size: .88rem; color: var(--tekst-zacht); font-variant-numeric: tabular-nums; }
+.tekst-zoom button:hover:not(:disabled) { background: var(--cyaan-licht); }
+.tekst-zoom button:disabled { opacity: .35; cursor: default; }
+.tekst-zoom button:focus-visible { outline: 3px solid var(--cyaan); outline-offset: 1px; }
+:root[data-theme="dark"] .tekst-zoom .tz-min, :root[data-theme="dark"] .tekst-zoom .tz-plus { color: var(--tekst); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .tekst-zoom .tz-min, :root:not([data-theme="light"]) .tekst-zoom .tz-plus { color: var(--tekst); } }
 @media (max-width: 900px) {
   .lees-grid { grid-template-columns: minmax(0, 1fr); }
   .tekstkaart { position: relative; top: 0; max-height: 62vh; }
@@ -1404,17 +1410,6 @@ function antwoordKort(q) {
 /* ============================================================
    Leesteksten
    ============================================================ */
-function verwijzingen(q) {
-  const t = plat(q.vh || q.tekst || "");
-  const regels = new Set(), alineas = new Set(), stappen = new Set();
-  const bereik = (a, b, set) => { a = +a; b = b ? +b : a; for (let i = a; i <= b; i++) set.add(i); };
-  for (const m of t.matchAll(/\(r\. (\d+)(?:\s*(?:-|–|en|t\/m|tot en met)\s*(\d+))?\)/g)) bereik(m[1], m[2], regels);
-  for (const m of t.matchAll(/[Rr]egel (\d+)(?:\s*(?:-|–|en|t\/m|tot en met)\s*(\d+))?/g)) bereik(m[1], m[2], regels);
-  for (const m of t.matchAll(/alinea (\d+)(?:\s*(?:en|t\/m|tot en met)\s*(\d+))?/g)) bereik(m[1], m[2], alineas);
-  for (const m of t.matchAll(/[Ss]tap (\d+)/g)) stappen.add(+m[1]);
-  return { regels, alineas, stappen };
-}
-
 function tekstblad(tid, ref) {
   const T = TEKSTEN[tid];
   const blad = el("div", { class: "tekstblad" + (T.rijen.some(r => r.ln) ? "" : " zonder-ln") });
@@ -1448,8 +1443,43 @@ function pasTekstAan(rol, blad) {
   let px = 17;
   blad.style.fontSize = px + "px";
   while (blad.scrollWidth > ruimte + 1 && px > 13.5) { px -= 0.5; blad.style.fontSize = px + "px"; }
-  if (blad.scrollWidth > ruimte + 1) { blad.classList.remove("vast"); blad.style.fontSize = "16px"; }
+  if (blad.scrollWidth > ruimte + 1) { blad.classList.remove("vast"); px = 16; blad.style.fontSize = "16px"; }
+  const z = tekstZoom();
+  blad.style.setProperty("--z", z);
+  if (z !== 1) {
+    blad.style.fontSize = (px * z) + "px";
+    if (blad.scrollWidth > ruimte + 1) blad.classList.remove("vast");   // te breed: regels laten doorlopen
+  }
   if (!rol.__ro) { rol.__ro = new ResizeObserver(() => { if (!rol.isConnected) return rol.__ro.disconnect(); const b = rol.querySelector(".tekstblad"); if (b && Math.abs((rol.__w || 0) - rol.clientWidth) > 4) { rol.__w = rol.clientWidth; pasTekstAan(rol, b); } }); rol.__w = rol.clientWidth; rol.__ro.observe(rol); }
+}
+/* Zoom van de leestekst: instelling op dit apparaat */
+const ZOOM_STAPPEN = [1, 1.15, 1.3, 1.5, 1.75, 2];
+function tekstZoom() { const z = +S.keuze.zoom; return ZOOM_STAPPEN.includes(z) ? z : 1; }
+function zetTekstZoom(richting) {
+  const i = ZOOM_STAPPEN.indexOf(tekstZoom());
+  const nieuw = richting === 0 ? 1 : ZOOM_STAPPEN[Math.max(0, Math.min(ZOOM_STAPPEN.length - 1, i + richting))];
+  S.keuze.zoom = nieuw; bewaar();
+  document.querySelectorAll(".tekstrol").forEach(rol => {
+    const blad = rol.querySelector(".tekstblad"); if (!blad) return;
+    const deel = rol.scrollHeight > rol.clientHeight ? rol.scrollTop / (rol.scrollHeight - rol.clientHeight) : 0;
+    pasTekstAan(rol, blad);
+    rol.scrollTop = deel * (rol.scrollHeight - rol.clientHeight);
+  });
+  document.querySelectorAll(".tekst-zoom").forEach(werkZoomBij);
+}
+function werkZoomBij(g) {
+  const z = tekstZoom();
+  g.querySelector(".tz-waarde").textContent = Math.round(z * 100) + "%";
+  g.querySelector(".tz-min").disabled = z === ZOOM_STAPPEN[0];
+  g.querySelector(".tz-plus").disabled = z === ZOOM_STAPPEN[ZOOM_STAPPEN.length - 1];
+}
+function zoomKnoppen() {
+  const g = el("div", { class: "tekst-zoom", role: "group", "aria-label": "Grootte van de tekst" },
+    el("button", { type: "button", class: "tz-min", "aria-label": "Tekst kleiner", title: "Tekst kleiner", onclick: () => zetTekstZoom(-1) }, "−"),
+    el("button", { type: "button", class: "tz-waarde", "aria-label": "Tekst op normale grootte", title: "Normale grootte", onclick: () => zetTekstZoom(0) }, "100%"),
+    el("button", { type: "button", class: "tz-plus", "aria-label": "Tekst groter", title: "Tekst groter", onclick: () => zetTekstZoom(1) }, "+"));
+  werkZoomBij(g);
+  return g;
 }
 function zoomFiguur(src) {
   venster({ titel: "🔎 Vergroot", inhoud: el("img", { class: "zoom-img", src, alt: "" }), knoppen: [{ tekst: "Sluiten", klasse: "knop hoofd", actie: () => {} }], groot: true });
@@ -1457,7 +1487,6 @@ function zoomFiguur(src) {
 
 function tekstkaart(q, { pres = false } = {}) {
   const ids = q.t || [];
-  const ref = verwijzingen(q);
   const kaart = el("section", { class: "kaartje tekstkaart", "aria-label": "Leestekst" });
   const kop = el("div", { class: "tekstkaart-kop" });
   const rol = el("div", { class: "tekstrol", tabindex: "0" });
@@ -1468,10 +1497,10 @@ function tekstkaart(q, { pres = false } = {}) {
     const T = TEKSTEN[ids[i]];
     titel.innerHTML = "";
     titel.append(el("span", {}, "📖"), el("span", { style: "display:grid;min-width:0" }, el("small", {}, "TEKST " + T.id), el("span", {}, T.titel && !(T.id === "2B") ? T.titel : "Tekst " + T.id)));
-    rol.innerHTML = ""; const blad = tekstblad(ids[i], ref); rol.append(blad);
+    rol.innerHTML = ""; const blad = tekstblad(ids[i], null); rol.append(blad);
     requestAnimationFrame(() => pasTekstAan(rol, blad));
     tabs && [...tabs.children].forEach((b, k) => b.setAttribute("aria-selected", String(k === i)));
-    requestAnimationFrame(() => { const h = rol.querySelector(".tr.hl"); rol.scrollTop = h ? Math.max(0, h.offsetTop - 60) : 0; });
+    rol.scrollTop = 0;
   };
   let tabs = null;
   kop.append(titel);
@@ -1479,6 +1508,7 @@ function tekstkaart(q, { pres = false } = {}) {
     tabs = el("div", { class: "tekst-tabs", role: "tablist" }, ids.map((id, i) => el("button", { type: "button", role: "tab", onclick: () => zet(i) }, "Tekst " + TEKSTEN[id].id)));
     kop.append(tabs);
   }
+  kop.append(zoomKnoppen());
   const toon = el("button", { class: "knop licht klein toon-tekst-knop", type: "button", onclick: () => { kaart.classList.toggle("dicht"); toon.textContent = kaart.classList.contains("dicht") ? "Toon tekst" : "Verberg tekst"; } }, "Verberg tekst");
   kop.append(toon);
   kaart.append(kop, rol);
@@ -1920,7 +1950,7 @@ function toonBoekje(vak) {
       el("button", { class: "knop hoofd", type: "button", onclick: () => startBoekje(vak, v, d) }, r ? `Ga verder bij opgave ${Math.min(r.pos + 1, r.ids.length)}` : `Start Deel ${d}`)));
   });
   sc.append(el("section", { class: "kaartje stap" }, el("div", { class: "stap-kop" }, el("span", { class: "stapnr" }, "2"), "Kies het deel"), delen));
-  if (vak === "lezen") sc.append(el("div", { class: "vb-strook" }, el("p", {}, el("b", {}, "📖 Zo werkt het. "), "De tekst staat links, de vraag rechts. Lees eerst de hele tekst. Bij een vraag over bepaalde regels kleuren die regels geel.")));
+  if (vak === "lezen") sc.append(el("div", { class: "vb-strook" }, el("p", {}, el("b", {}, "📖 Zo werkt het. "), "De tekst staat links, de vraag rechts. Lees eerst de hele tekst. Met − en + maak je de tekst kleiner of groter.")));
   if (vak === "rekenen") sc.append(el("div", { class: "vb-strook" }, el("p", {}, el("b", {}, "✏️ Uitrekenpapier mag. "), "Reken op papier en vul daarna je antwoord in. Een rekenmachine mag niet.")));
   app.append(sc);
 }
