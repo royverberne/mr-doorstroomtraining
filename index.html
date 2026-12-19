@@ -4399,7 +4399,7 @@ function toonStart() {
       el("h3", {}, el("small", {}, "Doorstroomtraining"), el("b", {}, V.naam)),
       el("p", {}, V.uitleg),
       el("div", { class: "vak-info num" }, el("span", { class: "pil" }, `${ids.length} opgaven`), el("span", { class: "pil" }, V.versies.length > 2 ? `Versie ${V.versies[0]} t/m ${V.versies[V.versies.length - 1]}` : V.versies.length === 2 ? `Versie ${V.versies[0]} en ${V.versies[1]}` : `Versie ${V.versies[0]}`), p.gedaan ? el("span", { class: "pil" }, `${p.gedaan} gemaakt`) : null),
-      el("span", { class: "knop hoofd ga" }, "Oefen " + V.naam.toLowerCase())));
+      el("span", { class: "knop hoofd ga" }, "Train " + V.naam.toLowerCase())));
   });
   sc.append(grid);
   const v = verderLijst(); if (v) sc.append(v);
